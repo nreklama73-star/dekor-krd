@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dekor-KRD — ЧПУ раскрой 2000×4000 и 3D декор в Краснодаре</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAbUlEQVRYhe2WQQ6AIAwE5/+P9uYhiV6o0aS7yW7KQk0wZ2ZmZmaW7wB0gA5wA87A0wB8gA5wA87A0wB8gA5wA87A0wB8gA5wA87A0wB8gA5wA87A0wB8gA5wA87A0wB8gA5wA87A0/wE4c6x095R97AAAAABJRU5ErkJggg==">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',Arial,sans-serif}
+html{scroll-behavior:smooth}
+body{background:#141619;color:#f3f4f6;line-height:1.6}
+.container{max-width:1100px;margin:0 auto;padding:0 20px}
+header{background:#181b20;border-bottom:1px solid #2d323b;padding:15px 0;position:sticky;top:0;z-index:100}
+.header-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{font-size:24px;font-weight:800;color:#fff;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo-badge{background:#e67e22;color:#fff;padding:2px 8px;border-radius:5px;font-size:18px}
+.accent{color:#e67e22}
+.header-contacts{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.phone-link{color:#fff;text-decoration:none;font-weight:700;font-size:16px}
+.phone-sub{display:block;font-size:11px;color:#9ca3af}
+.btn{display:inline-block;background:#e67e22;color:#fff;padding:12px 20px;border-radius:6px;text-decoration:none;font-weight:600;border:none;cursor:pointer;text-align:center;font-size:15px}
+.btn-max{background:#4b6bfb}.btn-wa{background:#25D366}.btn-tg{background:#2AABEE}
+.btn-sm{padding:8px 14px;font-size:13px}.btn-outline{background:transparent;border:1px solid #e67e22;color:#e67e22}
+.hero{padding:60px 0;border-bottom:1px solid #2d323b;background:#181b20}
+.badge{display:inline-block;background:rgba(230,126,34,.15);color:#e67e22;padding:6px 14px;border-radius:20px;font-size:14px;font-weight:600;margin-bottom:18px}
+.hero h1{font-size:36px;line-height:1.2;margin-bottom:18px;max-width:800px}
+.hero p{font-size:17px;color:#9ca3af;max-width:700px;margin-bottom:22px}
+.info-box{background:#1e2126;border:1px solid #2d323b;padding:16px 20px;border-radius:8px;margin-bottom:22px;max-width:720px}
+.tags{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.tag{padding:4px 10px;border-radius:4px;font-size:12px;font-weight:700;color:#fff}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+section{padding:55px 0;border-bottom:1px solid #2d323b}
+h2{font-size:28px;margin-bottom:10px}
+.subtitle{color:#9ca3af;margin-bottom:30px;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{background:#1e2126;border:1px solid #2d323b;border-radius:10px;padding:22px}
+.card-tag{color:#e67e22;font-size:12px;font-weight:700;text-transform:uppercase;display:block;margin-bottom:8px}
+.card h3{font-size:19px;margin-bottom:8px}
+.card p{color:#9ca3af;font-size:14px}
+.photo-card{background:#1e2126;border:1px solid #2d323b;border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.photo-wrap{width:100%;height:220px;background:#111316;overflow:hidden}
+.photo-wrap img{width:100%;height:100%;object-fit:cover;display:block}
+.photo-caption{padding:15px 18px;flex-grow:1}
+.photo-caption h4{font-size:16px;margin-bottom:4px;color:#fff}
+.photo-caption p{font-size:13px;color:#9ca3af}
+.specs{background:#1e2126;border-left:4px solid #e67e22;padding:20px 25px;border-radius:0 8px 8px 0;margin-bottom:25px}
+.specs ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px;margin-top:10px}
+.specs li::before{content:"▪ ";color:#e67e22;font-weight:bold}
+.form-box{background:#1e2126;border:1px solid #2d323b;border-radius:12px;padding:30px;max-width:620px;margin:0 auto}
+.form-group{margin-bottom:16px}
+.form-group label{display:block;margin-bottom:6px;font-size:14px;color:#9ca3af}
+.form-group input,.form-group textarea{width:100%;padding:12px;background:#141619;border:1px solid #2d323b;border-radius:6px;color:#fff;font-size:15px}
+.form-btns{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+#toast{visibility:hidden;min-width:280px;background:#2ecc71;color:#fff;text-align:center;border-radius:8px;padding:14px 20px;position:fixed;z-index:999;left:50%;bottom:30px;transform:translateX(-50%);font-weight:600}
+#toast.show{visibility:visible}
+footer{padding:35px 0;text-align:center;color:#9ca3af;font-size:14px}
+.footer-phones{margin:12px 0;font-size:18px}
+.footer-phones a{color:#fff;text-decoration:none;margin:0 10px;font-weight:700}
+@media(max-width:768px){.hero h1{font-size:26px}.form-btns{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div id="toast"></div>
+<header>
+  <div class="container header-inner">
+    <a href="#" class="logo"><span class="logo-badge">DK</span> DEKOR<span class="accent">-KRD</span></a>
+    <div class="header-contacts">
+      <div><a href="tel:+79271179201" class="phone-link">+7 (927) 117-92-01</a><span class="phone-sub">MAX / WhatsApp / Telegram</span></div>
+      <div><a href="tel:+79372257478" class="phone-link">+7 (937) 225-74-78</a><span class="phone-sub">Звонки по цеху</span></div>
+      <a href="#portfolio" class="btn btn-outline btn-sm">Наши работы</a>
+      <a href="#order" class="btn btn-sm">Расчет заказа</a>
+    </div>
+  </div>
+</header>
+<section class="hero">
+  <div class="container">
+    <span class="badge">Собственное производство в Краснодарском крае</span>
+    <h1>Производство 3D-декора и крупноформатный ЧПУ-раскрой 2000×4000 мм</h1>
+    <p>Изготавливаем объемные фасадные кассеты из композита, интерьерные 3D-панели, входные группы, изделия из акрилового камня и авторские светильники.</p>
+    <div class="info-box">
+      <div>Присылайте чертежи и эскизы на расчет по номеру: <strong>+7 (927) 117-92-01</strong></div>
+      <div class="tags"><span class="tag" style="background:#4b6bfb">MAX (без VPN)</span><span class="tag" style="background:#25D366">WhatsApp</span><span class="tag" style="background:#2AABEE">Telegram</span></div>
+    </div>
+    <div class="actions">
+      <button type="button" onclick="copyMax()" class="btn btn-max">Скопировать номер для MAX</button>
+      <a href="tg://resolve?phone=79271179201" class="btn btn-tg">Открыть Telegram</a>
+      <a href="https://wa.me" target="_blank" class="btn btn-wa">Открыть WhatsApp</a>
+      <a href="#order" class="btn">Заявка на расчет</a>
+    </div>
+  </div>
+</section>
+<section id="services">
+  <div class="container">
+    <h2>Основные направления работы</h2>
+    <p class="subtitle">Выполняем полный цикл (проектирование, раскрой, сборка, монтаж) и точный раскрой по вашим макетам.</p>
+    <div class="grid">
+      <div class="card"><span class="card-tag">Экстерьер и фасады</span><h3>3D-фасады и кассеты из АКП</h3><p>Фрезеровка, гибка и сборка полигональных объемных кассет и реечных фасадов из алюминиевых композитных панелей.</p></div>
+      <div class="card"><span class="card-tag">Интерьер и декор</span><h3>Перегородки, камень и светильники</h3><p>Изготовление резных перегородок из МДФ, гнутых изделий из акрилового камня, авторских светильников и предметов интерьера.</p></div>
+      <div class="card"><span class="card-tag">Услуги производства</span><h3>Крупноформатный ЧПУ-раскрой</h3><p>Точная резка, выборка пазов и 3D-фрезеровка на станке с полем 2000×4000 мм. Работаем с АКП, фанерой, массивом, камнем и пластиками.</p></div>
+    </div>
+  </div>
+</section>
+<section id="portfolio">
+  <div class="container">
+    <h2>Наше оборудование и работы</h2>
+    <p class="subtitle">Реальные фото из нашего производственного цеха и готовые объекты.</p>
+    <div class="grid">
+      <div class="photo-card"><div class="photo-wrap"><img src="images/1" alt="Работа 1"></div><div class="photo-caption"><h4>3D-ворота и ограждение с подсветкой</h4><p>Полигональные объемные панели из композита со встроенной LED-подсветкой</p></div></div>
+      <div class="photo-card"><div class="photo-wrap"><img src="images/2" alt="Работа 2"></div><div class="photo-caption"><h4>Входная группа с 3D-кассетами</h4><p>Проектирование, фрезеровка и монтаж объемного фасада из АКП</p></div></div>
+      <div class="photo-card"><div class="photo-wrap"><img src="images/3" alt="Работа 3"></div><div class="photo-caption"><h4>Комплексное оформление коммерческих зданий нестандартными кассетами</h4><p>Проектирование, ЧПУ-раскрой и монтаж фасадных композитных панелей сложной геометрии под ключ</p></div></div>
+      <div class="photo-card"><div class="photo-wrap"><img src="images/4" alt="Работа 4"></div><div class="photo-caption"><h4>Объемный полигональный фриз</h4><p>Сборка и монтаж сложных геометрических 3D-кассет на объекте</p></div></div>
+      <div class="photo-card"><div class="photo-wrap"><img src="images/5" alt="Работа 5"></div><div class="photo-caption"><h4>Оформление входной группы</h4><p>Точная подгонка и монтаж кассет из композита на каркас</p></div></div>
+      <div class="photo-card"><div class="photo-wrap"><img src="images/6" alt="Работа 6"></div><div class="photo-caption"><h4>Изготовление реечных фасадов из АКП под дерево</h4><p>Точный ЧПУ-раскрой и сборка фасадных реек из алюминиевого композита с текстурой натурального дерева</p></div></div>
+      <div class="photo-card"><div class="photo-wrap"><img src="images/7" alt="Работа 7"></div><div class="photo-caption"><h4>Изделия из акрилового камня с ЧПУ-обработкой и гибкой</h4><p>Подоконники и сложные элементы с гнутыми бортами. ЧПУ-фрезеровка дает ювелирную точность и изящность, а технология гибки камня позволяет создавать плавные формы</p></div></div>
+      <div class="photo-card"><div class="photo-wrap"><img src="images/8" alt="Работа 8"></div><div class="photo-caption"><h4>Резные декоративные перегородки из МДФ и акрилового камня</h4><p>Воплощаем любые дизайнерские решения и сложные формы. Разработаем индивидуальный рисунок с учетом планировки и геометрии вашей квартиры</p></div></div>
+      <div class="photo-card"><div class="photo-wrap"><img src="images/9" alt="Работа 9"></div><div class="photo-caption"><h4>Авторский интерьерный декор и дизайнерские светильники</h4><p>Эксклюзивные светильники и торшеры из камня и дерева, дизайнерские зеркала, настенные и настольные часы любой сложности по вашим эскизам</p></div></div>
+      <div class="photo-card"><div class="photo-wrap"><img src="images/10" alt="Работа 10"></div><div class="photo-caption"><h4>Реализованный проект Dekor-KRD</h4><p>Полный цикл работ от 3D-моделирования и ЧПУ-раскроя до готового изделия</p></div></div>
+    </div>
+  </div>
+</section>
+<section id="b2b">
+  <div class="container">
+    <h2>Сотрудничество с B2B-партнерами</h2>
+    <p class="subtitle">Надежный производственный цех для архитектурных бюро, дизайнеров, строителей и рекламных агентств.</p>
+    <div class="specs">
+      <h3>Технические возможности цеха</h3>
+      <ul>
+        <li>Рабочее поле станка: <strong>2000 × 4000 мм</strong></li>
+        <li>Материалы: АКП, акриловый камень, МДФ, фанера, массив, пластики</li>
+        <li>Термоформинг (гибка) акрилового камня и подготовка 3D-моделей</li>
+        <li>Фасадные кассеты, резные перегородки, светильники и сложный декор</li>
+      </ul>
+    </div>
+    <div class="grid">
+      <div class="card"><h3>Дизайнерам и архитекторам</h3><p>Адаптируем визуализацию под реальное производство. Подберем материалы и технологии, чтобы уложиться в бюджет проекта.</p></div>
+      <div class="card"><h3>Рекламным агентствам</h3><p>Оперативный раскрой композита, акрила и пластиков для вывесок, фризов и выставочных стендов. Четкое соблюдение сроков.</p></div>
+      <div class="card"><h3>Строителям и подрядчикам</h3><p>Изготовление фасадных кассет и входных групп по проекту с понятной маркировкой деталей для быстрого монтажа на объекте.</p></div>
+    </div>
+  </div>
+</section>
+<section id="order">
+  <div class="container">
+    <div class="form-box">
+      <h2 style="text-align:center">Быстрый расчет заказа</h2>
+      <p class="subtitle" style="text-align:center;margin-bottom:20px">Заявка сформируется для отправки на номер +7 (927) 117-92-01.</p>
+      <div class="form-group"><label>Ваше имя или компания</label><input type="text" id="name" placeholder="Например: Алексей, дизайн-студия"></div>
+      <div class="form-group"><label>Описание задачи (материал, размеры, количество)</label><textarea id="task" rows="4" placeholder="Нужен раскрой АКП 4мм, 15 листов, макет готов..."></textarea></div>
+      <div class="form-btns">
+        <button type="button" onclick="copyForMax()" class="btn btn-max">В MAX (копировать)</button>
+        <button type="button" onclick="sendTG()" class="btn btn-tg">В Telegram</button>
+        <button type="button" onclick="sendWA()" class="btn btn-wa">В WhatsApp</button>
+      </div>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="container">
+    <div class="logo" style="justify-content:center"><span class="logo-badge">DK</span> DEKOR<span class="accent">-KRD</span></div>
+    <p style="margin-top:8px">Производство интерьерного и экстерьерного декора, ЧПУ-фрезеровка в Краснодаре</p>
+    <div class="footer-phones"><a href="tel:+79271179201">+7 (927) 117-92-01</a><a href="tel:+79372257478">+7 (937) 225-74-78</a></div>
+    <p>© 2026 Dekor-KRD. Все права защищены.</p>
+  </div>
+</footer>
+<script>
+function showToast(m){var x=document.getElementById("toast");x.textContent=m;x.className="show";setTimeout(function(){x.className=x.className.replace("show","")},4000)}
+function copyMax(){navigator.clipboard.writeText('+79271179201');showToast('Номер +7 (927) 117-92-01 скопирован! Вставьте в поиск MAX')}
+function getText(){var n=document.getElementById('name').value.trim(),t=document.getElementById('task').value.trim();if(!t){alert('Опишите задачу');return null}return'Здравствуйте! Заявка с сайта Dekor-KRD.\nИмя: '+(n||'Не указано')+'\nЗадача: '+t}
+function copyForMax(){var t=getText();if(!t)return;navigator.clipboard.writeText(t);showToast('Заявка скопирована! Отправьте на +7 (927) 117-92-01 в MAX')}
+function sendTG(){var t=getText();if(!t)return;window.location.href='tg://resolve?phone=79271179201&text='+encodeURIComponent(t)}
+function sendWA(){var t=getText();if(!t)return;window.open('https://wa.me')}
+</script>
+</body>
+</html>
