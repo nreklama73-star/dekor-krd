@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: dekor-23.ru
