@@ -1,73 +1,12 @@
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dekor-KRD — ЧПУ раскрой 2000х4000 мм, 3D фасады из АКП, акриловый камень в Краснодаре</title>
-<meta name="description" content="Цех ЧПУ резки и фрезеровки 2000х4000 мм в Краснодаре без выходных. Композит АКП от 50 руб/м, ПВХ, акрил, фанера, массив, полигональные 3D фасады.">
-<link rel="icon" type="image/png" sizes="144x144" href="https://dekor-23.ru">
-<link rel="shortcut icon" type="image/png" href="https://dekor-23.ru">
-<meta property="og:title" content="Dekor-KRD — ЧПУ раскрой 2000х4000 мм и 3D декор в Краснодаре">
-<meta property="og:image" content="https://dekor-23.ru">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"Dekor-KRD","url":"https://dekor-23.ru","image":"https://dekor-23.ru","telephone":["+7-905-408-67-59","+7-927-117-92-01","+7-937-225-74-78"],"priceRange":"от 50 RUB","address":{"@type":"PostalAddress","addressLocality":"Краснодар","addressRegion":"Краснодарский край","addressCountry":"RU"},"openingHours":"Mo-Su 00:00-23:59"}
-</script>
-<style>
-  :root{--bg:#111317;--card:#1a1d24;--line:#2b303b;--gold:#f59e0b;--txt:#f3f4f6;--sub:#9ca3af}
-  *{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,-apple-system,sans-serif}
-  body{background:var(--bg);color:var(--txt);line-height:1.55}
-  a{color:inherit;text-decoration:none}
-  .wrap{max-width:1140px;margin:0 auto;padding:0 18px}
-  .top{background:var(--card);border-bottom:1px solid var(--line);padding:14px 0;position:sticky;top:0;z-index:50}
-  .row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
-  .brand{font-weight:900;font-size:20px;display:flex;align-items:center;gap:8px}
-  .mark{background:var(--gold);color:#111;padding:3px 8px;border-radius:5px}
-  .tels{display:flex;flex-wrap:wrap;gap:14px;font-size:14px}
-  .tels b{display:block;color:#fff}
-  .tels small{color:var(--sub);font-size:11px}
-  .btn{display:inline-block;padding:10px 16px;border-radius:7px;font-weight:700;font-size:14px;border:none;cursor:pointer}
-  .btn-g{background:var(--gold);color:#111}
-  .btn-d{background:#262b35;color:#fff;border:1px solid var(--line)}
-  .hero{padding:56px 0 46px;background:radial-gradient(circle at top left,#1f242d,var(--bg))}
-  .pill{display:inline-block;background:#262b35;color:var(--gold);padding:4px 12px;border-radius:20px;font-size:13px;font-weight:600;margin-bottom:14px}
-  h1{font-size:36px;line-height:1.2;margin-bottom:16px;max-width:760px}
-  .desc{color:#d1d5db;font-size:17px;max-width:680px;margin-bottom:24px}
-  .box-msg{background:var(--card);border:1px solid var(--line);padding:16px;border-radius:10px;display:inline-block}
-  .btns-msg{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-  .m-max{background:#4f46e5;color:#fff}.m-tg{background:#0284c7;color:#fff}.m-wa{background:#16a34a;color:#fff}
-  section{padding:48px 0;border-top:1px solid #1e222b}
-  h2{font-size:26px;margin-bottom:8px}
-  .sub{color:var(--sub);margin-bottom:24px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px}
-  .card h3{font-size:19px;margin:6px 0 8px}
-  .card p{color:var(--sub);font-size:14px}
-  .tbl{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
-  .tbl th,.tbl td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line);font-size:15px}
-  .tbl th{background:#222731;color:var(--gold)}
-  .gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
-  .item{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
-  .item img{width:100%;height:200px;object-fit:cover;display:block;background:#222731}
-  .cap{padding:14px}
-  .cap h4{font-size:15px;margin-bottom:4px}
-  .cap p{font-size:13px;color:var(--sub)}
-  .frm{max-width:580px;margin:0 auto;background:var(--card);border:1px solid var(--line);padding:26px;border-radius:12px}
-  .fld{width:100%;padding:11px;margin:6px 0 14px;border-radius:7px;border:1px solid var(--line);background:var(--bg);color:#fff}
-  footer{background:#0c0e11;border-top:1px solid var(--line);padding:32px 0;text-align:center;color:var(--sub);font-size:14px}
-  #msg-pop{visibility:hidden;position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--gold);color:#111;padding:12px 18px;border-radius:8px;font-weight:700;z-index:99}
-  #msg-pop.on{visibility:visible}
-  @media(max-width:640px){h1{font-size:26px}}
-</style>
-</head>
 <body>
 <div id="msg-pop"></div>
 <header class="top">
   <div class="wrap row">
     <a href="/" class="brand"><span class="mark">DK</span> DEKOR-KRD</a>
     <div class="tels">
-      <a href="tel:+79054086759"><b>+7 (905) 408-67-59</b><small>Приём заказов / Краснодар</small></a>
-      <a href="tel:+79271179201"><b>+7 (927) 117-92-01</b><small>MAX / Telegram / WhatsApp</small></a>
-      <a href="tel:+79372257478"><b>+7 (937) 225-74-78</b><small>Звонки по цеху</small></a>
+      <a href="tel:+79054086759"><b>+7 (905) 408-67-59</b><small>Заказы • Краснодар</small></a>
+      <a href="tel:+79271179201"><b>+7 (927) 117-92-01</b><small>MAX / TG / WA</small></a>
+      <a href="tel:+79372257478"><b>+7 (937) 225-74-78</b><small>Цех 24/7</small></a>
     </div>
     <div class="row">
       <a href="#prices" class="btn btn-d">Цены</a>
@@ -78,30 +17,30 @@
 </header>
 <section class="hero">
   <div class="wrap">
-    <span class="pill">Собственный цех в Краснодаре • Работаем без выходных</span>
-    <h1>Крупноформатный ЧПУ-раскрой 2000×4000 мм и 3D-фасады из АКП в Краснодаре</h1>
-    <p class="desc">Фрезеровка композита АКП от 50 ₽/пог.м, раскрой ПВХ, акрила, фанеры и массива, изготовление объёмных фасадных кассет и термоформинг акрилового камня.</p>
+    <span class="pill">Производство в Краснодаре • Без выходных</span>
+    <h1>Фрезеровка на ЧПУ 2000×4000 мм и 3D-фасады из АКП</h1>
+    <p class="desc">Раскрой композита от 50 ₽/м, пластиков, фанеры, массива. Объёмные кассеты и гнутьё искусственного камня.</p>
     <div class="box-msg">
-      <p>Присылайте чертежи (DXF, DWG, CDR) на расчёт: <b>+7 (927) 117-92-01</b></p>
+      <p>Макеты на расчёт (DXF, DWG, CDR): <b>+7 (927) 117-92-01</b></p>
       <div class="btns-msg">
         <button type="button" onclick="copyMax()" class="btn m-max">Скопировать для MAX</button>
-        <button type="button" onclick="openTG()" class="btn m-tg">Написать в Telegram</button>
-        <button type="button" onclick="openWA()" class="btn m-wa">Написать в WhatsApp</button>
-        <a href="#order" class="btn btn-g">Оставить заявку</a>
+        <button type="button" onclick="openTG()" class="btn m-tg">Telegram</button>
+        <button type="button" onclick="openWA()" class="btn m-wa">WhatsApp</button>
+        <a href="#order" class="btn btn-g">Заявка</a>
       </div>
     </div>
   </div>
 </section>
 <section id="prices">
   <div class="wrap">
-    <h2>Прайс на фрезеровку и раскрой (поле 2000×4000 мм)</h2>
-    <p class="sub">Принимаем файлы DXF, DWG, CDR. Работаем в Краснодаре ежедневно.</p>
+    <h2>Стоимость раскроя (поле 2000×4000 мм)</h2>
+    <p class="sub">Работаем с файлами DXF, DWG, CDR ежедневно.</p>
     <table class="tbl">
-      <tr><th>Материал и операция</th><th>Цена за пог.м</th></tr>
-      <tr><td>Композитные панели АКП (раскрой и пазовка)</td><td>от 50 ₽</td></tr>
-      <tr><td>ПВХ-пластик, оргстекло, поликарбонат</td><td>от 45 ₽</td></tr>
-      <tr><td>Фанера и массив дерева</td><td>от 60 ₽</td></tr>
-      <tr><td>3D-фасады из АКП и термоформинг камня</td><td>по проекту</td></tr>
+      <tr><th>Материал</th><th>Цена за м</th></tr>
+      <tr><td>Композит АКП (резка и паз)</td><td>от 50 ₽</td></tr>
+      <tr><td>ПВХ, акрил, поликарбонат</td><td>от 45 ₽</td></tr>
+      <tr><td>Фанера и дерево</td><td>от 60 ₽</td></tr>
+      <tr><td>3D-кассеты и акриловый камень</td><td>по макету</td></tr>
     </table>
   </div>
 </section>
@@ -109,65 +48,95 @@
   <div class="wrap">
     <h2>Направления работы</h2>
     <div class="grid">
-      <div class="card"><h3>Фасады и входные группы</h3><p>Объёмные полигональные кассеты из АКП с подсветкой, перфорация, реечные системы.</p></div>
-      <div class="card"><h3>Акриловый камень и декор</h3><p>Термоформинг искусственного камня, столешницы, подоконники, резные панели и светильники.</p></div>
-      <div class="card"><h3>Крупноформатный ЧПУ-раскрой</h3><p>Точная резка АКП, ПВХ, акрила, фанеры и массива на станке 2000×4000 мм.</p></div>
+      <div class="card"><h3>Фасады из АКП</h3><p>Объёмные кассеты, перфорация и рейки.</p></div>
+      <div class="card"><h3>Камень и декор</h3><p>Гнутьё камня, столешницы и светильники.</p></div>
+      <div class="card"><h3>ЧПУ-раскрой</h3><p>Резка листов 2000×4000 мм без выходных.</p></div>
     </div>
   </div>
 </section>
 <section id="works">
   <div class="wrap">
-    <h2>Примеры наших работ</h2>
+    <h2>Наши проекты</h2>
     <div class="gal">
-      <div class="item"><img src="images/1" alt="3D ворота АКП"><div class="cap"><h4>Полигональные 3D-ворота</h4><p>Алюминиевый композит с подсветкой</p></div></div>
-      <div class="item"><img src="images/2" alt="Входная группа"><div class="cap"><h4>Входная группа с 3D-кассетами</h4><p>Раскрой и монтаж композита АКП</p></div></div>
-      <div class="item"><img src="images/3" alt="Фасад здания"><div class="cap"><h4>Оформление фасадов АКП</h4><p>Нестандартные кассеты под ключ</p></div></div>
-      <div class="item"><img src="images/4" alt="Полигональный фриз"><div class="cap"><h4>Объёмный фриз из АКП</h4><p>Геометрические 3D-панели</p></div></div>
-      <div class="item"><img src="images/5" alt="Монтаж кассет"><div class="cap"><h4>Облицовка входной группы</h4><p>Точная подгонка панелей на каркас</p></div></div>
+      <div class="item"><img src="images/1" alt="Ворота"><div class="cap"><h4>3D-ворота</h4><p>Композит с подсветкой</p></div></div>
+      <div class="item"><img src="images/2" alt="Вход"><div class="cap"><h4>Входная группа</h4><p>Кассеты из АКП</p></div></div>
+      <div class="item"><img src="images/3" alt="Фасад"><div class="cap"><h4>Фасад здания</h4><p>Облицовка под ключ</p></div></div>
+      <div class="item"><img src="images/4" alt="Фриз"><div class="cap"><h4>Объёмный фриз</h4><p>Геометрические панели</p></div></div>
+      <div class="item"><img src="images/5" alt="Монтаж"><div class="cap"><h4>Монтаж кассет</h4><p>Подгонка на каркас</p></div></div>
     </div>
   </div>
 </section>
-<section><div class="wrap">
-<h2>Дополнительные проекты</h2>
-<div class="gal">
-  <div class="item"><img src="images/6" alt="Реечные фасады"><div class="cap"><h4>Реечные фасады</h4><p>Композит с текстурой дерева</p></div></div>
-  <div class="item"><img src="images/7" alt="Акриловый камень"><div class="cap"><h4>Гибка камня</h4><p>Подоконники и сложные формы</p></div></div>
-  <div class="item"><img src="images/8" alt="Перегородки"><div class="cap"><h4>Резные панели</h4><p>Изделия из камня и фанеры</p></div></div>
-  <div class="item"><img src="images/9" alt="Светильники"><div class="cap"><h4>Авторский свет</h4><p>Светильники из дерева и камня</p></div></div>
-  <div class="item"><img src="images/10" alt="Проект цеха"><div class="cap"><h4>Комплексные заказы</h4><p>От 3D-модели до монтажа</p></div></div>
-</div>
-</div></section>
-<section id="order"><div class="wrap">
-<h2>Сотрудничество и расчёт</h2>
-<div class="grid" style="margin-bottom:24px">
-  <div class="card"><h3>Дизайнерам</h3><p>Адаптируем эскизы под раскрой на столе 2000×4000 мм.</p></div>
-  <div class="card"><h3>Рекламщикам</h3><p>Быстрая резка АКП, ПВХ и акрила без выходных.</p></div>
-  <div class="card"><h3>Строителям</h3><p>Изготовление 3D-кассет с маркировкой для монтажа.</p></div>
-</div>
-<div class="frm">
-  <input id="u_name" class="fld" placeholder="Имя или компания">
-  <input id="u_tel" class="fld" placeholder="Телефон *">
-  <textarea id="u_txt" class="fld" rows="3" placeholder="Материал, размеры, тираж *"></textarea>
-  <div class="btns-msg">
-    <button type="button" onclick="copyMax()" class="btn m-max">В MAX (копировать)</button>
-    <button type="button" onclick="openTG()" class="btn m-tg">В Telegram</button>
-    <button type="button" onclick="openWA()" class="btn m-wa">В WhatsApp</button>
+<section>
+  <div class="wrap">
+    <h2>Дополнительные проекты</h2>
+    <div class="gal">
+      <div class="item"><img src="images/6" alt="Рейки"><div class="cap"><h4>Реечные фасады</h4><p>Композит под дерево</p></div></div>
+      <div class="item"><img src="images/7" alt="Камень"><div class="cap"><h4>Гибка камня</h4><p>Подоконники и формы</p></div></div>
+      <div class="item"><img src="images/8" alt="Перегородки"><div class="cap"><h4>Резные панели</h4><p>Камень и фанера</p></div></div>
+      <div class="item"><img src="images/9" alt="Свет"><div class="cap"><h4>Авторский свет</h4><p>Дерево и камень</p></div></div>
+      <div class="item"><img src="images/10" alt="Комплекс"><div class="cap"><h4>Комплекс работ</h4><p>От модели до монтажа</p></div></div>
+    </div>
+  </div>
+</section>
+<section id="order">
+  <div class="wrap">
+    <div class="frm">
+      <h2>Заявка на расчёт</h2>
+      <p class="sub">Оставьте контакт — свяжемся и посчитаем стоимость.</p>
+      <input id="f-name" class="fld" placeholder="Ваше имя">
+      <input id="f-tel" class="fld" placeholder="Телефон / Telegram / WhatsApp">
+      <textarea id="f-msg" class="fld" rows="3" placeholder="Материал, толщина, задача"></textarea>
+      <button type="button" onclick="sendOrd()" class="btn btn-g" style="width:100%">Отправить в Telegram</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><b>DEKOR-KRD</b> — ЧПУ-раскрой 2000×4000 мм и 3D-декор в Краснодаре (24/7 без выходных)</p>
+    <p style="margin:8px 0">+7 (905) 408-67-59 • +7 (927) 117-92-01 • +7 (937) 225-74-78</p>
+    <p>© 2026 Чалян Армен Серёжаевич (Dekor-KRD)</p>
+  </div>
+</footer>
+<div id="lb">
+  <span id="lb-x" title="Закрыть">&times;</span>
+  <img id="lb-img" src="" alt="Фото">
+  <div id="lb-bar">
+    <button type="button" id="z-out">−</button>
+    <span id="z-txt" style="color:#fff;font-size:14px">100%</span>
+    <button type="button" id="z-in">+</button>
   </div>
 </div>
-</div></section>
-<footer><div class="wrap">
-<p><b>DEKOR-KRD</b> — ЧПУ-раскрой и 3D-декор в Краснодаре (без выходных)</p>
-<p style="margin:8px 0">+7 (905) 408-67-59 • +7 (927) 117-92-01 • +7 (937) 225-74-78</p>
-<p>© 2026 Чалян Армен Серёжаевич (Dekor-KRD)</p>
-</div></footer>
 <script>
-var tel = '79271179201';
-var metrikaId = '114915303';
-function showPop(t){var e=document.getElementById('msg-pop');e.innerText=t;e.className='on';setTimeout(function(){e.className='';},3000);}
-function getMsg(){var n=document.getElementById('u_name').value,p=document.getElementById('u_tel').value,d=document.getElementById('u_txt').value;return 'Заявка Dekor-KRD\nИмя: '+n+'\nТел: '+p+'\nЗадача: '+d;}
-function copyMax(){navigator.clipboard.writeText('+'+tel);showPop('Номер +'+tel+' скопирован для MAX');}
-function openTG(){var u=['https:','','t.me','+'+tel].join('/')+'?text='+encodeURIComponent(getMsg());window.open(u,'_blank');}
-function openWA(){var u=['https:','','wa.me',tel].join('/')+'?text='+encodeURIComponent(getMsg());window.open(u,'_blank');}
-new Image().src=['https:','','mc.yandex.ru','watch',metrikaId].join('/');
+function pop(t){const p=document.getElementById('msg-pop');p.textContent=t;p.classList.add('on');setTimeout(()=>p.classList.remove('on'),2600)}
+function copyMax(){navigator.clipboard.writeText('+79271179201');pop('Номер +7 (927) 117-92-01 скопирован для MAX')}
+function openTG(){window.open('https://t.me')}
+function openWA(){window.open('https://wa.me')}
+function sendOrd(){
+  const n=document.getElementById('f-name').value.trim(),t=document.getElementById('f-tel').value.trim(),m=document.getElementById('f-msg').value.trim();
+  if(!t){pop('Укажите телефон или мессенджер');return}
+  const txt=encodeURIComponent(`Заявка Dekor-KRD:\nИмя: ${n||'-'}\nКонтакт: ${t}\nЗадача: ${m||'-'}`);
+  window.open(`https://t.me{txt}`,'_blank');
+}
+(()=>{
+  const lb=document.getElementById('lb'),im=document.getElementById('lb-img'),zt=document.getElementById('z-txt');
+  let s=1,d=false,sx=0,sy=0,tx=0,ty=0;
+  const upd=()=>{if(s===1){tx=0;ty=0}im.style.transform=`translate(${tx}px,${ty}px) scale(${s})`;zt.textContent=Math.round(s*100)+'%'};
+  document.querySelectorAll('.item img').forEach(el=>el.onclick=()=>{im.src=el.src;s=1;upd();lb.classList.add('on')});
+  document.getElementById('lb-x').onclick=()=>lb.classList.remove('on');
+  lb.onclick=e=>{if(e.target===lb)lb.classList.remove('on')};
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+  document.getElementById('z-in').onclick=e=>{e.stopPropagation();s=Math.min(5,s+.5);upd()};
+  document.getElementById('z-out').onclick=e=>{e.stopPropagation();s=Math.max(1,s-.5);upd()};
+  lb.onwheel=e=>{e.preventDefault();s=Math.min(Math.max(1,s+(e.deltaY>0?-.3:.3)),5);upd()};
+  im.ondblclick=()=>{s=s>1?1:2.5;upd()};
+  im.onmousedown=e=>{if(s>1){d=true;sx=e.clientX-tx;sy=e.clientY-ty}};
+  window.onmousemove=e=>{if(d){tx=e.clientX-sx;ty=e.clientY-sy;upd()}};
+  window.onmouseup=()=>d=false;
+  im.ontouchstart=e=>{if(s>1&&e.touches.length===1){d=true;sx=e.touches[0].clientX-tx;sy=e.touches[0].clientY-ty}};
+  im.ontouchmove=e=>{if(d&&e.touches.length===1){tx=e.touches[0].clientX-sx;ty=e.touches[0].clientY-sy;upd()}};
+  im.ontouchend=()=>d=false;
+})();
 </script>
-</body></html>
+</body>
+</html>
