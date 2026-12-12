@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DEKOR-KRD — ЧПУ-раскрой 2000×4000 мм и 3D-фасады из АКП в Краснодаре</title>
+    <meta name="description" content="Цех ЧПУ резки и фрезеровки 2000×4000 мм в Краснодаре без выходных. Композит АКП от 50 руб/м, ПВХ, акрил, фанера, массив, полигональные 3D-фасады.">
+    <link rel="canonical" href="https://dekor-23.ru">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0f12' stroke='%23f59e0b' stroke-width='4'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial, sans-serif' font-weight='bold' font-size='28' fill='%23f59e0b'%3EDK%3C/text%3E%3C/svg%3E">
+    <link rel="icon" type="image/png" sizes="144x144" href="https://dekor-23.ru/favicon.png">
+    <link rel="shortcut icon" type="image/png" href="https://dekor-23.ru/favicon.png">
+    <meta property="og:title" content="DEKOR-KRD — ЧПУ раскрой 2000×4000 мм и 3D-фасады в Краснодаре">
+    <meta property="og:image" content="https://dekor-23.ru/images/1.jpg">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Dekor-KRD",
+      "founder": "Чалян Армен Серёжаевич",
+      "url": "https://dekor-23.ru",
+      "image": "https://dekor-23.ru/images/1.jpg",
+      "telephone": [
+        "+7-905-408-67-59",
+        "+7-927-117-92-01",
+        "+7-937-225-74-78"
+      ],
+      "priceRange": "от 50 RUB",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Краснодар",
+        "addressRegion": "Краснодарский край",
+        "addressCountry": "RU"
+      },
+      "openingHours": "Mo-Su 00:00-23:59"
+    }
+    </script>
+    <style>
+        :root {
+            --bg-main: #0b0d10;
+            --bg-card: #15181e;
+            --bg-card-hover: #1c2028;
+            --accent: #f59e0b;
+            --accent-hover: #d97706;
+            --text-main: #f3f4f6;
+            --text-muted: #9ca3af;
+            --border: #262b34;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background-color: rgba(11, 13, 16, 0.96);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(8px);
+        }
+
+        .header-inner {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+            gap: 15px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .logo-badge {
+            background: var(--accent);
+            color: #000;
+            font-weight: 900;
+            font-size: 20px;
+            padding: 6px 10px;
+            border-radius: 8px;
+            letter-spacing: 1px;
+        }
+
+        .logo-text {
+            font-size: 22px;
+            font-weight: 800;
+            color: var(--text-main);
+            letter-spacing: 0.5px;
+        }
+
+        .logo-sub {
+            font-size: 12px;
+            color: var(--accent);
+            display: block;
+            font-weight: 600;
+        }
+
+        .header-contacts {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .phones-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+
+        .phone-link {
+            color: var(--text-main);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: color 0.2s;
+            white-space: nowrap;
+        }
+
+        .phone-link:hover {
+            color: var(--accent);
+        }
+
+        .messengers {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .btn-msg {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            text-decoration: none;
+            cursor: pointer;
+            border: none;
+            transition: transform 0.15s, opacity 0.2s;
+        }
+
+        .btn-msg:hover {
+            transform: translateY(-1px);
+            opacity: 0.92;
+        }
+
+        .btn-wa {
+            background-color: #25D366;
+            color: #000;
+        }
+
+        .btn-tg {
+            background-color: #229ED9;
+            color: #fff;
+        }
+
+        .btn-max {
+            background-color: var(--accent);
+            color: #000;
+        }
+
+        .toast {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background: var(--accent);
+            color: #000;
+            font-weight: 700;
+            padding: 12px 20px;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+            opacity: 0;
+            pointer-events: none;
+            transform: translateY(15px);
+            transition: all 0.3s ease;
+            z-index: 9999;
+        }
+
+        .toast.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .hero {
+            padding: 70px 0 60px;
+            border-bottom: 1px solid var(--border);
+            background: radial-gradient(circle at top right, rgba(245, 158, 11, 0.08), transparent 50%);
+        }
+
+        .badge-work {
+            display: inline-block;
+            background: rgba(245, 158, 11, 0.15);
+            color: var(--accent);
+            border: 1px solid rgba(245, 158, 11, 0.35);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: clamp(28px, 4.5vw, 48px);
+            line-height: 1.15;
+            font-weight: 800;
+            margin-bottom: 20px;
+            max-width: 850px;
+        }
+
+        .hero h1 span {
+            color: var(--accent);
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: var(--text-muted);
+            max-width: 720px;
+            margin-bottom: 32px;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-bottom: 45px;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: #000;
+            padding: 15px 28px;
+            border-radius: 10px;
+            font-weight: 800;
+            font-size: 16px;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 15px 28px;
+            border-radius: 10px;
+            font-weight: 700;
+            font-size: 16px;
+            text-decoration: none;
+            transition: border-color 0.2s, color 0.2s;
+        }
+
+        .btn-outline:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 18px;
+        }
+
+        .feature-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        .feature-card h3 {
+            color: var(--accent);
+            font-size: 17px;
+            margin-bottom: 6px;
+        }
+
+        .feature-card p {
+            font-size: 14px;
+            color: var(--text-muted);
+            margin: 0;
+        }
+
+        section {
+            padding: 65px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .section-title {
+            font-size: clamp(24px, 3vw, 34px);
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .section-title span {
+            color: var(--accent);
+        }
+
+        .section-desc {
+            color: var(--text-muted);
+            margin-bottom: 35px;
+            max-width: 680px;
+        }
+
+        .table-wrap {
+            overflow-x: auto;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        th, td {
+            padding: 18px 22px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        th {
+            background: #1a1e26;
+            color: var(--accent);
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        tr:hover td {
+            background: var(--bg-card-hover);
+        }
+
+        .price-tag {
+            font-weight: 800;
+            color: var(--accent);
+            font-size: 18px;
+            white-space: nowrap;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 16px;
+        }
+
+        .gallery-item {
+            position: relative;
+            aspect-ratio: 4 / 3;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            overflow: hidden;
+            cursor: zoom-in;
+            transition: border-color 0.2s, transform 0.2s;
+        }
+
+        .gallery-item:hover {
+            border-color: var(--accent);
+            transform: translateY(-2px);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.35s ease;
+            cursor: zoom-in;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+
+        .gallery-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
+            color: #fff;
+            font-size: 13px;
+            padding: 20px 12px 10px;
+            font-weight: 600;
+            pointer-events: none;
+        }
+
+        .order-box {
+            display: grid;
+            grid-template-columns: 1fr 1.1fr;
+            gap: 35px;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 36px;
+        }
+
+        @media (max-width: 820px) {
+            .order-box {
+                grid-template-columns: 1fr;
+                padding: 24px;
+            }
+        }
+
+        .order-info h3 {
+            font-size: 24px;
+            margin-bottom: 12px;
+        }
+
+        .order-info p {
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+
+        .order-contacts-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 22px;
+        }
+
+        .order-contacts-list a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 17px;
+        }
+
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 6px;
+            color: var(--text-main);
+        }
+
+        .form-control {
+            width: 100%;
+            background: var(--bg-main);
+            border: 1px solid var(--border);
+            color: var(--text-main);
+            padding: 13px 15px;
+            border-radius: 10px;
+            font-size: 15px;
+            font-family: inherit;
+            transition: border-color 0.2s;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+
+        textarea.form-control {
+            min-height: 100px;
+            resize: vertical;
+        }
+
+        .send-actions {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-top: 8px;
+        }
+
+        @media (max-width: 480px) {
+            .send-actions {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .btn-send-tg {
+            background-color: #229ED9;
+            color: #fff;
+            padding: 14px 18px;
+            border-radius: 10px;
+            font-weight: 800;
+            font-size: 15px;
+            border: none;
+            cursor: pointer;
+            transition: opacity 0.2s;
+        }
+
+        .btn-send-tg:hover {
+            opacity: 0.92;
+        }
+
+        .btn-send-wa {
+            background-color: #25D366;
+            color: #000;
+            padding: 14px 18px;
+            border-radius: 10px;
+            font-weight: 800;
+            font-size: 15px;
+            border: none;
+            cursor: pointer;
+            transition: opacity 0.2s;
+        }
+
+        .btn-send-wa:hover {
+            opacity: 0.92;
+        }
+
+        .btn-send-max {
+            grid-column: 1 / -1;
+            background-color: var(--accent);
+            color: #000;
+            padding: 13px 18px;
+            border-radius: 10px;
+            font-weight: 800;
+            font-size: 15px;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .btn-send-max:hover {
+            background-color: var(--accent-hover);
+        }
+
+        footer {
+            padding: 35px 0;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        footer strong {
+            color: var(--accent);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container header-inner">
+            <a href="#" class="logo">
+                <span class="logo-badge">DK</span>
+                <div>
+                    <span class="logo-text">DEKOR-KRD</span>
+                    <span class="logo-sub">Краснодар • Без выходных</span>
+                </div>
+            </a>
+
+            <div class="header-contacts">
+                <div class="phones-list">
+                    <a href="tel:+79054086759" class="phone-link">+7 (905) 408-67-59</a>
+                    <a href="tel:+79271179201" class="phone-link">+7 (927) 117-92-01</a>
+                    <a href="tel:+79372257478" class="phone-link">+7 (937) 225-74-78</a>
+                </div>
+
+                <div class="messengers">
+                    <button type="button" class="btn-msg btn-max" onclick="copyMaxNumber()" title="Скопировать номер для поиска в MAX">MAX</button>
+                    <a href="https://t.me/+79271179201" target="_blank" rel="noopener" class="btn-msg btn-tg">Telegram</a>
+                    <a href="https://wa.me/79271179201" target="_blank" rel="noopener" class="btn-msg btn-wa">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div id="toast" class="toast">Номер +7 (927) 117-92-01 скопирован</div>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="badge-work">Производство в Краснодаре • Работаем ежедневно без выходных</div>
+                <h1>ЧПУ-раскрой <span>2000×4000 мм</span> и 3D-фасады из АКП под ключ</h1>
+                <p>Высокоточная фрезеровка, пазовка, гравировка и раскрой листовых материалов на профессиональном станке с большим полем. Изготавливаем объёмные 3D-кассеты, входные группы и рекламные конструкции.</p>
+
+                <div class="hero-actions">
+                    <a href="#order" class="btn-primary">Рассчитать стоимость</a>
+                    <a href="#gallery" class="btn-outline">Смотреть наши работы</a>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <h3>Поле 2000 × 4000 мм</h3>
+                        <p>Обработка крупноформатных листов целиком без лишних стыков и потери точности.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>3D-фасады из АКП</h3>
+                        <p>Полигональные кассеты, перфорация и подготовка развёрток для облицовки зданий.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Любые тиражи</h3>
+                        <p>Работаем как с единичными дизайнерскими изделиями, так и с серийными заказами.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Без выходных</h3>
+                        <p>Принимаем чертежи и запускаем раскрой 7 дней в неделю в Краснодаре.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="prices">
+            <div class="container">
+                <h2 class="section-title">Цены на <span>ЧПУ-раскрой</span> и фасады</h2>
+                <p class="section-desc">Итоговая стоимость зависит от толщины материала, сложности контура и объёма партии. Отправьте файл для точного расчёта.</p>
+
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Материал / Услуга</th>
+                                <th>Виды обработки</th>
+                                <th>Стоимость</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>АКП (алюминиевый композит)</strong></td>
+                                <td>Прямой и фигурный раскрой, V-образная фрезеровка под гибку, перфорация</td>
+                                <td class="price-tag">от 50 ₽/м</td>
+                            </tr>
+                            <tr>
+                                <td><strong>ПВХ / Акрил (оргстекло)</strong></td>
+                                <td>Резка букв, табличек, световых коробов, выставочных элементов</td>
+                                <td class="price-tag">от 45 ₽/м</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Фанера / Массив дерева</strong></td>
+                                <td>2D/3D-фрезеровка, мебельные заготовки, элементы интерьера и декора</td>
+                                <td class="price-tag">от 60 ₽/м</td>
+                            </tr>
+                            <tr>
+                                <td><strong>3D-фасады из АКП</strong></td>
+                                <td>Проектирование, развёртка, фрезеровка и сборка объёмных 3D-кассет</td>
+                                <td class="price-tag">по проекту</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery">
+            <div class="container">
+                <h2 class="section-title">Наши <span>работы</span></h2>
+                <p class="section-desc">Примеры фрезеровки композита, 3D-фасадов и резки листовых материалов. Нажмите на любое фото, чтобы увеличить.</p>
+
+                <div class="gallery-grid" id="galleryGrid">
+                    <div class="gallery-item" onclick="openZoom(0)">
+                        <img src="images/1.jpg" alt="DEKOR-KRD работа 1" onclick="event.stopPropagation(); openZoom(0)">
+                        <div class="gallery-caption">Проект #1 — Нажмите для увеличения</div>
+                    </div>
+                    <div class="gallery-item" onclick="openZoom(1)">
+                        <img src="images/2.jpg" alt="DEKOR-KRD работа 2" onclick="event.stopPropagation(); openZoom(1)">
+                        <div class="gallery-caption">Проект #2 — Нажмите для увеличения</div>
+                    </div>
+                    <div class="gallery-item" onclick="openZoom(2)">
+                        <img src="images/3.jpg" alt="DEKOR-KRD работа 3" onclick="event.stopPropagation(); openZoom(2)">
+                        <div class="gallery-caption">Проект #3 — Нажмите для увеличения</div>
+                    </div>
+                    <div class="gallery-item" onclick="openZoom(3)">
+                        <img src="images/4.jpg" alt="DEKOR-KRD работа 4" onclick="event.stopPropagation(); openZoom(3)">
+                        <div class="gallery-caption">Проект #4 — Нажмите для увеличения</div>
+                    </div>
+                    <div class="gallery-item" onclick="openZoom(4)">
+                        <img src="images/5.jpg" alt="DEKOR-KRD работа 5" onclick="event.stopPropagation(); openZoom(4)">
+                        <div class="gallery-caption">Проект #5 — Нажмите для увеличения</div>
+                    </div>
+                    <div class="gallery-item" onclick="openZoom(5)">
+                        <img src="images/6.jpg" alt="DEKOR-KRD работа 6" onclick="event.stopPropagation(); openZoom(5)">
+                        <div class="gallery-caption">Проект #6 — Нажмите для увеличения</div>
+                    </div>
+                    <div class="gallery-item" onclick="openZoom(6)">
+                        <img src="images/7.jpg" alt="DEKOR-KRD работа 7" onclick="event.stopPropagation(); openZoom(6)">
+                        <div class="gallery-caption">Проект #7 — Нажмите для увеличения</div>
+                    </div>
+                    <div class="gallery-item" onclick="openZoom(7)">
+                        <img src="images/8.jpg" alt="DEKOR-KRD работа 8" onclick="event.stopPropagation(); openZoom(7)">
+                        <div class="gallery-caption">Проект #8 — Нажмите для увеличения</div>
+                    </div>
+                    <div class="gallery-item" onclick="openZoom(8)">
+                        <img src="images/9.jpg" alt="DEKOR-KRD работа 9" onclick="event.stopPropagation(); openZoom(8)">
+                        <div class="gallery-caption">Проект #9 — Нажмите для увеличения</div>
+                    </div>
+                    <div class="gallery-item" onclick="openZoom(9)">
+                        <img src="images/10.jpg" alt="DEKOR-KRD работа 10" onclick="event.stopPropagation(); openZoom(9)">
+                        <div class="gallery-caption">Проект #10 — Нажмите для увеличения</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="order">
+            <div class="container">
+                <h2 class="section-title">Рассчитать <span>стоимость</span></h2>
+                <p class="section-desc">Заполните параметры заказа и нажмите удобную кнопку отправки — готовое сообщение сразу откроется в Telegram или WhatsApp.</p>
+
+                <div class="order-box">
+                    <div class="order-info">
+                        <h3>Быстрый расчёт по чертежу или размерам</h3>
+                        <p>Принимаем макеты DXF, DWG, CDR, PDF или эскизы от руки. Работаем ежедневно без выходных в Краснодаре.</p>
+
+                        <ul class="order-contacts-list">
+                            <li><a href="tel:+79054086759">+7 (905) 408-67-59</a></li>
+                            <li><a href="tel:+79271179201">+7 (927) 117-92-01</a></li>
+                            <li><a href="tel:+79372257478">+7 (937) 225-74-78</a></li>
+                        </ul>
+
+                        <div class="messengers">
+                            <button type="button" class="btn-msg btn-max" onclick="copyMaxNumber()" title="Скопировать номер для поиска в MAX">MAX</button>
+                            <a href="https://t.me/+79271179201" target="_blank" rel="noopener" class="btn-msg btn-tg">Telegram</a>
+                            <a href="https://wa.me/79271179201" target="_blank" rel="noopener" class="btn-msg btn-wa">WhatsApp</a>
+                        </div>
+                    </div>
+
+                    <div id="orderFormBox">
+                        <div class="form-group">
+                            <label for="userName">Ваше имя</label>
+                            <input type="text" id="userName" class="form-control" placeholder="Например, Алексей">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="userService">Материал / Услуга</label>
+                            <select id="userService" class="form-control">
+                                <option value="АКП (от 50 ₽/м)">АКП — алюминиевый композит (от 50 ₽/м)</option>
+                                <option value="ПВХ / Акрил (от 45 ₽/м)">ПВХ / Акрил (от 45 ₽/м)</option>
+                                <option value="Фанера / Массив (от 60 ₽/м)">Фанера / Массив дерева (от 60 ₽/м)</option>
+                                <option value="3D-фасады из АКП (по проекту)">3D-фасады из АКП (по проекту)</option>
+                                <option value="Другое">Другой материал / консультация</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="userComment">Комментарий к заказу</label>
+                            <textarea id="userComment" class="form-control" placeholder="Укажите толщину листа, примерный метраж или размеры деталей..."></textarea>
+                        </div>
+
+                        <div class="send-actions">
+                            <button type="button" class="btn-send-tg" onclick="sendToTelegram()">Отправить в Telegram</button>
+                            <button type="button" class="btn-send-wa" onclick="sendToWhatsApp()">Отправить в WhatsApp</button>
+                            <button type="button" class="btn-send-max" onclick="copyOrderForMax()">Скопировать текст заявки и номер для MAX</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p><strong>DEKOR-KRD</strong> — ЧПУ-раскрой 2000×4000 мм и 3D-фасады из АКП. Краснодар, работаем без выходных.</p>
+            <p>+7 (905) 408-67-59 • +7 (927) 117-92-01 • +7 (937) 225-74-78</p>
+            <p>© 2026 Чалян Армен Серёжаевич (Dekor-KRD)</p>
+        </div>
+    </footer>
+
+    <div id="zoomModal" onclick="if(event.target === this) closeZoom()" style="display: none; position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(0, 0, 0, 0.95); z-index: 999999; align-items: center; justify-content: center; padding: 20px;">
+        <button type="button" onclick="closeZoom()" aria-label="Закрыть" style="position: absolute; top: 20px; right: 26px; background: #f59e0b; color: #000; border: none; width: 46px; height: 46px; border-radius: 50%; font-size: 28px; font-weight: 900; cursor: pointer; line-height: 1; z-index: 1000001;">&times;</button>
+        <button type="button" onclick="event.stopPropagation(); changeZoom(-1)" aria-label="Предыдущее фото" style="position: absolute; top: 50%; left: 20px; transform: translateY(-50%); background: rgba(21, 24, 30, 0.92); color: #f59e0b; border: 2px solid #f59e0b; width: 50px; height: 50px; border-radius: 50%; font-size: 22px; font-weight: bold; cursor: pointer; z-index: 1000001;">&#10094;</button>
+        <img id="zoomImg" src="" alt="Увеличенное фото работы" onclick="event.stopPropagation()" style="max-width: 92vw; max-height: 85vh; border-radius: 10px; border: 2px solid #f59e0b; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.9); object-fit: contain;">
+        <button type="button" onclick="event.stopPropagation(); changeZoom(1)" aria-label="Следующее фото" style="position: absolute; top: 50%; right: 20px; transform: translateY(-50%); background: rgba(21, 24, 30, 0.92); color: #f59e0b; border: 2px solid #f59e0b; width: 50px; height: 50px; border-radius: 50%; font-size: 22px; font-weight: bold; cursor: pointer; z-index: 1000001;">&#10095;</button>
+        <div id="zoomCounter" style="position: absolute; bottom: 20px; left: 50%; transform: translateX(-50%); background: rgba(21, 24, 30, 0.92); color: #f59e0b; border: 1px solid #262b34; padding: 6px 18px; border-radius: 20px; font-size: 14px; font-weight: 700;">1 / 10</div>
+    </div>
+
+    <script>
+        var galleryPhotos = [
+            "images/1.jpg",
+            "images/2.jpg",
+            "images/3.jpg",
+            "images/4.jpg",
+            "images/5.jpg",
+            "images/6.jpg",
+            "images/7.jpg",
+            "images/8.jpg",
+            "images/9.jpg",
+            "images/10.jpg"
+        ];
+        var currentPhotoIndex = 0;
+
+        function openZoom(index) {
+            currentPhotoIndex = index;
+            var modal = document.getElementById("zoomModal");
+            var img = document.getElementById("zoomImg");
+            var counter = document.getElementById("zoomCounter");
+            img.src = galleryPhotos[currentPhotoIndex];
+            counter.textContent = (currentPhotoIndex + 1) + " / " + galleryPhotos.length;
+            modal.style.setProperty("display", "flex", "important");
+            document.body.style.overflow = "hidden";
+        }
+
+        function closeZoom() {
+            var modal = document.getElementById("zoomModal");
+            modal.style.setProperty("display", "none", "important");
+            document.body.style.overflow = "";
+        }
+
+        function changeZoom(step) {
+            currentPhotoIndex = (currentPhotoIndex + step + galleryPhotos.length) % galleryPhotos.length;
+            var img = document.getElementById("zoomImg");
+            var counter = document.getElementById("zoomCounter");
+            img.src = galleryPhotos[currentPhotoIndex];
+            counter.textContent = (currentPhotoIndex + 1) + " / " + galleryPhotos.length;
+        }
+
+        document.addEventListener("keydown", function(e) {
+            var modal = document.getElementById("zoomModal");
+            if (modal.style.display !== "flex") return;
+            if (e.key === "Escape") closeZoom();
+            if (e.key === "ArrowLeft") changeZoom(-1);
+            if (e.key === "ArrowRight") changeZoom(1);
+        });
+
+        function showToastMessage(text) {
+            var toast = document.getElementById("toast");
+            if (!toast) return;
+            toast.textContent = text;
+            toast.classList.add("show");
+            setTimeout(function() { toast.classList.remove("show"); }, 3500);
+        }
+
+        function copyTextSafe(text, successMsg) {
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(text).then(function() {
+                    showToastMessage(successMsg);
+                });
+            } else {
+                var temp = document.createElement("textarea");
+                temp.value = text;
+                document.body.appendChild(temp);
+                temp.select();
+                document.execCommand("copy");
+                document.body.removeChild(temp);
+                showToastMessage(successMsg);
+            }
+        }
+
+        function copyMaxNumber() {
+            copyTextSafe("+7 (927) 117-92-01", "Номер +7 (927) 117-92-01 скопирован — вставьте его в поиск мессенджера MAX");
+        }
+
+        function buildOrderText() {
+            var name = document.getElementById("userName").value.trim() || "Не указано";
+            var service = document.getElementById("userService").value;
+            var comment = document.getElementById("userComment").value.trim() || "Без комментария";
+            return "Здравствуйте! Заявка с сайта DEKOR-KRD:\nИмя: " + name + "\nУслуга: " + service + "\nКомментарий: " + comment;
+        }
+
+        function sendToTelegram() {
+            var text = encodeURIComponent(buildOrderText());
+            window.open("https://t.me/+79271179201?text=" + text, "_blank");
+        }
+
+        function sendToWhatsApp() {
+            var text = encodeURIComponent(buildOrderText());
+            window.open("https://wa.me/79271179201?text=" + text, "_blank");
+        }
+
+        function copyOrderForMax() {
+            var fullText = "Номер для MAX: +7 (927) 117-92-01\n" + buildOrderText();
+            copyTextSafe(fullText, "Номер +7 (927) 117-92-01 и текст заявки скопированы для MAX");
+        }
+
+        // Счётчик Яндекс Метрики (ID: 114915303)
+        var metrikaId = "114915303";
+        new Image().src = ["https:", "", "mc.yandex.ru", "watch", metrikaId].join("/");
+    </script>
+</body>
+</html>
