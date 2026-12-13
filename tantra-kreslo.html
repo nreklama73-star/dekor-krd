@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Тантра-кресло (S-образный шезлонг) от производителя в Краснодаре — Dekor-KRD</title>
 <meta name="description" content="Изготовление эргономичных S-образных кресел-шезлонгов (тантра-кресел) премиум-класса на заказ в Краснодаре. Влагостойкий каркас 18-21 мм, гигиеничная экокожа, пошив за 3-5 дней. Опт от 20 000 руб.">
-<link rel="icon" type="image/png" sizes="144x144" href="https://dekor-23.ru">
-<link rel="icon" type="image/svg+xml" href="https://dekor-23.ru">
+<link rel="icon" type="image/png" sizes="144x144" href="favicon.png">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <meta property="og:title" content="Тантра-кресло (S-образный шезлонг) от производителя в Краснодаре — Dekor-KRD">
 <meta property="og:description" content="Усиленный влагостойкий каркас 18–21 мм без скрипа. Индивидуальный пошив в Краснодаре за 3–5 дней. Опт для магазинов от 20 000 ₽.">
 <meta property="og:image" content="https://dekor-23.ru">
-<meta property="og:url" content="https://dekor-23.ru">
+<meta property="og:url" content="https://dekor-23.ru/tantra-kreslo.html">
 <meta property="og:type" content="website">
 <style>
   *{box-sizing:border-box;margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif}
@@ -51,8 +51,8 @@
   .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
   .photo-card{background:#191c21;border:1px solid #2a2f37;border-radius:12px;overflow:hidden;cursor:pointer;transition:.2s}
   .photo-card:hover{border-color:#f59e0b;transform:translateY(-2px)}
-  .photo-wrap{height:230px;background:#22262e;overflow:hidden}
-  .photo-wrap img{width:100%;height:100%;object-fit:cover}
+  .photo-wrap{height:260px;background:#15181d;display:flex;align-items:center;justify-content:center;padding:8px}
+  .photo-wrap img{max-width:100%;max-height:100%;object-fit:contain;border-radius:6px}
   .photo-caption{padding:16px}
   .photo-caption h4{font-size:16px;margin-bottom:6px;color:#fff}
   .photo-caption p{font-size:13px;color:#9ca3af}
@@ -84,7 +84,7 @@
 
 <header>
   <div class="container nav">
-    <a href="https://dekor-23.ru/" class="logo">
+    <a href="index.html" class="logo">
       <span class="logo-badge">DK</span>
       <span>DEKOR-<span class="accent">KRD</span></span>
     </a>
@@ -99,6 +99,7 @@
       </div>
     </div>
     <div class="nav-btns">
+      <a href="index.html" class="btn btn-dark">На главную</a>
       <a href="#order" class="btn btn-orange">Заказать кресло</a>
     </div>
   </div>
@@ -129,32 +130,35 @@
         <p>Силовые рёбра вырезаются на ЧПУ-станке из влагостойкой фанеры 18–21 мм с шиповым соединением. Конструкция выдерживает нагрузку до 250 кг без расшатывания.</p>
       </div>
       <div class="card">
-        <span class="card-tag">02 • АНАТОМИЧЕСКАЯ ГЕОМЕТРИЯ</span>
-        <h3>Выверенный S-изгиб</h3>
-        <p>Точный радиус изгиба снимает нагрузку с поясницы и обеспечивает комфорт. Многослойный высокоплотный наполнитель (ППУ высокой жёсткости) держит форму много лет.</p>
+        <span class="card-tag">02 • АНАТОМИЧЕСКИЙ ИЗГИБ</span>
+        <h3>Правильная S-образная геометрия</h3>
+        <p>Углы наклона и радиусы рассчитаны для полной разгрузки поясницы и шейного отдела — комфортно как для отдыха, так и для парных практик.</p>
       </div>
       <div class="card">
         <span class="card-tag">03 • ГИГИЕНИЧНАЯ ОБИВКА</span>
-        <h3>Премиальная экокожа</h3>
-        <p>Влагостойкая мебельная экокожа с повышенной стойкостью к истиранию (от 100 000 циклов). Легко обрабатывается антисептиками, не впитывает влагу и запахи.</p>
+        <h3>Износостойкая экокожа и велюр</h3>
+        <p>Используем плотную мебельную экокожу повышенной истираемости: не впитывает влагу и масла, легко обрабатывается антисептиками и не трескается.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section>
+<section id="gallery">
   <div class="container">
-    <h2>Варианты исполнения</h2>
-    <p class="subtitle">Нажмите на фотографию, чтобы рассмотреть детали в полном размере. Изготовим в любом цвете под ваш интерьер.</p>
+    <h2>Фотографии и исполнение</h2>
+    <p class="subtitle">Нажмите на любое изображение, чтобы открыть его в полном размере.</p>
     <div class="gallery">
-      <div class="photo-card" onclick="openImg(this)">
-        <div class="photo-wrap"><img src="images/tantra-1.jpg" alt="Тантра-кресло классическое чёрное" onerror="this.src='images/1.jpg'"></div>
+      <div class="photo-card" onclick="openZoom('images/tantra-1.jpg')">
+        <div class="photo-wrap"><img src="images/tantra-1.jpg" alt="Тантра-кресло вид сбоку"></div>
         <div class="photo-caption">
-          <h4>Классика Noir (Чёрный мат)</h4>
-          <p>Строгий минималистичный силуэт. Универсальный вариант для спальни, апартаментов и приватных зон.</p>
+          <h4>Эргономичный S-профиль</h4>
+          <p>Анатомическая форма с плавными переходами для поддержки спины.</p>
         </div>
       </div>
-      <div class="photo-card" onclick="openImg(this)">
-        <div class="photo-wrap"><img src="images/tantra-2.jpg" alt="Тантра-кресло с каретной стяжкой" onerror="this.src='images/2.jpg'"></div>
+      <div class="photo-card" onclick="openZoom('images/tantra-2.jpg')">
+        <div class="photo-wrap"><img src="images/tantra-2.jpg" alt="Тантра-кресло в интерьере"></div>
         <div class="photo-caption">
-          <h4>Серия Prestige (Каретная стяжка)</h4>
+          <h4>Премиальная отделка</h4>
+          <p>Аккуратная строчка, плотный наполнитель высокой плотности без провалов.</p>
+        </div>
+      </div>
