@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DEKOR-KRD HoReCa — Посуда из ясеня для ресторанов и баров</title>
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23d49a5a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial, sans-serif' font-weight='bold' font-size='30' fill='%2314110f'%3EDK%3C/text%3E%3C/svg%3E">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <style>
 
         :root {
@@ -44,6 +44,11 @@
             align-items: center;
             gap: 10px;
         }
+        .brand-row {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
         .brand-group {
             display: flex;
             align-items: center;
@@ -75,15 +80,15 @@
         .nav-links {
             display: flex;
             flex-wrap: wrap;
-            gap: 10px;
+            gap: 8px;
             align-items: center;
         }
         .nav-btn {
             border: 1px solid var(--border);
             color: var(--text-main);
-            padding: 7px 12px;
+            padding: 7px 11px;
             border-radius: 6px;
-            font-size: 0.85rem;
+            font-size: 0.83rem;
             font-weight: 500;
             transition: 0.25s;
             text-align: center;
@@ -115,6 +120,15 @@
         .section { padding: 56px 0; border-top: 1px solid var(--border); }
         .section-title { font-size: 1.85rem; margin-bottom: 10px; line-height: 1.25; }
         .section-sub { color: var(--text-muted); margin-bottom: 36px; font-size: 1rem; }
+
+        .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+        .gallery img {
+            width: 100%;
+            height: 290px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 1px solid var(--border);
+        }
 
         .form-group { margin-bottom: 16px; }
         .form-group label { display: block; margin-bottom: 6px; font-size: 0.9rem; color: var(--text-muted); }
@@ -152,7 +166,7 @@
             display: none;
             position: fixed;
             inset: 0;
-            background: rgba(0,0,0,0.9);
+            background: rgba(0,0,0,0.92);
             z-index: 999;
             justify-content: center;
             align-items: center;
@@ -188,6 +202,8 @@
             .brand-row { display: flex; justify-content: space-between; align-items: center; width: 100%; }
             .nav-links { display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
             .nav-links a:last-child:nth-child(odd) { grid-column: span 2; }
+            .gallery { grid-template-columns: 1fr; }
+            .gallery img { height: 260px; }
             .footer-grid { grid-template-columns: 1fr; gap: 20px; }
             .section { padding: 42px 0; }
             .section-title { font-size: 1.55rem; }
@@ -230,6 +246,15 @@
         .b2b-card h3 { font-size: 1.15rem; margin-bottom: 8px; }
         .b2b-card p { color: var(--text-muted); font-size: 0.95rem; }
 
+        .horeca-gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+        .horeca-gallery img {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 1px solid var(--border);
+        }
+
         .specs-table {
             width: 100%;
             border-collapse: collapse;
@@ -256,9 +281,10 @@
         }
 
         @media (max-width: 768px) {
-            .hero, .grid-2, .b2b-form-wrap { grid-template-columns: 1fr; gap: 20px; }
+            .hero, .grid-2, .horeca-gallery, .b2b-form-wrap { grid-template-columns: 1fr; gap: 20px; }
             .hero { padding: 32px 0; }
             h1 { font-size: 1.85rem; }
+            .horeca-gallery img { height: 250px; }
             .specs-table, .specs-table tbody, .specs-table tr, .specs-table th, .specs-table td {
                 display: block;
                 width: 100%;
@@ -283,7 +309,8 @@
         </div>
         <nav class="nav-links">
             <a href="index.html" class="nav-btn">← На главную</a>
-            <a href="3d-fasady.html" class="nav-btn">3D-фасады</a>
+            <a href="poligonalnye-kassety.html" class="nav-btn">Полигональные кассеты</a>
+            <a href="tantra-kreslo.html" class="nav-btn">Кресло Тантра</a>
             <a href="#kp" class="nav-btn nav-btn-accent">Запросить прайс</a>
         </nav>
     </div>
@@ -297,7 +324,7 @@
         <a href="#kp" class="btn-primary">Получить оптовый прайс-лист</a>
     </div>
     <div class="hero-img">
-        <img src="photo-horeca.jpg" alt="Подача шашлыка на деревянном блюде на подставке" class="zoomable">
+        <img src="images/horeca-collage.jpg" alt="Подача блюд в ресторане на посуде из ясеня" class="zoomable">
     </div>
 </section>
 
@@ -322,6 +349,19 @@
                 <h3>Брендирование вашим логотипом</h3>
                 <p>Нанесём лазерную гравировку логотипа вашего ресторана на борт блюда или основание подставки.</p>
             </div>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2 class="section-title">Примеры подачи и конструкции</h2>
+        <p class="section-sub">Нажмите на фото, чтобы рассмотреть детали крупно</p>
+        <div class="horeca-gallery">
+            <img src="images/horeca-1.jpg" alt="Подача шашлыка на подставке из ясеня" class="zoomable">
+            <img src="images/horeca-2.jpg" alt="Сервировка закусок для ресторана" class="zoomable">
+            <img src="images/horeca-3.jpg" alt="Разборная подставка для блюда из ясеня" class="zoomable">
+            <img src="images/horeca-4.jpg" alt="Комплект деревянной посуды для HoReCa" class="zoomable">
         </div>
     </div>
 </section>
@@ -387,20 +427,23 @@
         <div class="footer-grid">
             <div class="footer-col">
                 <h4>DEKOR-KRD</h4>
-                <p>Столярное производство в Краснодаре. Изделия из натурального массива ясеня и 3D-фасады под заказ.</p>
+                <p>Производство в Краснодаре: изделия из натурального массива ясеня, полигональные кассеты, кресла Тантра и ЧПУ-фрезеровка.</p>
             </div>
             <div class="footer-col">
                 <h4>Телефоны для связи</h4>
                 <a href="tel:+79271179201">+7 (927) 117-92-01</a>
                 <a href="tel:+79054086759">+7 (905) 408-67-59</a>
                 <a href="tel:+79372257478">+7 (937) 225-74-78</a>
+                <a href="https://wa.me/79271179201" target="_blank" rel="noopener" style="color: var(--accent); margin-top: 6px;">Написать в WhatsApp →</a>
             </div>
             <div class="footer-col">
-                <h4>Мессенджеры и разделы</h4>
-                <a href="https://wa.me/79271179201" target="_blank" rel="noopener">Написать в WhatsApp</a>
-                <a href="https://t.me/krd_zakazy_73_bot" target="_blank" rel="noopener">Telegram-бот заказов</a>
-                <a href="horeca.html">Для ресторанов (HoReCa)</a>
-                <a href="3d-fasady.html">3D-фасады и декор</a>
+                <h4>Направления и каталоги</h4>
+                <a href="index.html">Посуда из ясеня (Главная)</a>
+                <a href="horeca.html">Посуда для ресторанов (HoReCa)</a>
+                <a href="poligonalnye-kassety.html">Полигональные кассеты</a>
+                <a href="tantra-kreslo.html">Кресло Тантра</a>
+                <a href="frezerovka-kompozita.html">Фрезеровка композита</a>
+                <a href="frezerovka-pvh-akrila.html">Фрезеровка ПВХ и акрила</a>
             </div>
         </div>
         <div class="footer-bottom">

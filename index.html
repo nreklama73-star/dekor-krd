@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DEKOR-KRD — Посуда и декор из массива ясеня в Краснодаре</title>
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23d49a5a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial, sans-serif' font-weight='bold' font-size='30' fill='%2314110f'%3EDK%3C/text%3E%3C/svg%3E">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <style>
 
         :root {
@@ -44,6 +44,11 @@
             align-items: center;
             gap: 10px;
         }
+        .brand-row {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
         .brand-group {
             display: flex;
             align-items: center;
@@ -75,15 +80,15 @@
         .nav-links {
             display: flex;
             flex-wrap: wrap;
-            gap: 10px;
+            gap: 8px;
             align-items: center;
         }
         .nav-btn {
             border: 1px solid var(--border);
             color: var(--text-main);
-            padding: 7px 12px;
+            padding: 7px 11px;
             border-radius: 6px;
-            font-size: 0.85rem;
+            font-size: 0.83rem;
             font-weight: 500;
             transition: 0.25s;
             text-align: center;
@@ -115,6 +120,15 @@
         .section { padding: 56px 0; border-top: 1px solid var(--border); }
         .section-title { font-size: 1.85rem; margin-bottom: 10px; line-height: 1.25; }
         .section-sub { color: var(--text-muted); margin-bottom: 36px; font-size: 1rem; }
+
+        .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+        .gallery img {
+            width: 100%;
+            height: 290px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 1px solid var(--border);
+        }
 
         .form-group { margin-bottom: 16px; }
         .form-group label { display: block; margin-bottom: 6px; font-size: 0.9rem; color: var(--text-muted); }
@@ -152,7 +166,7 @@
             display: none;
             position: fixed;
             inset: 0;
-            background: rgba(0,0,0,0.9);
+            background: rgba(0,0,0,0.92);
             z-index: 999;
             justify-content: center;
             align-items: center;
@@ -188,6 +202,8 @@
             .brand-row { display: flex; justify-content: space-between; align-items: center; width: 100%; }
             .nav-links { display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
             .nav-links a:last-child:nth-child(odd) { grid-column: span 2; }
+            .gallery { grid-template-columns: 1fr; }
+            .gallery img { height: 260px; }
             .footer-grid { grid-template-columns: 1fr; gap: 20px; }
             .section { padding: 42px 0; }
             .section-title { font-size: 1.55rem; }
@@ -210,7 +226,7 @@
             font-weight: 600;
             margin-bottom: 14px;
         }
-        h1 { font-size: 2.5rem; line-height: 1.15; margin-bottom: 16px; }
+        h1 { font-size: 2.45rem; line-height: 1.15; margin-bottom: 16px; }
         .hero p { color: var(--text-muted); font-size: 1.05rem; margin-bottom: 24px; }
         .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
         .hero-img img {
@@ -230,14 +246,21 @@
         .card h3 { color: var(--accent); margin-bottom: 10px; font-size: 1.2rem; }
         .card p { color: var(--text-muted); font-size: 0.95rem; }
 
-        .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-        .gallery img {
-            width: 100%;
-            height: 320px;
-            object-fit: cover;
-            border-radius: 10px;
+        .services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+        .service-card {
+            background: var(--bg-card);
             border: 1px solid var(--border);
+            border-radius: 12px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: 0.25s;
         }
+        .service-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+        .service-card img { width: 100%; height: 180px; object-fit: cover; }
+        .service-card-body { padding: 16px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+        .service-card h3 { font-size: 1.05rem; margin-bottom: 8px; color: var(--text-main); }
+        .service-card span { color: var(--accent); font-size: 0.88rem; font-weight: 600; }
 
         .order-box {
             background: var(--bg-card);
@@ -248,12 +271,17 @@
             border: 1px solid var(--border);
         }
 
+        @media (max-width: 900px) {
+            .services-grid { grid-template-columns: repeat(2, 1fr); }
+        }
         @media (max-width: 768px) {
             .hero { grid-template-columns: 1fr; padding: 32px 0; gap: 24px; }
             h1 { font-size: 1.9rem; }
-            .grid-3, .gallery { grid-template-columns: 1fr; }
-            .gallery img { height: 260px; }
+            .grid-3 { grid-template-columns: 1fr; }
             .hero-actions .btn-primary { width: 100%; }
+        }
+        @media (max-width: 480px) {
+            .services-grid { grid-template-columns: 1fr; }
         }
     </style>
 </head>
@@ -269,9 +297,9 @@
             <a href="tel:+79271179201" class="header-phone">+7 (927) 117-92-01</a>
         </div>
         <nav class="nav-links">
-            <a href="#advantages" class="nav-btn">Преимущества</a>
-            <a href="#gallery" class="nav-btn">Фото изделий</a>
-            <a href="3d-fasady.html" class="nav-btn">3D-фасады</a>
+            <a href="poligonalnye-kassety.html" class="nav-btn">Полигональные кассеты</a>
+            <a href="tantra-kreslo.html" class="nav-btn">Кресло Тантра</a>
+            <a href="frezerovka-kompozita.html" class="nav-btn">Фрезеровка ЧПУ</a>
             <a href="horeca.html" class="nav-btn nav-btn-accent">Для ресторанов (HoReCa) →</a>
         </nav>
     </div>
@@ -288,7 +316,7 @@
         </div>
     </div>
     <div class="hero-img">
-        <img src="photo-main.jpg" alt="Деревянная посуда на подставке из ясеня" class="zoomable">
+        <img src="images/1.jpg" alt="Деревянная посуда на подставке из ясеня" class="zoomable">
     </div>
 </section>
 
@@ -315,12 +343,55 @@
 
 <section id="gallery" class="section">
     <div class="container">
-        <h2 class="section-title" style="text-align: center;">Наши изделия</h2>
-        <p class="section-sub" style="text-align: center;">Нажмите на фото, чтобы рассмотреть детали крупно</p>
+        <h2 class="section-title" style="text-align: center;">Галерея наших изделий</h2>
+        <p class="section-sub" style="text-align: center;">Нажмите на любое фото, чтобы рассмотреть детали крупно</p>
         <div class="gallery">
-            <img src="photo-1.jpg" alt="Блюдо из ясеня на ножке" class="zoomable">
-            <img src="photo-2.jpg" alt="Сервировка мяса на деревянной посуде" class="zoomable">
-            <img src="photo-3.jpg" alt="Комплект из разных форм и разборная подставка" class="zoomable">
+            <img src="images/2.jpg" alt="Изделие из ясеня фото 2" class="zoomable">
+            <img src="images/3.jpg" alt="Изделие из ясеня фото 3" class="zoomable">
+            <img src="images/4.jpg" alt="Изделие из ясеня фото 4" class="zoomable">
+            <img src="images/5.jpg" alt="Изделие из ясеня фото 5" class="zoomable">
+            <img src="images/6.jpg" alt="Изделие из ясеня фото 6" class="zoomable">
+            <img src="images/7.jpg" alt="Изделие из ясеня фото 7" class="zoomable">
+            <img src="images/8.jpg" alt="Изделие из ясеня фото 8" class="zoomable">
+            <img src="images/9.jpg" alt="Изделие из ясеня фото 9" class="zoomable">
+            <img src="images/10.jpg" alt="Изделие из ясеня фото 10" class="zoomable">
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2 class="section-title" style="text-align: center;">Другие направления DEKOR-KRD</h2>
+        <p class="section-sub" style="text-align: center;">Перейдите в нужный каталог нашего производства</p>
+        <div class="services-grid">
+            <a href="horeca.html" class="service-card">
+                <img src="images/horeca-1.jpg" alt="Посуда для ресторанов HoReCa">
+                <div class="service-card-body">
+                    <h3>Для ресторанов (HoReCa)</h3>
+                    <span>Смотреть условия →</span>
+                </div>
+            </a>
+            <a href="poligonalnye-kassety.html" class="service-card">
+                <img src="images/poligon-1.jpg" alt="Полигональные кассеты">
+                <div class="service-card-body">
+                    <h3>Полигональные кассеты</h3>
+                    <span>Перейти в раздел →</span>
+                </div>
+            </a>
+            <a href="tantra-kreslo.html" class="service-card">
+                <img src="images/tantra-1.jpg" alt="Кресло Тантра">
+                <div class="service-card-body">
+                    <h3>Кресло Тантра</h3>
+                    <span>Перейти в раздел →</span>
+                </div>
+            </a>
+            <a href="frezerovka-kompozita.html" class="service-card">
+                <img src="images/poligon-2.jpg" alt="Фрезеровка композита, ПВХ и акрила">
+                <div class="service-card-body">
+                    <h3>ЧПУ фрезеровка материалов</h3>
+                    <span>Перейти в раздел →</span>
+                </div>
+            </a>
         </div>
     </div>
 </section>
@@ -357,20 +428,23 @@
         <div class="footer-grid">
             <div class="footer-col">
                 <h4>DEKOR-KRD</h4>
-                <p>Столярное производство в Краснодаре. Изделия из натурального массива ясеня и 3D-фасады под заказ.</p>
+                <p>Производство в Краснодаре: изделия из натурального массива ясеня, полигональные кассеты, кресла Тантра и ЧПУ-фрезеровка.</p>
             </div>
             <div class="footer-col">
                 <h4>Телефоны для связи</h4>
                 <a href="tel:+79271179201">+7 (927) 117-92-01</a>
                 <a href="tel:+79054086759">+7 (905) 408-67-59</a>
                 <a href="tel:+79372257478">+7 (937) 225-74-78</a>
+                <a href="https://wa.me/79271179201" target="_blank" rel="noopener" style="color: var(--accent); margin-top: 6px;">Написать в WhatsApp →</a>
             </div>
             <div class="footer-col">
-                <h4>Мессенджеры и разделы</h4>
-                <a href="https://wa.me/79271179201" target="_blank" rel="noopener">Написать в WhatsApp</a>
-                <a href="https://t.me/krd_zakazy_73_bot" target="_blank" rel="noopener">Telegram-бот заказов</a>
-                <a href="horeca.html">Для ресторанов (HoReCa)</a>
-                <a href="3d-fasady.html">3D-фасады и декор</a>
+                <h4>Направления и каталоги</h4>
+                <a href="index.html">Посуда из ясеня (Главная)</a>
+                <a href="horeca.html">Посуда для ресторанов (HoReCa)</a>
+                <a href="poligonalnye-kassety.html">Полигональные кассеты</a>
+                <a href="tantra-kreslo.html">Кресло Тантра</a>
+                <a href="frezerovka-kompozita.html">Фрезеровка композита</a>
+                <a href="frezerovka-pvh-akrila.html">Фрезеровка ПВХ и акрила</a>
             </div>
         </div>
         <div class="footer-bottom">
