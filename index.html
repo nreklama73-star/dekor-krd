@@ -2,10 +2,11 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-    <title>DEKOR-KRD — Посуда из массива ясеня | Подача, которая впечатляет</title>
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314110f' stroke='%23d49a5a' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia, serif' font-weight='bold' font-size='28' fill='%23d49a5a'%3EDK%3C/text%3E%3C/svg%3E">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DEKOR-KRD — Посуда и декор из массива ясеня в Краснодаре</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23d49a5a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial, sans-serif' font-weight='bold' font-size='30' fill='%2314110f'%3EDK%3C/text%3E%3C/svg%3E">
     <style>
+
         :root {
             --bg-dark: #14110f;
             --bg-card: #1f1a17;
@@ -17,20 +18,17 @@
         }
         * { box-sizing: border-box; margin: 0; padding: 0; }
         html, body {
-            width: 100%;
             max-width: 100%;
             overflow-x: hidden;
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             background-color: var(--bg-dark);
             color: var(--text-main);
-            line-height: 1.55;
-            -webkit-text-size-adjust: 100%;
+            line-height: 1.6;
         }
-        img, table, input, textarea, button { max-width: 100%; }
         a { text-decoration: none; color: inherit; }
+        img { max-width: 100%; display: block; }
         .container { width: 100%; max-width: 1140px; margin: 0 auto; padding: 0 16px; }
-        
-        /* Header */
+
         header {
             background: rgba(20, 17, 15, 0.96);
             border-bottom: 1px solid var(--border);
@@ -41,62 +39,160 @@
         }
         .nav-wrap {
             display: flex;
+            flex-wrap: wrap;
             justify-content: space-between;
             align-items: center;
             gap: 10px;
-            flex-wrap: wrap;
+        }
+        .brand-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .logo-badge {
+            background: var(--accent);
+            color: var(--bg-dark);
+            font-weight: 800;
+            font-size: 0.9rem;
+            padding: 4px 8px;
+            border-radius: 6px;
+            letter-spacing: 0.5px;
         }
         .logo {
-            font-size: 1.25rem;
-            font-weight: 800;
-            letter-spacing: 0.5px;
+            font-size: 1.15rem;
+            font-weight: 700;
+            letter-spacing: 0.8px;
             color: var(--accent);
             text-transform: uppercase;
-            white-space: nowrap;
-        }
-        .logo span { color: var(--text-main); font-size: 0.85rem; margin-left: 6px; opacity: 0.85; }
-        .nav-links {
-            display: flex;
-            gap: 8px;
-            align-items: center;
-            flex-wrap: wrap;
         }
         .header-phone {
-            font-weight: 700;
+            font-weight: 600;
+            font-size: 0.95rem;
             color: var(--text-main);
-            font-size: 0.92rem;
             white-space: nowrap;
-            padding: 6px 10px;
-            background: var(--bg-card);
-            border-radius: 6px;
-            border: 1px solid var(--border);
         }
-        .header-phone:hover { border-color: var(--accent); color: var(--accent); }
-        .btn-nav {
+        .header-phone:hover { color: var(--accent); }
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+        }
+        .nav-btn {
             border: 1px solid var(--border);
             color: var(--text-main);
             padding: 7px 12px;
             border-radius: 6px;
-            font-weight: 600;
             font-size: 0.85rem;
+            font-weight: 500;
             transition: 0.25s;
-            white-space: nowrap;
+            text-align: center;
         }
-        .btn-nav:hover { border-color: var(--accent); color: var(--accent); }
-        .btn-horeca {
-            background: rgba(212, 154, 90, 0.14);
+        .nav-btn:hover { border-color: var(--accent); color: var(--accent); }
+        .nav-btn-accent {
             border: 1px solid var(--accent);
             color: var(--accent);
-            padding: 7px 12px;
-            border-radius: 6px;
-            font-weight: 700;
-            font-size: 0.85rem;
-            transition: 0.25s;
-            white-space: nowrap;
+            font-weight: 600;
         }
-        .btn-horeca:hover { background: var(--accent); color: var(--bg-dark); }
+        .nav-btn-accent:hover { background: var(--accent); color: var(--bg-dark); }
 
-        /* Hero */
+        .btn-primary {
+            display: inline-block;
+            background: var(--accent);
+            color: var(--bg-dark);
+            padding: 14px 28px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: 0.25s;
+            border: none;
+            cursor: pointer;
+            text-align: center;
+        }
+        .btn-primary:hover { background: var(--accent-hover); }
+        .btn-primary:disabled { opacity: 0.6; cursor: not-allowed; }
+
+        .section { padding: 56px 0; border-top: 1px solid var(--border); }
+        .section-title { font-size: 1.85rem; margin-bottom: 10px; line-height: 1.25; }
+        .section-sub { color: var(--text-muted); margin-bottom: 36px; font-size: 1rem; }
+
+        .form-group { margin-bottom: 16px; }
+        .form-group label { display: block; margin-bottom: 6px; font-size: 0.9rem; color: var(--text-muted); }
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 12px 14px;
+            background: var(--bg-dark);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            color: var(--text-main);
+            font-size: 16px;
+        }
+        .form-group input:focus, .form-group textarea:focus { outline: none; border-color: var(--accent); }
+        .form-status {
+            margin-top: 14px;
+            padding: 12px;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            display: none;
+        }
+        .form-status.success {
+            display: block;
+            background: rgba(76, 175, 80, 0.15);
+            border: 1px solid #4caf50;
+            color: #a5d6a7;
+        }
+        .form-status.error {
+            display: block;
+            background: rgba(244, 67, 54, 0.15);
+            border: 1px solid #f44336;
+            color: #ef9a9a;
+        }
+
+        .lightbox {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.9);
+            z-index: 999;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+        .lightbox.active { display: flex; }
+        .lightbox img { max-height: 90vh; max-width: 95vw; border-radius: 8px; }
+
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 40px 0 30px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-bottom: 24px;
+        }
+        .footer-col h4 { color: var(--text-main); margin-bottom: 10px; font-size: 1rem; }
+        .footer-col a { display: block; margin-bottom: 6px; color: var(--text-muted); }
+        .footer-col a:hover { color: var(--accent); }
+        .footer-bottom {
+            border-top: 1px solid var(--border);
+            padding-top: 20px;
+            text-align: center;
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 768px) {
+            .nav-wrap { flex-direction: column; align-items: stretch; }
+            .brand-row { display: flex; justify-content: space-between; align-items: center; width: 100%; }
+            .nav-links { display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
+            .nav-links a:last-child:nth-child(odd) { grid-column: span 2; }
+            .footer-grid { grid-template-columns: 1fr; gap: 20px; }
+            .section { padding: 42px 0; }
+            .section-title { font-size: 1.55rem; }
+        }
+
         .hero {
             padding: 48px 0;
             display: grid;
@@ -108,318 +204,75 @@
             display: inline-block;
             background: rgba(212, 154, 90, 0.15);
             color: var(--accent);
-            padding: 6px 12px;
+            padding: 6px 14px;
             border-radius: 20px;
-            font-size: 0.82rem;
+            font-size: 0.85rem;
             font-weight: 600;
             margin-bottom: 14px;
         }
-        h1 { font-size: 2.5rem; line-height: 1.15; margin-bottom: 16px; word-wrap: break-word; }
-        .hero p { color: var(--text-muted); font-size: 1.02rem; margin-bottom: 20px; }
-        .price-tag {
-            font-size: 1.2rem;
-            font-weight: 700;
-            color: var(--accent);
-            margin-bottom: 22px;
-        }
-        .price-tag span { font-size: 0.9rem; color: var(--text-muted); font-weight: 400; display: inline-block; }
-        .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
-        .btn-primary {
-            display: inline-block;
-            background: var(--accent);
-            color: var(--bg-dark);
-            padding: 14px 26px;
-            border-radius: 8px;
-            font-weight: 700;
-            font-size: 0.98rem;
-            transition: 0.25s;
-            border: none;
-            cursor: pointer;
-            text-align: center;
-        }
-        .btn-primary:hover { background: var(--accent-hover); }
-        .btn-primary:disabled { opacity: 0.6; cursor: not-allowed; }
-        .btn-secondary {
-            display: inline-block;
-            background: transparent;
-            color: var(--text-main);
-            border: 1px solid var(--border);
-            padding: 14px 22px;
-            border-radius: 8px;
-            font-weight: 600;
-            font-size: 0.98rem;
-            transition: 0.25s;
-            text-align: center;
-        }
-        .btn-secondary:hover { border-color: var(--accent); color: var(--accent); }
-        .hero-img img, .zoomable {
+        h1 { font-size: 2.5rem; line-height: 1.15; margin-bottom: 16px; }
+        .hero p { color: var(--text-muted); font-size: 1.05rem; margin-bottom: 24px; }
+        .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+        .hero-img img {
             width: 100%;
-            height: auto;
-            display: block;
-            border-radius: 12px;
-            box-shadow: 0 14px 30px rgba(0,0,0,0.5);
+            border-radius: 14px;
+            box-shadow: 0 16px 36px rgba(0,0,0,0.55);
             border: 1px solid var(--border);
-            cursor: zoom-in;
         }
 
-        /* Sections */
-        .section { padding: 52px 0; border-top: 1px solid var(--border); }
-        .section-title { font-size: 1.85rem; text-align: center; margin-bottom: 10px; }
-        .section-sub { text-align: center; color: var(--text-muted); margin-bottom: 34px; font-size: 0.96rem; }
         .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-        .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
         .card {
             background: var(--bg-card);
             padding: 24px;
             border-radius: 12px;
             border: 1px solid var(--border);
         }
-        .card h3 { color: var(--accent); margin-bottom: 10px; font-size: 1.18rem; }
-        .card p { color: var(--text-muted); font-size: 0.94rem; }
+        .card h3 { color: var(--accent); margin-bottom: 10px; font-size: 1.2rem; }
+        .card p { color: var(--text-muted); font-size: 0.95rem; }
 
-        /* Gallery */
-        .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+        .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
         .gallery img {
             width: 100%;
-            height: 300px;
+            height: 320px;
             object-fit: cover;
             border-radius: 10px;
             border: 1px solid var(--border);
         }
 
-        /* Product Cards (HoReCa) */
-        .product-card {
-            background: var(--bg-card);
-            border-radius: 12px;
-            border: 1px solid var(--border);
-            overflow: hidden;
-            display: flex;
-            flex-direction: column;
-        }
-        .product-card img {
-            width: 100%;
-            height: 230px;
-            object-fit: cover;
-            border-bottom: 1px solid var(--border);
-        }
-        .product-body { padding: 20px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
-        .product-body h3 { color: var(--accent); font-size: 1.15rem; margin-bottom: 8px; }
-        .product-body p { color: var(--text-muted); font-size: 0.92rem; margin-bottom: 14px; }
-        .product-meta { font-size: 0.84rem; color: var(--text-main); opacity: 0.85; border-top: 1px solid var(--border); padding-top: 10px; }
-
-        /* B2B & Directions */
-        .b2b-card {
-            background: var(--bg-card);
-            padding: 24px;
-            border-radius: 10px;
-            border-left: 3px solid var(--accent);
-        }
-        .b2b-card h3 { font-size: 1.15rem; margin-bottom: 8px; }
-        .b2b-card p { color: var(--text-muted); font-size: 0.94rem; }
-
-        .dir-card {
-            background: var(--bg-card);
-            padding: 26px;
-            border-radius: 14px;
-            border: 1px solid var(--border);
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            gap: 18px;
-        }
-        .dir-card h3 { font-size: 1.3rem; color: var(--accent); margin-bottom: 8px; }
-        .dir-card p { color: var(--text-muted); font-size: 0.95rem; }
-
-        /* Specs Table */
-        .table-wrap { width: 100%; overflow-x: auto; border-radius: 10px; border: 1px solid var(--border); }
-        .specs-table {
-            width: 100%;
-            border-collapse: collapse;
-            background: var(--bg-card);
-        }
-        .specs-table th, .specs-table td {
-            padding: 14px 16px;
-            text-align: left;
-            border-bottom: 1px solid var(--border);
-            font-size: 0.94rem;
-        }
-        .specs-table th { color: var(--accent); width: 35%; font-weight: 600; }
-
-        /* Forms */
         .order-box {
             background: var(--bg-card);
-            max-width: 600px;
+            max-width: 580px;
             margin: 0 auto;
             padding: 32px 24px;
-            border-radius: 14px;
+            border-radius: 16px;
             border: 1px solid var(--border);
         }
-        .b2b-form-wrap {
-            background: var(--bg-card);
-            padding: 32px 24px;
-            border-radius: 12px;
-            border: 1px solid var(--border);
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 28px;
-            align-items: center;
-        }
-        .form-group { margin-bottom: 14px; }
-        .form-group label { display: block; margin-bottom: 6px; font-size: 0.88rem; color: var(--text-muted); }
-        .form-group input, .form-group textarea {
-            width: 100%;
-            padding: 12px 14px;
-            background: var(--bg-dark);
-            border: 1px solid var(--border);
-            border-radius: 8px;
-            color: var(--text-main);
-            font-size: 16px; /* Prevents iOS zoom on focus */
-        }
-        .form-group input:focus, .form-group textarea:focus { outline: none; border-color: var(--accent); }
-        .form-status {
-            margin-top: 14px;
-            padding: 12px;
-            border-radius: 8px;
-            font-size: 0.92rem;
-            text-align: center;
-            display: none;
-        }
-        .form-status.success { display: block; background: rgba(76, 175, 80, 0.18); color: #81c784; border: 1px solid #4caf50; }
-        .form-status.error { display: block; background: rgba(244, 67, 54, 0.18); color: #e57373; border: 1px solid #f44336; }
 
-        /* Lightbox */
-        .lightbox {
-            display: none;
-            position: fixed;
-            inset: 0;
-            background: rgba(0, 0, 0, 0.92);
-            z-index: 1000;
-            align-items: center;
-            justify-content: center;
-            padding: 16px;
-            cursor: zoom-out;
-        }
-        .lightbox.active { display: flex; }
-        .lightbox img {
-            max-width: 95vw;
-            max-height: 88vh;
-            border-radius: 10px;
-            border: 1px solid var(--accent);
-        }
-
-        /* Footer */
-        footer {
-            border-top: 1px solid var(--border);
-            padding: 36px 0 44px;
-            color: var(--text-muted);
-            font-size: 0.9rem;
-        }
-        .footer-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 24px;
-            align-items: start;
-        }
-        .footer-phones {
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-            margin-top: 8px;
-        }
-        .footer-phones a {
-            color: var(--text-main);
-            font-weight: 600;
-            font-size: 1rem;
-        }
-        .footer-phones a:hover { color: var(--accent); }
-        .footer-messengers {
-            display: flex;
-            gap: 10px;
-            flex-wrap: wrap;
-            margin-top: 12px;
-        }
-        .btn-msg {
-            padding: 8px 14px;
-            border-radius: 6px;
-            font-weight: 600;
-            font-size: 0.88rem;
-            border: 1px solid var(--accent);
-            color: var(--accent);
-        }
-        .btn-msg:hover { background: var(--accent); color: var(--bg-dark); }
-
-        /* Mobile Adaptation */
         @media (max-width: 768px) {
-            .hero {
-                grid-template-columns: 1fr;
-                padding: 28px 0 36px;
-                gap: 24px;
-            }
-            .grid-3, .grid-2, .gallery, .b2b-form-wrap, .footer-grid {
-                grid-template-columns: 1fr;
-            }
-            h1 { font-size: 1.75rem; }
-            .section { padding: 40px 0; }
-            .section-title { font-size: 1.5rem; text-align: left; }
-            .section-sub { text-align: left; margin-bottom: 24px; }
-            .nav-wrap {
-                flex-direction: column;
-                align-items: stretch;
-                gap: 10px;
-            }
-            .nav-top-row {
-                display: flex;
-                justify-content: space-between;
-                align-items: center;
-                width: 100%;
-            }
-            .nav-links {
-                display: grid;
-                grid-template-columns: 1fr 1fr;
-                gap: 8px;
-                width: 100%;
-            }
-            .nav-links a {
-                text-align: center;
-                padding: 9px 8px;
-                font-size: 0.84rem;
-            }
-            .hero-actions {
-                flex-direction: column;
-                width: 100%;
-            }
-            .hero-actions .btn-primary, .hero-actions .btn-secondary, .dir-card .btn-primary, .dir-card .btn-secondary {
-                width: 100%;
-            }
-            .gallery img { height: 240px; }
-            .specs-table, .specs-table tbody, .specs-table tr, .specs-table th, .specs-table td {
-                display: block;
-                width: 100%;
-            }
-            .specs-table th {
-                padding-bottom: 4px;
-                border-bottom: none;
-                font-size: 0.85rem;
-            }
-            .specs-table td {
-                padding-top: 2px;
-                padding-bottom: 14px;
-            }
-            .order-box, .b2b-form-wrap { padding: 22px 16px; }
+            .hero { grid-template-columns: 1fr; padding: 32px 0; gap: 24px; }
+            h1 { font-size: 1.9rem; }
+            .grid-3, .gallery { grid-template-columns: 1fr; }
+            .gallery img { height: 260px; }
+            .hero-actions .btn-primary { width: 100%; }
         }
-</style>
+    </style>
 </head>
 <body>
 
 <header>
     <div class="container nav-wrap">
-        <div class="nav-top-row">
-            <a href="index.html" class="logo">DEKOR-KRD</a>
+        <div class="brand-row">
+            <a href="index.html" class="brand-group">
+                <span class="logo-badge">DK</span>
+                <span class="logo">DEKOR-KRD</span>
+            </a>
             <a href="tel:+79271179201" class="header-phone">+7 (927) 117-92-01</a>
         </div>
         <nav class="nav-links">
-            <a href="3d-fasady.html" class="btn-nav">3D-фасады</a>
-            <a href="horeca.html" class="btn-horeca">Для ресторанов (HoReCa) →</a>
+            <a href="#advantages" class="nav-btn">Преимущества</a>
+            <a href="#gallery" class="nav-btn">Фото изделий</a>
+            <a href="3d-fasady.html" class="nav-btn">3D-фасады</a>
+            <a href="horeca.html" class="nav-btn nav-btn-accent">Для ресторанов (HoReCa) →</a>
         </nav>
     </div>
 </header>
@@ -428,11 +281,10 @@
     <div>
         <span class="badge">100% массив кавказского ясеня</span>
         <h1>Подача, которая впечатляет гостей</h1>
-        <p>Дизайнерское блюдо-менажница на разборной подставке для подачи мяса, закусок, сыров и фруктов. Уникальная текстура натурального дерева с пропиткой льняным маслом.</p>
-        <div class="price-tag">Собственное производство <span>• Изготовление под ваши размеры</span></div>
+        <p>Дизайнерское блюдо на разборной подставке для эффектной подачи мяса, закусок, сыров и фруктов. Натуральная текстура дерева, пропитка пищевым льняным маслом и ручная доводка.</p>
         <div class="hero-actions">
             <a href="#order" class="btn-primary">Заказать изделие</a>
-            <a href="horeca.html" class="btn-secondary">Условия для HoReCa</a>
+            <a href="https://wa.me/79271179201" target="_blank" rel="noopener" class="nav-btn" style="padding: 14px 22px; font-size: 0.95rem;">Написать в WhatsApp</a>
         </div>
     </div>
     <div class="hero-img">
@@ -442,8 +294,8 @@
 
 <section id="advantages" class="section">
     <div class="container">
-        <h2 class="section-title">Стиль в каждой детали</h2>
-        <p class="section-sub">Собственное производство в Краснодаре и ручная доводка каждого изделия</p>
+        <h2 class="section-title" style="text-align: center;">Стиль в каждой детали</h2>
+        <p class="section-sub" style="text-align: center;">Собственное производство в Краснодаре и контроль качества</p>
         <div class="grid-3">
             <div class="card">
                 <h3>100% натуральный ясень</h3>
@@ -451,11 +303,11 @@
             </div>
             <div class="card">
                 <h3>Разборная конструкция</h3>
-                <p>Подставка легко разбирается для компактного хранения в шкафу или удобной транспортировки на природу.</p>
+                <p>Подставка легко разбирается на плоские детали для компактного хранения на кухне или поездки на природу.</p>
             </div>
             <div class="card">
-                <h3>Гравировка и заказ</h3>
-                <p>Нанесём ваш логотип или поздравление. Изготовим изделия по индивидуальным размерам для дома и подарка.</p>
+                <h3>Изготовление под заказ</h3>
+                <p>Выполним изделия по вашим индивидуальным размерам и формам. Нанесём именную или подарочную гравировку.</p>
             </div>
         </div>
     </div>
@@ -463,8 +315,8 @@
 
 <section id="gallery" class="section">
     <div class="container">
-        <h2 class="section-title">Наши изделия</h2>
-        <p class="section-sub">Нажмите на любое фото, чтобы увеличить</p>
+        <h2 class="section-title" style="text-align: center;">Наши изделия</h2>
+        <p class="section-sub" style="text-align: center;">Нажмите на фото, чтобы рассмотреть детали крупно</p>
         <div class="gallery">
             <img src="photo-1.jpg" alt="Блюдо из ясеня на ножке" class="zoomable">
             <img src="photo-2.jpg" alt="Сервировка мяса на деревянной посуде" class="zoomable">
@@ -473,132 +325,110 @@
     </div>
 </section>
 
-<section class="section">
-    <div class="container">
-        <h2 class="section-title">Направления мастерской</h2>
-        <p class="section-sub">Перейдите в нужный раздел каталога</p>
-        <div class="directions">
-            <div class="dir-card">
-                <div>
-                    <h3>Посуда для ресторанов и HoReCa</h3>
-                    <p>Оптовые поставки сервировочных досок и блюд на подставке из ясеня, нанесение логотипа заведения и тестовые образцы.</p>
-                </div>
-                <a href="horeca.html" class="btn-primary">Перейти в раздел HoReCa →</a>
-            </div>
-            <div class="dir-card">
-                <div>
-                    <h3>3D-фасады и стеновые панели</h3>
-                    <p>Фрезерованные декоративные фасады и рельефные панели из дерева и МДФ для современных интерьеров и мебели.</p>
-                </div>
-                <a href="3d-fasady.html" class="btn-secondary">Смотреть 3D-фасады →</a>
-            </div>
-        </div>
-    </div>
-</section>
-
 <section id="order" class="section">
     <div class="container">
         <div class="order-box">
-            <h2 class="section-title" style="margin-bottom: 8px;">Оформить заказ</h2>
-            <p class="section-sub" style="margin-bottom: 22px;">Заявка моментально поступит мастеру в Telegram</p>
-            <form id="retail-form">
+            <h2 class="section-title" style="text-align: center;">Оформить заказ</h2>
+            <p class="section-sub" style="text-align: center; margin-bottom: 24px;">Оставьте контакты — мы свяжемся для уточнения размеров и доставки</p>
+            <form id="orderForm">
+                <input type="hidden" name="Страница" value="Главная (Розница)">
                 <div class="form-group">
                     <label>Ваше имя</label>
-                    <input type="text" name="name" placeholder="Алексей" required>
+                    <input type="text" name="Имя" placeholder="Алексей" required>
                 </div>
                 <div class="form-group">
                     <label>Телефон или мессенджер (WhatsApp / Telegram)</label>
-                    <input type="tel" name="phone" placeholder="+7 (900) 000-00-00" required>
+                    <input type="tel" name="Телефон" placeholder="+7 (900) 000-00-00" required>
                 </div>
                 <div class="form-group">
                     <label>Пожелания по заказу (размеры, количество, гравировка)</label>
-                    <textarea name="comment" rows="3" placeholder="Например: блюдо на подставке 450×145 мм"></textarea>
+                    <textarea name="Комментарий" rows="3" placeholder="Например: блюдо на подставке 450×145 мм"></textarea>
                 </div>
-                <button type="submit" class="btn-primary" id="submit-btn" style="width: 100%;">Отправить заявку</button>
-                <div class="form-status" id="form-status"></div>
+                <button type="submit" id="submitBtn" class="btn-primary" style="width: 100%;">Отправить заявку</button>
+                <div id="formStatus" class="form-status"></div>
             </form>
         </div>
     </div>
 </section>
 
+
 <footer>
-    <div class="container footer-grid">
-        <div>
-            <div class="logo" style="margin-bottom: 8px;">DEKOR-KRD</div>
-            <p>Производство деревянной посуды из массива ясеня и 3D-декора. г. Краснодар, отправка по всей России.</p>
-            <div class="footer-messengers">
-                <a href="https://wa.me/79271179201" target="_blank" class="btn-msg">WhatsApp</a>
-                <a href="https://t.me/krd_zakazy_73_bot" target="_blank" class="btn-msg">Telegram-бот</a>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>DEKOR-KRD</h4>
+                <p>Столярное производство в Краснодаре. Изделия из натурального массива ясеня и 3D-фасады под заказ.</p>
             </div>
-        </div>
-        <div>
-            <div style="font-weight: 700; color: var(--accent);">Телефоны для связи:</div>
-            <div class="footer-phones">
+            <div class="footer-col">
+                <h4>Телефоны для связи</h4>
                 <a href="tel:+79271179201">+7 (927) 117-92-01</a>
                 <a href="tel:+79054086759">+7 (905) 408-67-59</a>
                 <a href="tel:+79372257478">+7 (937) 225-74-78</a>
             </div>
+            <div class="footer-col">
+                <h4>Мессенджеры и разделы</h4>
+                <a href="https://wa.me/79271179201" target="_blank" rel="noopener">Написать в WhatsApp</a>
+                <a href="https://t.me/krd_zakazy_73_bot" target="_blank" rel="noopener">Telegram-бот заказов</a>
+                <a href="horeca.html">Для ресторанов (HoReCa)</a>
+                <a href="3d-fasady.html">3D-фасады и декор</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 DEKOR-KRD (Краснодар). Все права защищены.</p>
         </div>
     </div>
 </footer>
 
-<div class="lightbox" id="lightbox">
-    <img src="" alt="Увеличенное фото" id="lightbox-img">
+
+<div class="lightbox" id="lightbox" onclick="this.classList.remove('active')">
+    <img id="lightbox-img" src="" alt="Увеличенное фото">
 </div>
 
 <script>
-    const lightbox = document.getElementById('lightbox');
-    const lightboxImg = document.getElementById('lightbox-img');
     document.querySelectorAll('.zoomable').forEach(img => {
+        img.style.cursor = 'zoom-in';
         img.addEventListener('click', () => {
-            lightboxImg.src = img.src;
-            lightbox.classList.add('active');
+            document.getElementById('lightbox-img').src = img.src;
+            document.getElementById('lightbox').classList.add('active');
         });
     });
-    lightbox.addEventListener('click', () => {
-        lightbox.classList.remove('active');
-    });
 
-    const TOKEN = "9133427284:AAGJrqTd2Vnnn7D0k7LhgS4r2CK4getJwjs";
-    const CHAT_ID = "1077059512";
-    const form = document.getElementById('retail-form');
-    const statusBox = document.getElementById('form-status');
-    const submitBtn = document.getElementById('submit-btn');
+    const form = document.getElementById('orderForm');
+    const statusBox = document.getElementById('formStatus');
+    const submitBtn = document.getElementById('submitBtn');
 
-    form.addEventListener('submit', async (e) => {
-        e.preventDefault();
-        submitBtn.disabled = true;
-        submitBtn.textContent = 'Отправка...';
-        statusBox.className = 'form-status';
+    if (form) {
+        form.addEventListener('submit', async function(e) {
+            e.preventDefault();
+            submitBtn.disabled = true;
+            const origText = submitBtn.textContent;
+            submitBtn.textContent = 'Отправка...';
+            statusBox.className = 'form-status';
+            statusBox.textContent = '';
 
-        const name = form.name.value.trim();
-        const phone = form.phone.value.trim();
-        const comment = form.comment.value.trim() || 'Не указано';
-
-        const text = `🪵 Новая заявка с сайта DEKOR-KRD (Розница)\n\n👤 Имя: ${name}\n📞 Телефон: ${phone}\n📝 Комментарий: ${comment}`;
-
-        try {
-            const res = await fetch(`https://api.telegram.org/bot${TOKEN}/sendMessage`, {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ chat_id: CHAT_ID, text: text })
-            });
-            const data = await res.json();
-            if (data.ok) {
-                statusBox.textContent = 'Спасибо! Заявка отправлена, мы скоро свяжемся с вами.';
-                statusBox.classList.add('success');
-                form.reset();
-            } else {
-                throw new Error(data.description || 'Ошибка отправки');
+            try {
+                const formData = new FormData(form);
+                const response = await fetch('https://formspree.io/f/xoewwrok', {
+                    method: 'POST',
+                    body: formData,
+                    headers: { 'Accept': 'application/json' }
+                });
+                if (response.ok) {
+                    statusBox.className = 'form-status success';
+                    statusBox.textContent = 'Заявка успешно отправлена! Мы свяжемся с вами в ближайшее время.';
+                    form.reset();
+                } else {
+                    throw new Error('Ошибка сервера');
+                }
+            } catch (err) {
+                statusBox.className = 'form-status error';
+                statusBox.textContent = 'Не удалось отправить заявку. Пожалуйста, позвоните нам или напишите в WhatsApp.';
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.textContent = origText;
             }
-        } catch (err) {
-            statusBox.textContent = 'Не удалось отправить заявку. Позвоните нам: +7 (927) 117-92-01';
-            statusBox.classList.add('error');
-        } finally {
-            submitBtn.disabled = false;
-            submitBtn.textContent = 'Отправить заявку';
-        }
-    });
+        });
+    }
 </script>
 
 </body>
