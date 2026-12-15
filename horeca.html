@@ -1,344 +1,647 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Посуда из 100% массива натурального дерева и искусственного камня с логотипом для ресторанов и кофеен — DEKOR-KRD Краснодар</title>
-  <meta name="description" content="Изготовление сервировочных подносов, досок для стейков, мангал-подносов для шашлыка из 100% массива натурального дерева с чистым натуральным маслом без химии и поворотных систем из искусственного камня в Краснодаре.">
-  <link rel="canonical" href="https://dekor-23.ru/horeca.html">
-  <meta property="og:title" content="Посуда из 100% массива дерева с натуральным маслом и камня для HoReCa — DEKOR-KRD">
-  <meta property="og:description" content="Натуральные породы дерева (дуб, ясень, бук) с покрытием 100% натуральным маслом без химии и поворотные сервировочные системы из искусственного камня. Гравировка логотипа вашего заведения.">
-  <meta property="og:image" content="https://dekor-23.ru/images/horeca-collage.jpg">
-  <meta property="og:url" content="https://dekor-23.ru/horeca.html">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111318'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial, sans-serif' font-weight='900' font-size='28' fill='%23d4af37'%3EDK%3C/text%3E%3C/svg%3E">
-  <style>
-    :root {
-      --bg: #0f1115;
-      --surface: #171a21;
-      --surface-2: #1f242d;
-      --gold: #d4af37;
-      --gold-hover: #e5c158;
-      --eco: #4ade80;
-      --text: #f3f4f6;
-      --muted: #9ca3af;
-      --border: #2a303c;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-    }
-    a { color: inherit; text-decoration: none; }
-    .container { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
-    header {
-      background: rgba(15, 17, 21, 0.95);
-      border-bottom: 1px solid var(--border);
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      padding: 14px 0;
-    }
-    .nav-wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
-    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; letter-spacing: 0.5px; }
-    .brand-badge {
-      background: var(--gold);
-      color: #111;
-      padding: 4px 9px;
-      border-radius: 6px;
-      font-weight: 900;
-    }
-    .back-link {
-      font-size: 14px;
-      color: var(--gold);
-      border: 1px solid var(--gold);
-      padding: 6px 12px;
-      border-radius: 8px;
-      transition: 0.2s;
-    }
-    .back-link:hover { background: var(--gold); color: #111; }
-    .hero {
-      padding: 60px 0 48px;
-      background: radial-gradient(circle at top right, rgba(212, 175, 55, 0.12), transparent 55%);
-      border-bottom: 1px solid var(--border);
-    }
-    .tag {
-      display: inline-block;
-      background: rgba(212, 175, 55, 0.15);
-      color: var(--gold);
-      border: 1px solid rgba(212, 175, 55, 0.35);
-      padding: 5px 12px;
-      border-radius: 999px;
-      font-size: 13px;
-      font-weight: 600;
-      margin-bottom: 16px;
-    }
-    .eco-pill {
-      display: inline-block;
-      background: rgba(74, 222, 128, 0.12);
-      color: var(--eco);
-      border: 1px solid rgba(74, 222, 128, 0.35);
-      padding: 8px 14px;
-      border-radius: 10px;
-      font-size: 14px;
-      font-weight: 600;
-      margin-bottom: 24px;
-    }
-    h1 { font-size: clamp(28px, 4vw, 44px); line-height: 1.2; margin-bottom: 16px; font-weight: 800; }
-    .hero p { font-size: 18px; color: var(--muted); max-width: 780px; margin-bottom: 18px; }
-    .cta-row { display: flex; gap: 14px; flex-wrap: wrap; }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 13px 22px;
-      border-radius: 10px;
-      font-weight: 700;
-      font-size: 15px;
-      cursor: pointer;
-      border: none;
-      transition: 0.2s;
-    }
-    .btn-gold { background: var(--gold); color: #111; }
-    .btn-gold:hover { background: var(--gold-hover); }
-    .btn-outline { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
-    .btn-outline:hover { border-color: var(--gold); }
-    section { padding: 54px 0; border-bottom: 1px solid var(--border); }
-    h2 { font-size: 28px; margin-bottom: 10px; font-weight: 800; }
-    .sec-sub { color: var(--muted); margin-bottom: 30px; font-size: 16px; }
-    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
-    .card img {
-      width: 100%;
-      height: 210px;
-      object-fit: cover;
-      background: #222630;
-      display: block;
-    }
-    .card-body { padding: 18px; flex: 1; display: flex; flex-direction: column; }
-    .card-title { font-size: 18px; font-weight: 700; margin-bottom: 8px; color: #fff; }
-    .card-desc { font-size: 14px; color: var(--muted); margin-bottom: 14px; flex: 1; }
-    .card-price { font-size: 16px; font-weight: 800; color: var(--gold); }
-    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
-    .feat-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      padding: 20px;
-      border-radius: 12px;
-    }
-    .feat-box h3 { font-size: 17px; margin-bottom: 8px; color: var(--gold); }
-    .feat-box p { font-size: 14px; color: var(--muted); }
-    .calc-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 28px;
-      max-width: 720px;
-    }
-    .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 18px; }
-    label { display: block; font-size: 13px; color: var(--muted); margin-bottom: 6px; }
-    select, input {
-      width: 100%;
-      padding: 12px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: var(--surface-2);
-      color: #fff;
-      font-size: 15px;
-    }
-    .price-banner {
-      background: rgba(212, 175, 55, 0.12);
-      border: 1px solid rgba(212, 175, 55, 0.4);
-      padding: 16px;
-      border-radius: 10px;
-      margin-bottom: 18px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-    .price-val { font-size: 24px; font-weight: 900; color: var(--gold); }
-    footer { padding: 32px 0; text-align: center; color: var(--muted); font-size: 14px; }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>DEKOR-KRD HoReCa — Посуда из массива ясеня для ресторанов</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23100e0c' stroke='%23d49a5a' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia, serif' font-weight='bold' font-size='28' fill='%23d49a5a'%3EDK%3C/text%3E%3C/svg%3E">
+    <style>
+        :root {
+            --bg-dark: #14110f;
+            --bg-card: #1f1a17;
+            --accent: #d49a5a;
+            --accent-hover: #e5ad6e;
+            --text-main: #f5f0eb;
+            --text-muted: #b0a69e;
+            --border: #332b26;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            line-height: 1.55;
+            -webkit-text-size-adjust: 100%;
+        }
+        img, table, input, textarea, button { max-width: 100%; }
+        a { text-decoration: none; color: inherit; }
+        .container { width: 100%; max-width: 1140px; margin: 0 auto; padding: 0 16px; }
+        
+        /* Header */
+        header {
+            background: rgba(20, 17, 15, 0.96);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 12px 0;
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .logo {
+            font-size: 1.25rem;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            color: var(--accent);
+            text-transform: uppercase;
+            white-space: nowrap;
+        }
+        .logo span { color: var(--text-main); font-size: 0.85rem; margin-left: 6px; opacity: 0.85; }
+        .nav-links {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .header-phone {
+            font-weight: 700;
+            color: var(--text-main);
+            font-size: 0.92rem;
+            white-space: nowrap;
+            padding: 6px 10px;
+            background: var(--bg-card);
+            border-radius: 6px;
+            border: 1px solid var(--border);
+        }
+        .header-phone:hover { border-color: var(--accent); color: var(--accent); }
+        .btn-nav {
+            border: 1px solid var(--border);
+            color: var(--text-main);
+            padding: 7px 12px;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            transition: 0.25s;
+            white-space: nowrap;
+        }
+        .btn-nav:hover { border-color: var(--accent); color: var(--accent); }
+        .btn-horeca {
+            background: rgba(212, 154, 90, 0.14);
+            border: 1px solid var(--accent);
+            color: var(--accent);
+            padding: 7px 12px;
+            border-radius: 6px;
+            font-weight: 700;
+            font-size: 0.85rem;
+            transition: 0.25s;
+            white-space: nowrap;
+        }
+        .btn-horeca:hover { background: var(--accent); color: var(--bg-dark); }
+
+        /* Hero */
+        .hero {
+            padding: 48px 0;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 32px;
+            align-items: center;
+        }
+        .badge {
+            display: inline-block;
+            background: rgba(212, 154, 90, 0.15);
+            color: var(--accent);
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            margin-bottom: 14px;
+        }
+        h1 { font-size: 2.5rem; line-height: 1.15; margin-bottom: 16px; word-wrap: break-word; }
+        .hero p { color: var(--text-muted); font-size: 1.02rem; margin-bottom: 20px; }
+        .price-tag {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--accent);
+            margin-bottom: 22px;
+        }
+        .price-tag span { font-size: 0.9rem; color: var(--text-muted); font-weight: 400; display: inline-block; }
+        .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+        .btn-primary {
+            display: inline-block;
+            background: var(--accent);
+            color: var(--bg-dark);
+            padding: 14px 26px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 0.98rem;
+            transition: 0.25s;
+            border: none;
+            cursor: pointer;
+            text-align: center;
+        }
+        .btn-primary:hover { background: var(--accent-hover); }
+        .btn-primary:disabled { opacity: 0.6; cursor: not-allowed; }
+        .btn-secondary {
+            display: inline-block;
+            background: transparent;
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 14px 22px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.98rem;
+            transition: 0.25s;
+            text-align: center;
+        }
+        .btn-secondary:hover { border-color: var(--accent); color: var(--accent); }
+        .hero-img img, .zoomable {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 12px;
+            box-shadow: 0 14px 30px rgba(0,0,0,0.5);
+            border: 1px solid var(--border);
+            cursor: zoom-in;
+        }
+
+        /* Sections */
+        .section { padding: 52px 0; border-top: 1px solid var(--border); }
+        .section-title { font-size: 1.85rem; text-align: center; margin-bottom: 10px; }
+        .section-sub { text-align: center; color: var(--text-muted); margin-bottom: 34px; font-size: 0.96rem; }
+        .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+        .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+        .card {
+            background: var(--bg-card);
+            padding: 24px;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+        }
+        .card h3 { color: var(--accent); margin-bottom: 10px; font-size: 1.18rem; }
+        .card p { color: var(--text-muted); font-size: 0.94rem; }
+
+        /* Gallery */
+        .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+        .gallery img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 1px solid var(--border);
+        }
+
+        /* Product Cards (HoReCa) */
+        .product-card {
+            background: var(--bg-card);
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        .product-card img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            border-bottom: 1px solid var(--border);
+        }
+        .product-body { padding: 20px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+        .product-body h3 { color: var(--accent); font-size: 1.15rem; margin-bottom: 8px; }
+        .product-body p { color: var(--text-muted); font-size: 0.92rem; margin-bottom: 14px; }
+        .product-meta { font-size: 0.84rem; color: var(--text-main); opacity: 0.85; border-top: 1px solid var(--border); padding-top: 10px; }
+
+        /* B2B & Directions */
+        .b2b-card {
+            background: var(--bg-card);
+            padding: 24px;
+            border-radius: 10px;
+            border-left: 3px solid var(--accent);
+        }
+        .b2b-card h3 { font-size: 1.15rem; margin-bottom: 8px; }
+        .b2b-card p { color: var(--text-muted); font-size: 0.94rem; }
+
+        .dir-card {
+            background: var(--bg-card);
+            padding: 26px;
+            border-radius: 14px;
+            border: 1px solid var(--border);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 18px;
+        }
+        .dir-card h3 { font-size: 1.3rem; color: var(--accent); margin-bottom: 8px; }
+        .dir-card p { color: var(--text-muted); font-size: 0.95rem; }
+
+        /* Specs Table */
+        .table-wrap { width: 100%; overflow-x: auto; border-radius: 10px; border: 1px solid var(--border); }
+        .specs-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--bg-card);
+        }
+        .specs-table th, .specs-table td {
+            padding: 14px 16px;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+            font-size: 0.94rem;
+        }
+        .specs-table th { color: var(--accent); width: 35%; font-weight: 600; }
+
+        /* Forms */
+        .order-box {
+            background: var(--bg-card);
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 32px 24px;
+            border-radius: 14px;
+            border: 1px solid var(--border);
+        }
+        .b2b-form-wrap {
+            background: var(--bg-card);
+            padding: 32px 24px;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 28px;
+            align-items: center;
+        }
+        .form-group { margin-bottom: 14px; }
+        .form-group label { display: block; margin-bottom: 6px; font-size: 0.88rem; color: var(--text-muted); }
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 12px 14px;
+            background: var(--bg-dark);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            color: var(--text-main);
+            font-size: 16px; /* Prevents iOS zoom on focus */
+        }
+        .form-group input:focus, .form-group textarea:focus { outline: none; border-color: var(--accent); }
+        .form-status {
+            margin-top: 14px;
+            padding: 12px;
+            border-radius: 8px;
+            font-size: 0.92rem;
+            text-align: center;
+            display: none;
+        }
+        .form-status.success { display: block; background: rgba(76, 175, 80, 0.18); color: #81c784; border: 1px solid #4caf50; }
+        .form-status.error { display: block; background: rgba(244, 67, 54, 0.18); color: #e57373; border: 1px solid #f44336; }
+
+        /* Lightbox */
+        .lightbox {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.92);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+            cursor: zoom-out;
+        }
+        .lightbox.active { display: flex; }
+        .lightbox img {
+            max-width: 95vw;
+            max-height: 88vh;
+            border-radius: 10px;
+            border: 1px solid var(--accent);
+        }
+
+        /* Footer */
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 36px 0 44px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+            align-items: start;
+        }
+        .footer-phones {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-top: 8px;
+        }
+        .footer-phones a {
+            color: var(--text-main);
+            font-weight: 600;
+            font-size: 1rem;
+        }
+        .footer-phones a:hover { color: var(--accent); }
+        .footer-messengers {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 12px;
+        }
+        .btn-msg {
+            padding: 8px 14px;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 0.88rem;
+            border: 1px solid var(--accent);
+            color: var(--accent);
+        }
+        .btn-msg:hover { background: var(--accent); color: var(--bg-dark); }
+
+        /* Mobile Adaptation */
+        @media (max-width: 768px) {
+            .hero {
+                grid-template-columns: 1fr;
+                padding: 28px 0 36px;
+                gap: 24px;
+            }
+            .grid-3, .grid-2, .gallery, .b2b-form-wrap, .footer-grid {
+                grid-template-columns: 1fr;
+            }
+            h1 { font-size: 1.75rem; }
+            .section { padding: 40px 0; }
+            .section-title { font-size: 1.5rem; text-align: left; }
+            .section-sub { text-align: left; margin-bottom: 24px; }
+            .nav-wrap {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 10px;
+            }
+            .nav-top-row {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                width: 100%;
+            }
+            .nav-links {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 8px;
+                width: 100%;
+            }
+            .nav-links a {
+                text-align: center;
+                padding: 9px 8px;
+                font-size: 0.84rem;
+            }
+            .hero-actions {
+                flex-direction: column;
+                width: 100%;
+            }
+            .hero-actions .btn-primary, .hero-actions .btn-secondary, .dir-card .btn-primary, .dir-card .btn-secondary {
+                width: 100%;
+            }
+            .gallery img { height: 240px; }
+            .specs-table, .specs-table tbody, .specs-table tr, .specs-table th, .specs-table td {
+                display: block;
+                width: 100%;
+            }
+            .specs-table th {
+                padding-bottom: 4px;
+                border-bottom: none;
+                font-size: 0.85rem;
+            }
+            .specs-table td {
+                padding-top: 2px;
+                padding-bottom: 14px;
+            }
+            .order-box, .b2b-form-wrap { padding: 22px 16px; }
+        }
+</style>
 </head>
 <body>
 
 <header>
-  <div class="container nav-wrap">
-    <a href="index.html" class="brand">
-      <span class="brand-badge">DK</span>
-      <span>DEKOR-KRD • HoReCa</span>
-    </a>
-    <a href="index.html" class="back-link">← На основной сайт (ЧПУ и фасады)</a>
-  </div>
+    <div class="container nav-wrap">
+        <div class="nav-top-row">
+            <a href="index.html" class="logo">DEKOR-KRD <span>| HoReCa</span></a>
+            <a href="tel:+79271179201" class="header-phone">+7 (927) 117-92-01</a>
+        </div>
+        <div class="nav-links">
+            <a href="3d-fasady.html" class="btn-nav">3D-фасады</a>
+            <a href="index.html" class="btn-horeca">← На главную</a>
+        </div>
+    </div>
 </header>
 
-<div class="hero">
-  <div class="container">
-    <span class="tag">Собственное ЧПУ-производство в Краснодаре • Без выходных</span>
-    <h1>Подносы, доски из 100% массива дерева и поворотные системы из искусственного камня с вашим логотипом</h1>
-    <p>Изготавливаем партии посуды и сервировочных систем для ресторанов, стейк-хаусов, шашлычных и кофеен. Сделаем 1 пробный образец с гравировкой вашего логотипа перед запуском тиража.</p>
-    <div class="eco-pill">🌿 100% натуральный массив (дуб, ясень, бук) • Покрытие только чистым натуральным маслом без лаков, растворителей и любых химических добавок</div>
-    <div class="cta-row">
-      <a href="#calc" class="btn btn-gold">Рассчитать партию с логотипом</a>
-      <a href="https://wa.me/79271179201?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BD%D1%8B%D0%B9%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%B5%D1%86%20%D0%BF%D0%BE%D1%81%D1%83%D0%B4%D1%8B%20%D0%B8%D0%B7%20%D0%BD%D0%B0%D1%82%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BC%D0%B0%D1%81%D1%81%D0%B8%D0%B2%D0%B0%20%D1%81%20%D0%BB%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF%D0%BE%D0%BC%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D1%88%D0%B5%D0%B3%D0%BE%20%D0%B7%D0%B0%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F" class="btn btn-outline">Заказать пробный образец в WhatsApp</a>
+<section class="container hero">
+    <div>
+        <span class="badge">Для ресторанов, гриль-баров и кейтеринга</span>
+        <h1>Эффектная подача блюд на массивном ясене</h1>
+        <p>Повышайте средний чек и получайте живые охваты в соцсетях гостей. Разборные блюда-менажницы на высокой подставке экономят место на столе и превращают вынос шашлыка или сета закусок в шоу.</p>
+        <div class="price-tag">Опт от 5 шт. <span>• Отправим тестовый образец</span></div>
+        <div class="hero-actions">
+            <a href="#kp" class="btn-primary">Получить оптовый прайс-лист</a>
+        </div>
     </div>
-  </div>
-</div>
-
-<section>
-  <div class="container">
-    <h2>Каталог изделий для ресторанов, банкетов и кофеен</h2>
-    <p class="sec-sub">Любые размеры и формы под ваше меню. Глубокая ЧПУ-гравировка логотипа вашего заведения включена в стоимость партии от 10 штук.</p>
-    <div class="grid-4">
-      <div class="card">
-        <img src="images/horeca-1.jpg" alt="Сервировочные подносы из 100% массива дерева с натуральным маслом и выемками под приборы">
-        <div class="card-body">
-          <div class="card-title">Сервировочные подносы из массива</div>
-          <div class="card-desc">100% натуральный массив дуба или бука с фрезерованными нишами под тарелку, чашку и приборы. Пропитка чистым маслом без химии и логотип бренда.</div>
-          <div class="card-price">от 750 ₽ / шт</div>
-        </div>
-      </div>
-      <div class="card">
-        <img src="images/horeca-2.jpg" alt="Доски для подачи стейков из натурального дуба с сокоотводом и соусником">
-        <div class="card-body">
-          <div class="card-title">Доски для стейков с сокоотводом</div>
-          <div class="card-desc">Цельный массив твёрдых пород толщиной 20–30 мм, глубокий желобок для мясного сока, углубления под соусники и гравировка логотипа. Безопасно для горячего мяса.</div>
-          <div class="card-price">от 890 ₽ / шт</div>
-        </div>
-      </div>
-      <div class="card">
-        <img src="images/horeca-3.jpg" alt="Мангал-подносы из натурального дерева для подачи шашлыка на шампурах">
-        <div class="card-body">
-          <div class="card-title">Мангал-подносы для шашлыка</div>
-          <div class="card-desc">Эффектная подача шашлыка на шампурах прямо к столу с нишами под соусники, зелень и лаваш. Натуральный массив, покрытый чистым пищевым маслом.</div>
-          <div class="card-price">от 1 150 ₽ / шт</div>
-        </div>
-      </div>
-      <div class="card">
-        <img src="images/horeca-4.jpg" alt="Поворотные модульные системы сервировки из искусственного камня для ресторанов">
-        <div class="card-body">
-          <div class="card-title">Поворотные системы из иск. камня</div>
-          <div class="card-desc">Вращающиеся модульные подставки-конвейеры из непористого искусственного камня для удобной подачи блюд на больших и банкетных столах.</div>
-          <div class="card-price">по проекту</div>
-        </div>
-      </div>
+    <div class="hero-img">
+        <img src="photo-horeca.jpg" alt="Подача шашлыка на деревянном блюде на подставке" class="zoomable">
     </div>
-  </div>
 </section>
 
-<section>
-  <div class="container">
-    <h2>Экологичность и стандарты нашего производства</h2>
-    <p class="sec-sub">Никакой фанеры, шпона и синтетических лаков — только чистая природа, пищевой искусственный камень и прямой контакт с едой без вреда для гостей.</p>
-    <div class="features">
-      <div class="feat-box">
-        <h3>100% натуральный массив дерева</h3>
-        <p>Используем отборные твёрдые породы дерева (кавказский дуб, ясень, бук) камерной сушки — посуда не коробится, не трескается и выдерживает ежедневную нагрузку ресторана.</p>
-      </div>
-      <div class="feat-box">
-        <h3>Только чистое натуральное масло</h3>
-        <p>Пропитываем деревянные изделия исключительно чистым натуральным маслом без лаков, растворителей и любых химических добавок. Полностью безопасно при контакте с горячим мясом.</p>
-      </div>
-      <div class="feat-box">
-        <h3>Пробный образец с вашим логотипом</h3>
-        <p>Изготовим 1 тестовое изделие с глубокой гравировкой вашего логотипа, чтобы шеф-повар и управляющий оценили вес, тактильность и подачу вживую.</p>
-      </div>
-      <div class="feat-box">
-        <h3>Срок от 2 дней и оплата с УПД</h3>
-        <p>Большой ЧПУ-станок 2000×4000 мм позволяет быстро выпускать тиражи к открытию заведения. Работаем с ООО и ИП по договору (наличный и безналичный расчёт).</p>
-      </div>
+<section class="section">
+    <div class="container">
+        <h2 class="section-title">Модельный ряд для заведений</h2>
+        <p class="section-sub">Изделия из цельного массива ясеня с пропиткой натуральным льняным маслом (нажмите на фото для увеличения)</p>
+        <div class="grid-3">
+            <div class="product-card">
+                <img src="photo-1.jpg" alt="Блюдо-менажница на высокой подставке" class="zoomable">
+                <div class="product-body">
+                    <div>
+                        <h3>Блюдо на высокой подставке</h3>
+                        <p>Флагманская модель для подачи мяса на углях, рёбер и горячих сетов. Освобождает центр стола.</p>
+                    </div>
+                    <div class="product-meta">Размер чаши: 450 × 145 мм • Гравировка логотипа</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="photo-3.jpg" alt="Комплект сервировочных досок и блюд" class="zoomable">
+                <div class="product-body">
+                    <div>
+                        <h3>Сервировочные блюда и доски</h3>
+                        <p>Глубокие и плоские формы для подачи сырных тарелок, стейков, бургеров и холодных закусок.</p>
+                    </div>
+                    <div class="product-meta">Индивидуальные размеры под ваши порции</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="photo-2.jpg" alt="Производство посуды в мастерской" class="zoomable">
+                <div class="product-body">
+                    <div>
+                        <h3>Индивидуальный тираж под заказ</h3>
+                        <p>Разработка формы под концепцию вашего ресторана, тестовый образец и брендирование.</p>
+                    </div>
+                    <div class="product-meta">Покрытие: натуральное льняное масло</div>
+                </div>
+            </div>
+        </div>
     </div>
-  </div>
 </section>
 
-<section id="calc">
-  <div class="container">
-    <h2>Расчёт партии с вашим логотипом</h2>
-    <p class="sec-sub">Укажите изделие и количество — система посчитает ориентировочную стоимость с учётом оптовой скидки.</p>
-    <div class="calc-box">
-      <div class="form-grid">
-        <div>
-          <label for="itemType">Тип изделия (100% натуральный массив / искусственный камень)</label>
-          <select id="itemType" onchange="calcHoreca()">
-            <option value="750">Сервировочный поднос из массива с нишами (от 750 ₽)</option>
-            <option value="890">Доска для стейка из дуба/бука с сокоотводом (от 890 ₽)</option>
-            <option value="1150">Мангал-поднос для подачи шашлыка из массива (от 1 150 ₽)</option>
-            <option value="2500">Поворотная система сервировки из иск. камня (расчёт по столу)</option>
-          </select>
+<section class="section">
+    <div class="container">
+        <h2 class="section-title">Почему заведения выбирают наши изделия</h2>
+        <p class="section-sub">Разработано с учётом интенсивной эксплуатации на профессиональной кухне</p>
+        <div class="grid-2">
+            <div class="b2b-card">
+                <h3>Максимум места на столе гостя</h3>
+                <p>Благодаря высокой подставке блюдо возвышается над тарелками и приборами, освобождая полезную площадь стола для напитков и соусов.</p>
+            </div>
+            <div class="b2b-card">
+                <h3>Износостойкость массива ясеня</h3>
+                <p>По твёрдости ясень не уступает дубу, не растрескивается от перепадов температур и долго сохраняет геометрию при активной работе зала.</p>
+            </div>
+            <div class="b2b-card">
+                <h3>Удобное хранение на кухне</h3>
+                <p>Подставка полностью разбирается на плоские элементы за 3 секунды — стопка из 20 блюд занимает минимум места на стеллаже.</p>
+            </div>
+            <div class="b2b-card">
+                <h3>Брендирование вашим логотипом</h3>
+                <p>Нанесём лазерную гравировку логотипа вашего ресторана на борт блюда или основание подставки.</p>
+            </div>
         </div>
-        <div>
-          <label for="qty">Количество (штук)</label>
-          <input type="number" id="qty" value="20" min="5" max="1000" oninput="calcHoreca()">
-        </div>
-      </div>
-      <div class="form-grid">
-        <div>
-          <label for="venueName">Название вашего заведения</label>
-          <input type="text" id="venueName" placeholder="Например: Стейк-хаус или Кофейня">
-        </div>
-      </div>
-      <div class="price-banner">
-        <div>
-          <div style="font-size:13px;color:var(--muted);">Ориентировочная стоимость партии (гравировка и натуральное масло включены):</div>
-          <div id="discountNote" style="font-size:12px;color:var(--gold);"></div>
-        </div>
-        <div class="price-val" id="totalPrice">13 500 ₽</div>
-      </div>
-      <div class="cta-row">
-        <button class="btn btn-gold" onclick="sendOrder('wa')">Отправить расчёт в WhatsApp</button>
-        <button class="btn btn-outline" onclick="sendOrder('tg')">Отправить в Telegram</button>
-      </div>
     </div>
-  </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2 class="section-title">Технические характеристики</h2>
+        <p class="section-sub">Стандартные параметры и возможности кастомизации под ваше меню</p>
+        <div class="table-wrap">
+            <table class="specs-table">
+                <tr>
+                    <th>Материал</th>
+                    <td>Цельный массив ясеня (камерная сушка 8–10%)</td>
+                </tr>
+                <tr>
+                    <th>Покрытие</th>
+                    <td>Натуральное льняное масло для контакта с пищевыми продуктами (водоотталкивающий эффект)</td>
+                </tr>
+                <tr>
+                    <th>Базовый размер чаши</th>
+                    <td>450 × 145 мм (возможно изготовление любых размеров и форм под заказ)</td>
+                </tr>
+                <tr>
+                    <th>Конструкция</th>
+                    <td>Съёмная чаша + разборная устойчивая ножка</td>
+                </tr>
+                <tr>
+                    <th>Брендирование</th>
+                    <td>Лазерная гравировка логотипа заведения</td>
+                </tr>
+                <tr>
+                    <th>Минимальная партия</th>
+                    <td>От 5 штук (отправим 1 тестовый образец перед запуском тиража)</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+</section>
+
+<section id="kp" class="section">
+    <div class="container">
+        <div class="b2b-form-wrap">
+            <div>
+                <h2 class="section-title" style="text-align: left;">Запросить прайс и образец</h2>
+                <p style="color: var(--text-muted); margin-bottom: 14px;">Рассчитаем стоимость партии под ваш запрос, предложим варианты размеров под ваши порции и подготовим макет с логотипом заведения.</p>
+                <p style="color: var(--accent); font-weight: 600;">✓ Работаем по договору с юрлицами и ИП</p>
+            </div>
+            <form id="horeca-form">
+                <div class="form-group">
+                    <input type="text" name="restaurant" placeholder="Название заведения или имя" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" name="phone" placeholder="Телефон (WhatsApp / Telegram)" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" name="qty" placeholder="Ориентировочное количество (шт.)">
+                </div>
+                <button type="submit" class="btn-primary" id="submit-btn" style="width: 100%;">Получить коммерческое предложение</button>
+                <div class="form-status" id="form-status"></div>
+            </form>
+        </div>
+    </div>
 </section>
 
 <footer>
-  <div class="container">
-    DEKOR-KRD • Производство в Краснодаре (Прикубанский округ) • +7 (927) 117-92-01 • ИП Чалян Армен Серёжаевич
-  </div>
+    <div class="container footer-grid">
+        <div>
+            <div class="logo" style="margin-bottom: 8px;">DEKOR-KRD</div>
+            <p>Поставки деревянной посуды из массива ясеня для сегмента HoReCa. г. Краснодар, отправка по всей России.</p>
+            <div class="footer-messengers">
+                <a href="https://wa.me/79271179201" target="_blank" class="btn-msg">WhatsApp</a>
+                <a href="https://t.me/krd_zakazy_73_bot" target="_blank" class="btn-msg">Telegram-бот</a>
+            </div>
+        </div>
+        <div>
+            <div style="font-weight: 700; color: var(--accent);">Телефоны отдела HoReCa:</div>
+            <div class="footer-phones">
+                <a href="tel:+79271179201">+7 (927) 117-92-01</a>
+                <a href="tel:+79054086759">+7 (905) 408-67-59</a>
+                <a href="tel:+79372257478">+7 (937) 225-74-78</a>
+            </div>
+        </div>
+    </div>
 </footer>
 
+<div class="lightbox" id="lightbox">
+    <img src="" alt="Увеличенное фото" id="lightbox-img">
+</div>
+
 <script>
-  function calcHoreca() {
-    const base = parseFloat(document.getElementById('itemType').value) || 750;
-    const qty = Math.max(1, parseInt(document.getElementById('qty').value) || 1);
-    let mult = 1.0;
-    let note = "Базовая цена (от 20 шт — скидка 10%, от 50 шт — скидка 15%)";
-    if (qty >= 50) { mult = 0.85; note = "Применена оптовая скидка 15% (тираж от 50 шт)"; }
-    else if (qty >= 20) { mult = 0.90; note = "Применена оптовая скидка 10% (тираж от 20 шт)"; }
-    const total = Math.round(base * qty * mult);
-    document.getElementById('totalPrice').textContent = total.toLocaleString('ru-RU') + ' ₽';
-    document.getElementById('discountNote').textContent = note;
-  }
-  function sendOrder(channel) {
-    const sel = document.getElementById('itemType');
-    const item = sel.options[sel.selectedIndex].text;
-    const qty = document.getElementById('qty').value;
-    const venue = document.getElementById('venueName').value.trim() || "наше заведение";
-    const price = document.getElementById('totalPrice').textContent;
-    const text = `Здравствуйте! Интересует изготовление из 100% натурального массива дерева (с чистым натуральным маслом) / искусственного камня для «${venue}»:
-• Изделие: ${item}
-• Количество: ${qty} шт
-• Расчёт на сайте: ${price}
-Хотим обсудить нанесение нашего логотипа и пробный образец.`;
-    const enc = encodeURIComponent(text);
-    if (channel === 'wa') {
-      window.open(`https://wa.me/79271179201?text=${enc}`, '_blank');
-    } else {
-      window.open(`https://t.me/+79271179201?text=${enc}`, '_blank');
-    }
-  }
-  calcHoreca();
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    document.querySelectorAll('.zoomable').forEach(img => {
+        img.addEventListener('click', () => {
+            lightboxImg.src = img.src;
+            lightbox.classList.add('active');
+        });
+    });
+    lightbox.addEventListener('click', () => {
+        lightbox.classList.remove('active');
+    });
+
+    const TOKEN = "9133427284:AAGJrqTd2Vnnn7D0k7LhgS4r2CK4getJwjs";
+    const CHAT_ID = "1077059512";
+    const form = document.getElementById('horeca-form');
+    const statusBox = document.getElementById('form-status');
+    const submitBtn = document.getElementById('submit-btn');
+
+    form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Отправка...';
+        statusBox.className = 'form-status';
+
+        const restaurant = form.restaurant.value.trim();
+        const phone = form.phone.value.trim();
+        const qty = form.qty.value.trim() || 'Не указано';
+
+        const text = `🍽 Новая заявка HoReCa (DEKOR-KRD)\n\n🏢 Заведение / Имя: ${restaurant}\n📞 Телефон: ${phone}\n📦 Количество: ${qty}`;
+
+        try {
+            const res = await fetch(`https://api.telegram.org/bot${TOKEN}/sendMessage`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ chat_id: CHAT_ID, text: text })
+            });
+            const data = await res.json();
+            if (data.ok) {
+                statusBox.textContent = 'Заявка отправлена! Мы подготовим расчёт и свяжемся с вами.';
+                statusBox.classList.add('success');
+                form.reset();
+            } else {
+                throw new Error(data.description || 'Ошибка отправки');
+            }
+        } catch (err) {
+            statusBox.textContent = 'Не удалось отправить заявку. Позвоните нам: +7 (927) 117-92-01';
+            statusBox.classList.add('error');
+        } finally {
+            submitBtn.disabled = false;
+            submitBtn.textContent = 'Получить коммерческое предложение';
+        }
+    });
 </script>
+
 </body>
 </html>
