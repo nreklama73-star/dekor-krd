@@ -3,280 +3,346 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Посуда из дуба и ясеня с логотипом для ресторанов, кафе и баров — DEKOR-KRD</title>
-  <meta name="description" content="Авторская сервировочная посуда и доски из кавказского дуба и ясеня с гравировкой логотипа заведения, светильники и декор для ресторанов Краснодара. Оптовая скидка от 10 штук.">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="style.css">
+  <title>Посуда и доски из ясеня для ресторанов (HoReCa) — DEKOR-KRD Краснодар</title>
+  <meta name="description" content="Сервировочные доски, стейк-доски, менажницы и подносы из массива ясеня для ресторанов, кафе и баров в Краснодаре. Опт и брендирование логотипом.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23f5d77f'/%3E%3Cstop offset='50%25' stop-color='%23d4af37'/%3E%3Cstop offset='100%25' stop-color='%23997315'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%23141312' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia, serif' font-weight='bold' font-size='28' fill='url(%23g)'%3EDK%3C/text%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #121110;
+      --surface: #1b1917;
+      --gold: #d4af37;
+      --gold-light: #f0d377;
+      --text: #f3efe9;
+      --muted: #a69f95;
+      --border: rgba(212, 175, 55, 0.22);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+    header {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(18, 17, 16, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 72px; gap: 16px;
+    }
+    .logo {
+      display: flex; align-items: center; gap: 12px;
+      font-weight: 700; letter-spacing: 1.5px; font-size: 1.15rem;
+    }
+    .logo-badge {
+      width: 38px; height: 38px; border-radius: 9px;
+      border: 1.5px solid var(--gold);
+      display: grid; place-items: center;
+      font-family: Georgia, serif; color: var(--gold); font-size: 1rem;
+      background: linear-gradient(145deg, #221f1c, #11100f);
+    }
+    .nav-links { display: flex; align-items: center; gap: 22px; font-size: 0.95rem; }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-back {
+      padding: 8px 16px; border-radius: 8px;
+      border: 1px solid var(--border); color: var(--text);
+      transition: 0.2s;
+    }
+    .nav-back:hover { border-color: var(--gold); color: var(--gold); }
+
+    .hero {
+      padding: 72px 0 56px;
+      background: radial-gradient(circle at 20% 20%, rgba(212, 175, 55, 0.14), transparent 55%);
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-tag {
+      display: inline-block; padding: 5px 12px; border-radius: 20px;
+      background: rgba(212, 175, 55, 0.12); color: var(--gold-light);
+      font-size: 0.85rem; margin-bottom: 16px; border: 1px solid var(--border);
+    }
+    .hero h1 {
+      font-size: clamp(1.9rem, 3.8vw, 3rem); line-height: 1.18;
+      max-width: 840px; margin-bottom: 18px;
+    }
+    .hero h1 span { color: var(--gold); }
+    .hero p { color: var(--muted); font-size: 1.08rem; max-width: 680px; margin-bottom: 28px; }
+
+    .features {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px; margin-top: 36px;
+    }
+    .feat {
+      background: var(--surface); border: 1px solid var(--border);
+      padding: 18px; border-radius: 12px;
+    }
+    .feat strong { display: block; color: var(--gold); margin-bottom: 4px; font-size: 0.98rem; }
+    .feat span { color: var(--muted); font-size: 0.88rem; }
+
+    section { padding: 64px 0; }
+    .section-head { margin-bottom: 34px; }
+    .section-head h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); margin-bottom: 8px; }
+    .section-head p { color: var(--muted); }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; overflow: hidden;
+      transition: transform 0.25s, border-color 0.25s;
+      display: flex; flex-direction: column;
+    }
+    .card:hover { transform: translateY(-4px); border-color: var(--gold); }
+    .card-img-wrap {
+      position: relative; aspect-ratio: 4 / 3; overflow: hidden;
+      background: #0d0c0b; cursor: zoom-in;
+    }
+    .card-img-wrap img {
+      width: 100%; height: 100%; object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+    .card:hover .card-img-wrap img { transform: scale(1.04); }
+    .zoom-hint {
+      position: absolute; right: 12px; bottom: 12px;
+      background: rgba(18, 17, 16, 0.82); color: var(--gold-light);
+      font-size: 0.78rem; padding: 4px 10px; border-radius: 6px;
+      border: 1px solid var(--border); pointer-events: none;
+    }
+    .card-body { padding: 20px; flex: 1; display: flex; flex-direction: column; }
+    .card-cat { font-size: 0.78rem; color: var(--gold); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
+    .card-title { font-size: 1.15rem; font-weight: 600; margin-bottom: 8px; }
+    .card-desc { color: var(--muted); font-size: 0.93rem; margin-bottom: 16px; flex: 1; }
+    .card-footer {
+      display: flex; align-items: center; justify-content: space-between;
+      padding-top: 14px; border-top: 1px solid rgba(255,255,255,0.06);
+      font-size: 0.9rem;
+    }
+    .card-meta { color: var(--muted); }
+    .card-order { color: var(--gold); font-weight: 600; font-size: 0.92rem; }
+    .card-order:hover { text-decoration: underline; }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      color: #141312; font-weight: 700; padding: 14px 26px; border-radius: 10px;
+      display: inline-block; transition: 0.2s;
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(212, 175, 55, 0.25); }
+
+    .cta-box {
+      background: linear-gradient(135deg, #221d17, #171513);
+      border: 1px solid var(--gold); border-radius: 16px;
+      padding: 36px; text-align: center;
+    }
+    .cta-box h3 { font-size: 1.7rem; margin-bottom: 12px; }
+    .cta-box p { color: var(--muted); max-width: 620px; margin: 0 auto 24px; }
+
+    footer {
+      border-top: 1px solid var(--border); padding: 28px 0;
+      color: var(--muted); font-size: 0.9rem; text-align: center;
+    }
+
+    .lightbox {
+      position: fixed; inset: 0; background: rgba(0, 0, 0, 0.92);
+      display: none; align-items: center; justify-content: center;
+      z-index: 1000; padding: 20px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox-content { max-width: 92vw; max-height: 88vh; text-align: center; }
+    .lightbox-content img {
+      max-width: 100%; max-height: 78vh; border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    .lightbox-caption { color: var(--text); margin-top: 12px; font-size: 1rem; }
+    .lightbox-close {
+      position: fixed; top: 20px; right: 26px; font-size: 2.2rem;
+      color: var(--gold); cursor: pointer; background: none; border: none; line-height: 1;
+    }
+  </style>
 </head>
 <body>
 
 <header>
-  <div class="container header-inner">
-    <a href="index.html" class="brand">
-      <div class="brand-mark">DK</div>
-      <div class="brand-text">
-        <strong>DEKOR-KRD</strong>
-        <span>Мастерская для ресторанов и кафе • Краснодар</span>
-      </div>
+  <div class="container nav">
+    <a href="index.html" class="logo">
+      <span class="logo-badge">DK</span>
+      <span>DEKOR-KRD <small style="color:var(--gold);font-weight:500;">HoReCa</small></span>
     </a>
-
     <nav class="nav-links">
-      <a href="index.html">Главная</a>
-      <a href="poligonalnye-kassety.html">3D-фасады</a>
-      <a href="frezerovka-kompozita.html">Раскрой АКП</a>
-      <a href="horeca.html" class="active">Ресторанам и кафе</a>
-      <a href="tantra-kreslo.html">Кресло Tantra</a>
+      <a href="index.html" class="nav-back">← На главную (Декор)</a>
     </nav>
-
-    <div class="header-contacts">
-      <div class="phone-main">
-        <a href="tel:+79054086759">+7 (905) 408-67-59</a>
-        <span>Опт от 10 шт. • Гравировка лого</span>
-      </div>
-      <a href="#order" class="btn btn-warm">Рассчитать партию</a>
-    </div>
   </div>
 </header>
 
 <main>
   <section class="hero">
-    <div class="laser-line"></div>
     <div class="container">
-      <div class="eyebrow">Владельцам ресторанов, кафе, баров и шеф-поварам • Серии от 10 штук</div>
-      <h1>Подача блюд, от которой гости достают телефоны и снимают сторис</h1>
-      <p class="hero-lead">
-        Сервировочная посуда и доски из отборного кавказского дуба и ясеня с глубокой гравировкой герба или логотипа вашего заведения. Не бьётся в зале, держит жар стейка и повышает средний чек.
-      </p>
-      <div class="cta-row">
-        <a class="btn btn-warm" href="#order">Рассчитать партию со скидкой</a>
-        <a class="btn btn-primary" href="https://t.me/+79271179201" target="_blank" rel="noopener">Получить живые фото в Telegram</a>
-        <button type="button" class="btn btn-outline" onclick="copyMax()">MAX: +7 (927) 117-92-01</button>
-      </div>
-    </div>
-  </section>
+      <span class="hero-tag">Для ресторанов, кафе, баров и шеф-поваров</span>
+      <h1>Сервировочные и стейк-доски из <span>массива кавказского ясеня</span></h1>
+      <p>Прочная древесина ясеня по твёрдости не уступает дубу и обладает выразительной текстурой. Изготавливаем посуду для подачи блюд, менажницы и подносы по вашим чертежам с гравировкой логотипа.</p>
+      <a href="#order-horeca" class="btn-primary">Запросить оптовый прайс</a>
 
-  <section class="reveal">
-    <div class="container">
-      <div class="specs-grid">
-        <div class="spec-box">
-          <div class="spec-num" style="color:var(--brand-gold);">0 ₽ бой</div>
-          <div class="spec-title">Не бьётся при падении</div>
-          <div class="spec-desc">В отличие от дорогого фарфора, массив ясеня и дуба служит годами при интенсивной нагрузке.</div>
+      <div class="features">
+        <div class="feat">
+          <strong>100% массив ясеня</strong>
+          <span>Камерная сушка 8–10%, доски не ведёт от перепадов влажности</span>
         </div>
-        <div class="spec-box">
-          <div class="spec-num" style="color:var(--brand-gold);">100% ЭКО</div>
-          <div class="spec-title">Пищевое масло + воск</div>
-          <div class="spec-desc">Сертифицированная пропитка защищает дерево от соков мяса, соусов и влаги.</div>
+        <div class="feat">
+          <strong>Пищевая пропитка</strong>
+          <span>Покрытие сертифицированным минеральным маслом и пчелиным воском</span>
         </div>
-        <div class="spec-box">
-          <div class="spec-num" style="color:var(--brand-gold);">БРЕНД</div>
-          <div class="spec-title">Ваш логотип на каждом блюде</div>
-          <div class="spec-desc">Гости выкладывают фото подачи в соцсети — и ваш логотип работает как бесплатная реклама.</div>
+        <div class="feat">
+          <strong>Брендирование ЧПУ / лазер</strong>
+          <span>Нанесём логотип ресторана на борт или лицевую часть доски</span>
         </div>
-        <div class="spec-box">
-          <div class="spec-num" style="color:var(--brand-gold);">−12% / −15%</div>
-          <div class="spec-title">Выгодный опт от 10 штук</div>
-          <div class="spec-desc">Скидка −12% на серию от 10 шт. + приветственная скидка −15% на первый заказ.</div>
+        <div class="feat">
+          <strong>Любая геометрия</strong>
+          <span>Кровостоки, выемки под соусники, ручки и секции под конкретное блюдо</span>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="reveal">
+  <section>
     <div class="container">
-      <div class="sec-head">
-        <h2>Каталог изделий для ресторанов и баров</h2>
-        <p>Нажмите на фотографию, чтобы рассмотреть текстуру дерева, глубину выборки и обработку краёв.</p>
+      <div class="section-head">
+        <h2>Модели для подачи блюд</h2>
+        <p>Нажмите на фотографию, чтобы увеличить изображение. Любую модель адаптируем под размеры вашей посуды.</p>
       </div>
 
-      <div class="product-card">
-        <div class="product-media">
-          <img src="images/хорека 1.jpg" alt="Сервировочная посуда из ясеня и дуба" onclick="openLightbox(this)">
-        </div>
-        <div class="product-body">
-          <div>
-            <div class="portal-tag">Позиция 01 • Подача стейков, шашлыка и сетов</div>
-            <h3>Сервировочные блюда и доски из массива дуба и ясеня</h3>
-            <ul class="spec-list">
-              <li><span>Древесина</span><strong>Кавказский дуб или ясень (камерная сушка 8%)</strong></li>
-              <li><span>Защита</span><strong>Пищевое масло + карнаубский воск (не впитывает запахи)</strong></li>
-              <li><span>Брендирование</span><strong>Глубокая гравировка логотипа вашего ресторана</strong></li>
-              <li><span>Срок изготовления</span><strong>3–5 рабочих дней на партию от 10 штук</strong></li>
-              <li><span>Цена (розница / от 10 шт.)</span><strong style="color:var(--brand-gold);">1 850 ₽ / 1 628 ₽ за шт.</strong></li>
-            </ul>
+      <div class="grid">
+        <article class="card">
+          <div class="card-img-wrap" onclick="openLightbox(this)">
+            <img src="img/horeca-1.jpg" alt="Сервировочный сет из ясеня с выемкой под соусник и порционными досками">
+            <span class="zoom-hint">Увеличить</span>
           </div>
-          <div class="cta-row">
-            <a href="#order" class="btn btn-warm">Заказать серию от 10 шт.</a>
+          <div class="card-body">
+            <span class="card-cat">Сет для подачи</span>
+            <h3 class="card-title">Поднос с соусником и порционные доски</h3>
+            <p class="card-desc">Овальный поднос с прорезными ручками, доска с посадочным местом под керамический рамекин и набор порционных досок на подставке.</p>
+            <div class="card-footer">
+              <span class="card-meta">От 10 шт. / комплекты</span>
+              <a href="#order-horeca" class="card-order">Рассчитать партию →</a>
+            </div>
           </div>
-        </div>
-      </div>
+        </article>
 
-      <div class="product-card">
-        <div class="product-media">
-          <img src="images/хорека 2.jpg" alt="Авторская подача для шеф-поваров" onclick="openLightbox(this)">
-        </div>
-        <div class="product-body">
-          <div>
-            <div class="portal-tag">Позиция 02 • Индивидуальная форма под ваше меню</div>
-            <h3>Менажницы, соусники и блюда по эскизу шеф-повара</h3>
-            <ul class="spec-list">
-              <li><span>Геометрия</span><strong>Любая форма под конкретное фирменное блюдо</strong></li>
-              <li><span>Удобство для персонала</span><strong>Утопленные ручки, желобки для сока и подставки под соусник</strong></li>
-              <li><span>Сигнальный образец</span><strong>Сделаем 1 пробное блюдо с вашим лого до запуска тиража</strong></li>
-              <li><span>Цена (розница / от 10 шт.)</span><strong style="color:var(--brand-gold);">2 100 ₽ / 1 848 ₽ за шт.</strong></li>
-            </ul>
+        <article class="card">
+          <div class="card-img-wrap" onclick="openLightbox(this)">
+            <img src="img/horeca-2.jpg" alt="Коллекция подачи из тонированного ясеня: блюда и доски с кровостоком">
+            <span class="zoom-hint">Увеличить</span>
           </div>
-          <div class="cta-row">
-            <a href="#order" class="btn btn-warm">Заказать под своё меню</a>
+          <div class="card-body">
+            <span class="card-cat">Тёмная серия</span>
+            <h3 class="card-title">Коллекция из тонированного ясеня</h3>
+            <p class="card-desc">Круглые доски для пиццы и хачапури, прямоугольные доски с глубоким кровостоком и овальное блюдо-лодочка для горячих закусок.</p>
+            <div class="card-footer">
+              <span class="card-meta">Толщина 20–40 мм</span>
+              <a href="#order-horeca" class="card-order">Рассчитать партию →</a>
+            </div>
           </div>
-        </div>
-      </div>
+        </article>
 
-      <div class="product-card">
-        <div class="product-media">
-          <img src="images/светильник.jpg" alt="Дизайнерский светильник для зала ресторана" onclick="openLightbox(this)">
-        </div>
-        <div class="product-body">
-          <div>
-            <div class="portal-tag">Позиция 03 • Атмосфера зала и VIP-комнат</div>
-            <h3>Параметрический светильник для ресторанов и лаунж-зон</h3>
-            <ul class="spec-list">
-              <li><span>Свет</span><strong>Тёплый 2700K–3000K — делает блюда на фото аппетитнее</strong></li>
-              <li><span>Диаметр</span><strong>От 450 до 900 мм под высоту ваших потолков</strong></li>
-              <li><span>Скидка на зал</span><strong>−12% при заказе от 10 светильников</strong></li>
-              <li><span>Цена (розница / от 10 шт.)</span><strong style="color:var(--brand-gold);">14 500 ₽ / 12 760 ₽ за шт.</strong></li>
-            </ul>
+        <article class="card">
+          <div class="card-img-wrap" onclick="openLightbox(this)">
+            <img src="img/horeca-3.jpg" alt="Глубокая круглая тарелка-поднос из массива ясеня с двумя ручками">
+            <span class="zoom-hint">Увеличить</span>
           </div>
-          <div class="cta-row">
-            <a href="#order" class="btn btn-warm">Рассчитать свет для зала</a>
+          <div class="card-body">
+            <span class="card-cat">Подача на компанию</span>
+            <h3 class="card-title">Круглый поднос-тарелка с ручками</h3>
+            <p class="card-desc">Углублённая чаша из цельного массива ясеня с двумя удобными прорезными ручками для эффектной выносной подачи в зал.</p>
+            <div class="card-footer">
+              <span class="card-meta">Диаметр от 250 мм</span>
+              <a href="#order-horeca" class="card-order">Рассчитать партию →</a>
+            </div>
           </div>
-        </div>
-      </div>
+        </article>
 
-      <div class="product-card">
-        <div class="product-media">
-          <img src="images/часы трапеция гипс (1).jpg" alt="Дизайнерские настенные часы" onclick="openLightbox(this)">
-        </div>
-        <div class="product-body">
-          <div>
-            <div class="portal-tag">Позиция 04 • Акцент интерьера</div>
-            <h3>Архитектурные настенные часы DEKOR-KRD</h3>
-            <ul class="spec-list">
-              <li><span>Механизм</span><strong>Абсолютно бесшумный плавный ход</strong></li>
-              <li><span>Исполнение</span><strong>Рельефная геометрия, цвет под интерьер заведения</strong></li>
-              <li><span>Цена (розница / от 10 шт.)</span><strong style="color:var(--brand-gold);">6 900 ₽ / 6 072 ₽ за шт.</strong></li>
-            </ul>
+        <article class="card">
+          <div class="card-img-wrap" onclick="openLightbox(this)">
+            <img src="img/horeca-4.jpg" alt="Авторская сервировочная доска с глубокой ЧПУ-резьбой орнамента по периметру">
+            <span class="zoom-hint">Увеличить</span>
           </div>
-          <div class="cta-row">
-            <a href="#order" class="btn btn-warm">Оформить заказ</a>
+          <div class="card-body">
+            <span class="card-cat">Премиум-подача</span>
+            <h3 class="card-title">Доска с резным орнаментом по борту</h3>
+            <p class="card-desc">Рельефная фрезеровка по периметру и удобная сквозная ручка. Подходит для ресторанов национальной кухни и VIP-банкетных залов.</p>
+            <div class="card-footer">
+              <span class="card-meta">Индивидуальный узор</span>
+              <a href="#order-horeca" class="card-order">Рассчитать партию →</a>
+            </div>
           </div>
-        </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img-wrap" onclick="openLightbox(this)">
+            <img src="img/horeca-5.jpg" alt="Профессиональная стейк-доска из ясеня с кровостоком и секциями под гарнир и соус">
+            <span class="zoom-hint">Увеличить</span>
+          </div>
+          <div class="card-body">
+            <span class="card-cat">Хит продаж для стейк-хаусов</span>
+            <h3 class="card-title">Профессиональная стейк-доска «Шеф»</h3>
+            <p class="card-desc">Продуманная эргономика: зона нарезки с глубоким кровостоком, две отдельные секции под гарнир и соус, фигурная ручка под хват рукой.</p>
+            <div class="card-footer">
+              <span class="card-meta">Место под шильд-лого</span>
+              <a href="#order-horeca" class="card-order">Рассчитать партию →</a>
+            </div>
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
-  <section class="reveal">
+  <section id="order-horeca">
     <div class="container">
-      <div class="sec-head">
-        <h2>Живые фото наших изделий в деталях</h2>
-        <p>Нажмите на фото для увеличения.</p>
-      </div>
-      <div class="gallery-grid">
-        <div class="gal-item" onclick="openLightbox(this)">
-          <img src="images/хорека 3.jpg" alt="Сервировочная посуда фото 3">
-          <div class="gal-caption"><span>Серия HoReCa</span><h4>Фактура натурального массива</h4></div>
-        </div>
-        <div class="gal-item" onclick="openLightbox(this)">
-          <img src="images/хорека 4.jpg" alt="Сервировочная посуда фото 4">
-          <div class="gal-caption"><span>Серия HoReCa</span><h4>Глубокая выборка и пропитка</h4></div>
-        </div>
-        <div class="gal-item" onclick="openLightbox(this)">
-          <img src="images/арт камень.jpg" alt="Арт камень для интерьера">
-          <div class="gal-caption"><span>Интерьер</span><h4>Декоративный рельефный камень</h4></div>
-        </div>
-        <div class="gal-item" onclick="openLightbox(this)">
-          <img src="images/книга 1.jpg" alt="Подарочные и фирменные изделия">
-          <div class="gal-caption"><span>Эксклюзив</span><h4>Фирменные шкатулки и меню-боксы</h4></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="order" class="reveal">
-    <div class="container">
-      <div class="sec-head">
-        <h2>Калькулятор заказа для ресторана или кафе</h2>
-        <p>При заказе от 10 штук автоматически включается оптовая скидка −12%, плюс −15% на первый заказ.</p>
-      </div>
-      <div class="calc-wrap">
-        <div class="form-grid">
-          <div class="field">
-            <label>Выберите изделие</label>
-            <select id="goodsItem" onchange="updateGoodsCalc()">
-              <option value="1850">Блюдо / доска из ясеня или дуба (1 850 ₽)</option>
-              <option value="2100">Менажница / блюдо по эскизу шефа (2 100 ₽)</option>
-              <option value="6900">Дизайнерские настенные часы (6 900 ₽)</option>
-              <option value="14500">Параметрический светильник (14 500 ₽)</option>
-            </select>
-          </div>
-          <div class="field">
-            <label>Количество (штук)</label>
-            <input type="number" id="goodsQty" value="10" min="1" oninput="updateGoodsCalc()">
-          </div>
-          <label class="check-row">
-            <input type="checkbox" id="goodsEngrave" checked onchange="updateGoodsCalc()">
-            <span>Нанести гравировку логотипа заведения (+150 ₽/шт.)</span>
-          </label>
-          <label class="check-row">
-            <input type="checkbox" id="firstClientGoods" checked onchange="updateGoodsCalc()">
-            <span>Первый заказ — применить приветственную скидку <strong>−15%</strong></span>
-          </label>
-        </div>
-        <div class="calc-result">
-          <div>
-            <span style="font-size:12px; color:var(--concrete-muted); text-transform:uppercase;">Итого за партию:</span>
-            <div class="calc-sum" id="goodsTotal">14 960 ₽</div>
-            <div class="discount-note" id="goodsNote">Применено: оптовая скидка −12% от 10 шт. + скидка −15% на первый заказ</div>
-            <p style="font-size:13px; color:var(--concrete-muted); margin-top:8px;">Перед запуском серии бесплатно сделаем и пришлём фото сигнального образца с вашим логотипом.</p>
-          </div>
-          <div class="cta-row" style="margin-top:18px;">
-            <a id="tgGoodsLink" href="https://t.me/+79271179201" target="_blank" rel="noopener" class="btn btn-warm" style="width:100%;">Заказать партию в Telegram</a>
-          </div>
-        </div>
+      <div class="cta-box">
+        <h3>Заказать тестовый образец или партию для ресторана</h3>
+        <p>Находимся в Краснодаре — можем привезти образцы досок из ясеня в ваше заведение для согласования с шеф-поваром.</p>
+        <a href="tel:+79000000000" class="btn-primary">Позвонить: +7 (900) 000-00-00</a>
       </div>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="container footer-grid">
-    <div>
-      <h4>DK DEKOR-KRD</h4>
-      <p>Авторская посуда из дуба и ясеня с логотипом для ресторанов и кафе, интерьерный свет и архитектурные 3D-фасады в Краснодаре.</p>
-    </div>
-    <div>
-      <h4>Профильные витрины</h4>
-      <ul>
-        <li><a href="poligonalnye-kassety.html">3D-фасады и полигональные кассеты</a></li>
-        <li><a href="frezerovka-kompozita.html">ЧПУ-раскрой и пазовка АКП</a></li>
-        <li><a href="frezerovka-pvh-akrila.html">Фрезеровка ПВХ, акрила и МДФ</a></li>
-        <li><a href="horeca.html">Посуда и интерьер для ресторанов и кафе</a></li>
-        <li><a href="tantra-kreslo.html">Дизайнерское кресло Tantra</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Связь и график</h4>
-      <p>+7 (905) 408-67-59 • +7 (927) 117-92-01 (MAX/TG/WA)</p>
-      <p style="margin-top:6px;">г. Краснодар • Работаем 24/7 без выходных</p>
-      <p style="margin-top:8px;">© 2026 Чалян Армен Серёжаевич (DEKOR-KRD)</p>
-    </div>
+  <div class="container">
+    © 2026 DEKOR-KRD (dekor-23.ru) — Производство посуды из ясеня для HoReCa в Краснодаре.
   </div>
 </footer>
 
-<div class="lightbox" id="lightbox" onclick="this.style.display='none'">
-  <img id="lightboxImg" src="" alt="Просмотр фото">
+<div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+  <button class="lightbox-close" aria-label="Закрыть">&times;</button>
+  <div class="lightbox-content">
+    <img id="lightbox-img" src="" alt="">
+    <div class="lightbox-caption" id="lightbox-caption"></div>
+  </div>
 </div>
 
-<script src="script.js"></script>
+<script>
+  function openLightbox(el) {
+    const img = el.querySelector('img');
+    document.getElementById('lightbox-img').src = img.src;
+    document.getElementById('lightbox-caption').textContent = img.alt;
+    document.getElementById('lightbox').classList.add('open');
+  }
+  function closeLightbox(e) {
+    if (e.target.id === 'lightbox' || e.target.classList.contains('lightbox-close')) {
+      document.getElementById('lightbox').classList.remove('open');
+    }
+  }
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') document.getElementById('lightbox').classList.remove('open');
+  });
+</script>
+
 </body>
 </html>
