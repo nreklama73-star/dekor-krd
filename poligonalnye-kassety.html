@@ -1,228 +1,163 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Полигональные 3D-фасады и кассеты из АКП на заказ в Краснодаре — DEKOR-KRD</title>
-  <meta name="description" content="Изготовление полигональных 3D-кассет из алюминиевого композита (АКП 3–4 мм) на ЧПУ-станке 2000×4000 мм в Краснодаре. Живые образцы с производства DEKOR-KRD.">
-  <link rel="canonical" href="https://dekor-23.ru/poligonalnye-kassety.html">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111318'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial, sans-serif' font-weight='900' font-size='28' fill='%23d4af37'%3EDK%3C/text%3E%3C/svg%3E">
-  <style>
-    :root {
-      --bg: #0f1115;
-      --surface: #171a21;
-      --surface-2: #1f242d;
-      --gold: #d4af37;
-      --gold-hover: #e5c158;
-      --text: #f3f4f6;
-      --muted: #9ca3af;
-      --border: #2a303c;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-    }
-    a { color: inherit; text-decoration: none; }
-    .container { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
-    header {
-      background: rgba(15, 17, 21, 0.95);
-      border-bottom: 1px solid var(--border);
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      padding: 14px 0;
-    }
-    .nav-wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
-    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; }
-    .brand-badge { background: var(--gold); color: #111; padding: 4px 9px; border-radius: 6px; font-weight: 900; }
-    .back-link { font-size: 14px; color: var(--gold); border: 1px solid var(--gold); padding: 6px 12px; border-radius: 8px; }
-    .back-link:hover { background: var(--gold); color: #111; }
-    .hero {
-      padding: 56px 0 44px;
-      background: radial-gradient(circle at top right, rgba(212, 175, 55, 0.12), transparent 55%);
-      border-bottom: 1px solid var(--border);
-    }
-    .tag {
-      display: inline-block;
-      background: rgba(212, 175, 55, 0.15);
-      color: var(--gold);
-      border: 1px solid rgba(212, 175, 55, 0.35);
-      padding: 5px 12px;
-      border-radius: 999px;
-      font-size: 13px;
-      font-weight: 600;
-      margin-bottom: 16px;
-    }
-    h1 { font-size: clamp(28px, 4vw, 42px); line-height: 1.2; margin-bottom: 16px; font-weight: 800; }
-    .hero p { font-size: 18px; color: var(--muted); max-width: 780px; margin-bottom: 24px; }
-    .cta-row { display: flex; gap: 14px; flex-wrap: wrap; }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 13px 22px;
-      border-radius: 10px;
-      font-weight: 700;
-      font-size: 15px;
-      cursor: pointer;
-      border: none;
-    }
-    .btn-gold { background: var(--gold); color: #111; }
-    .btn-gold:hover { background: var(--gold-hover); }
-    .btn-outline { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
-    .btn-outline:hover { border-color: var(--gold); }
-    section { padding: 50px 0; border-bottom: 1px solid var(--border); }
-    h2 { font-size: 28px; margin-bottom: 10px; font-weight: 800; }
-    .sec-sub { color: var(--muted); margin-bottom: 28px; font-size: 16px; }
-    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
-    .photo-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      overflow: hidden;
-      cursor: pointer;
-      transition: transform 0.2s, border-color 0.2s;
-    }
-    .photo-card:hover { transform: translateY(-3px); border-color: var(--gold); }
-    .photo-card img { width: 100%; height: 260px; object-fit: cover; display: block; }
-    .photo-cap { padding: 14px 16px; }
-    .photo-cap strong { display: block; font-size: 16px; color: #fff; margin-bottom: 4px; }
-    .photo-cap span { font-size: 13px; color: var(--muted); }
-    .specs { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
-    .spec-item { background: var(--surface); border: 1px solid var(--border); padding: 20px; border-radius: 12px; }
-    .spec-item h3 { font-size: 17px; color: var(--gold); margin-bottom: 8px; }
-    .spec-item p { font-size: 14px; color: var(--muted); }
-    .lightbox {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.92);
-      z-index: 100;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-    }
-    .lightbox.open { display: flex; }
-    .lightbox img { max-width: 92vw; max-height: 86vh; border-radius: 10px; border: 1px solid var(--gold); }
-    .lb-close {
-      position: absolute;
-      top: 20px;
-      right: 26px;
-      font-size: 34px;
-      color: #fff;
-      cursor: pointer;
-    }
-    footer { padding: 30px 0; text-align: center; color: var(--muted); font-size: 14px; }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Полигональные 3D-кассеты из АКП на заказ в Краснодаре — DEKOR-KRD</title>
+    <meta name="description" content="Изготовление объёмных полигональных фасадных кассет из алюминиевых композитных панелей (АКП) на ЧПУ 2000×4000 мм в Краснодаре. Живые образцы с производства. Работаем без выходных.">
+    <link rel="canonical" href="https://dekor-23.ru">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <style>
+        :root {
+            --bg-stone: #f5f3ef;
+            --bg-white: #ffffff;
+            --bg-soft: #ebe7df;
+            --ink: #1b1c1e;
+            --ink-muted: #5a5d62;
+            --bronze: #a37846;
+            --bronze-dark: #855e32;
+            --border: #dfd9ce;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background: var(--bg-stone); color: var(--ink); line-height: 1.65; }
+        a { text-decoration: none; color: inherit; }
+        img { max-width: 100%; display: block; }
+        .container { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+
+        header { background: rgba(255,255,255,0.96); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; }
+        .nav-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 14px 0; gap: 14px; }
+        .brand { display: flex; align-items: center; gap: 12px; }
+        .brand-mark { background: var(--ink); color: #fff; font-weight: 800; padding: 6px 10px; border-radius: 6px; letter-spacing: 1px; font-size: 0.9rem; }
+        .brand-title { font-weight: 800; font-size: 1.15rem; letter-spacing: 0.5px; }
+        .nav-links { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+        .nav-link { font-size: 0.86rem; font-weight: 600; color: var(--ink-muted); padding: 7px 12px; border-radius: 6px; transition: 0.2s; }
+        .nav-link:hover, .nav-link.active { color: var(--ink); background: var(--bg-soft); }
+        .nav-phone { font-weight: 700; font-size: 0.95rem; color: var(--bronze-dark); }
+
+        .hero { padding: 64px 0; display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 40px; align-items: center; }
+        .eyebrow { display: inline-block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: var(--bronze-dark); background: var(--bg-soft); padding: 6px 14px; border-radius: 20px; margin-bottom: 18px; }
+        h1 { font-size: clamp(2rem, 3.8vw, 3rem); line-height: 1.15; font-weight: 800; margin-bottom: 20px; }
+        .hero p { font-size: 1.08rem; color: var(--ink-muted); margin-bottom: 30px; }
+        .btn-gold { display: inline-block; background: var(--bronze); color: #fff; padding: 15px 28px; border-radius: 8px; font-weight: 700; transition: 0.2s; border: none; cursor: pointer; font-size: 1rem; }
+        .btn-gold:hover { background: var(--bronze-dark); }
+        .hero-card { background: var(--bg-white); padding: 14px; border-radius: 16px; border: 1px solid var(--border); box-shadow: 0 18px 40px rgba(27,28,30,0.06); }
+        .hero-card img { border-radius: 10px; width: 100%; height: 390px; object-fit: cover; }
+
+        .section { padding: 64px 0; border-top: 1px solid var(--border); }
+        .section-white { background: var(--bg-white); }
+        .section-head { max-width: 740px; margin-bottom: 36px; }
+        .section-head h2 { font-size: 2rem; font-weight: 800; margin-bottom: 10px; }
+        .section-head p { color: var(--ink-muted); font-size: 1.02rem; }
+
+        .gallery-4 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+        .photo-box { background: var(--bg-stone); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; }
+        .photo-box img { width: 100%; height: 340px; object-fit: cover; cursor: zoom-in; }
+        .photo-cap { padding: 16px 20px; font-size: 0.94rem; font-weight: 600; color: var(--ink); }
+
+        .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+        .spec-card { background: var(--bg-white); border: 1px solid var(--border); border-radius: 14px; padding: 28px; }
+        .spec-card h3 { font-size: 1.15rem; margin-bottom: 10px; }
+        .spec-card p { color: var(--ink-muted); font-size: 0.95rem; }
+
+        .order-box { background: var(--bg-white); border: 1px solid var(--border); border-radius: 18px; padding: 36px; max-width: 680px; margin: 0 auto; box-shadow: 0 14px 34px rgba(0,0,0,0.04); }
+        label { display: block; font-size: 0.9rem; font-weight: 600; margin-bottom: 8px; }
+        select, input { width: 100%; padding: 13px 15px; border: 1px solid var(--border); border-radius: 8px; font-size: 1rem; background: var(--bg-stone); color: var(--ink); margin-bottom: 18px; }
+
+        .lightbox { display: none; position: fixed; inset: 0; background: rgba(27,28,30,0.92); z-index: 999; justify-content: center; align-items: center; padding: 20px; }
+        .lightbox.active { display: flex; }
+        .lightbox img { max-height: 90vh; max-width: 94vw; border-radius: 10px; }
+
+        footer { background: var(--ink); color: #d1d5db; padding: 48px 0 32px; font-size: 0.92rem; }
+        .footer-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-bottom: 30px; }
+        .footer-col h4 { color: #fff; margin-bottom: 12px; font-size: 1rem; }
+        .footer-col a { display: block; color: #9ca3af; margin-bottom: 8px; }
+        .footer-col a:hover { color: #fff; }
+        .footer-bottom { border-top: 1px solid #2e3035; padding-top: 20px; text-align: center; color: #6b7280; font-size: 0.85rem; }
+
+        @media (max-width: 860px) {
+            .hero, .gallery-4, .grid-3, .footer-grid { grid-template-columns: 1fr; }
+            .hero-card img, .photo-box img { height: 280px; }
+        }
+    </style>
 </head>
 <body>
 
 <header>
-  <div class="container nav-wrap">
-    <a href="index.html" class="brand">
-      <span class="brand-badge">DK</span>
-      <span>DEKOR-KRD • 3D-Фасады</span>
-    </a>
-    <a href="index.html" class="back-link">← Вернуться на главную</a>
-  </div>
+    <div class="container nav-inner">
+        <a href="index.html" class="brand">
+            <span class="brand-mark">DK</span>
+            <span class="brand-title">DEKOR-KRD</span>
+        </a>
+        <nav class="nav-links">
+            <a href="index.html" class="nav-link">Главная</a>
+            <a href="poligonalnye-kassety.html" class="nav-link active">3D-кассеты</a>
+            <a href="frezerovka-kompozita.html" class="nav-link">Раскрой АКП</a>
+            <a href="frezerovka-pvh-akrila.html" class="nav-link">ПВХ и акрил</a>
+            <a href="horeca.html" class="nav-link">Посуда HoReCa</a>
+            <a href="tantra-kreslo.html" class="nav-link">Кресло Тантра</a>
+        </nav>
+        <a href="tel:+79271179201" class="nav-phone">+7 (927) 117-92-01</a>
+    </div>
 </header>
 
-<div class="hero">
-  <div class="container">
-    <span class="tag">Живые фото с нашего производства в Краснодаре • Стол 2000×4000 мм</span>
-    <h1>Полигональные 3D-фасады и объёмные кассеты из АКП под ключ</h1>
-    <p>Изготавливаем сложные геометрические и полигональные фасадные кассеты из алюминиевого композита (АКП Alcotek 3–4 мм). Точная V-пазовка на ЧПУ, идеальная стыковка острых углов без заломов и волн.</p>
-    <div class="cta-row">
-      <a href="https://wa.me/79271179201?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%20%D0%BF%D0%BE%D0%BB%D0%B8%D0%B3%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D1%85%203D-%D0%BA%D0%B0%D1%81%D1%81%D0%B5%D1%82%20%D0%B8%D0%B7%20%D0%90%D0%9A%D0%9F" class="btn btn-gold">Отправить проект на расчёт в WhatsApp</a>
-      <a href="index.html#calc" class="btn btn-outline">Калькулятор раскроя АКП</a>
+<section class="container hero">
+    <div>
+        <span class="eyebrow">Архитектурные фасады и входные группы</span>
+        <h1>Полигональные 3D-кассеты из композита (АКП)</h1>
+        <p>Проектируем, фрезеруем и собираем объёмные трёхмерные фасадные кассеты любой геометрии на собственном ЧПУ-станке 2000×4000 мм в Краснодаре. Чёткие грани, точная стыковка углов и готовность к монтажу на подсистему.</p>
+        <a href="#order" class="btn-gold">Рассчитать фасад в WhatsApp</a>
     </div>
-  </div>
-</div>
-
-<section>
-  <div class="container">
-    <h2>Образцы полигональных кассет с нашего станка</h2>
-    <p class="sec-sub">Реальные фотографии изделий прямо на рабочем столе ЧПУ в цеху DEKOR-KRD. Нажмите на любое фото для увеличения.</p>
-    <div class="gallery-grid">
-      <div class="photo-card" onclick="openLb('images/poligon-1.jpg')">
-        <img src="images/poligon-1.jpg" alt="Полигональная 3D-кассета из композита АКП на столе ЧПУ DEKOR-KRD">
-        <div class="photo-cap">
-          <strong>Полигональный элемент (вид сверху)</strong>
-          <span>АКП Alcotek 4 мм • ЧПУ V-пазовка и гибка под острым углом</span>
-        </div>
-      </div>
-      <div class="photo-card" onclick="openLb('images/poligon-2.jpg')">
-        <img src="images/poligon-2.jpg" alt="Геометрия граней и стыковка углов 3D-кассеты из АКП">
-        <div class="photo-cap">
-          <strong>Точная геометрия граней</strong>
-          <span>Идеально ровная линия сгиба без трещин и деформации лицевого слоя</span>
-        </div>
-      </div>
-      <div class="photo-card" onclick="openLb('images/poligon-3.jpg')">
-        <img src="images/poligon-3.jpg" alt="Объёмная фасадная кассета с перепадом высот граней">
-        <div class="photo-cap">
-          <strong>Объёмный рельеф и глубина</strong>
-          <span>Сложная 3D-форма для входных групп, колонн и коммерческих фасадов</span>
-        </div>
-      </div>
-      <div class="photo-card" onclick="openLb('images/poligon-4.jpg')">
-        <img src="images/poligon-4.jpg" alt="Стыковка смежных полигональных кассет в единую плоскость">
-        <div class="photo-cap">
-          <strong>Контрольная сборка в цеху</strong>
-          <span>Проверка прилегания соседних элементов перед отгрузкой на объект</span>
-        </div>
-      </div>
+    <div class="hero-card">
+        <img src="images/poligon-4.jpg" alt="Образец полигональной 3D-кассеты из АКП на станке DEKOR-KRD">
     </div>
-  </div>
 </section>
 
-<section>
-  <div class="container">
-    <h2>Технические возможности производства</h2>
-    <p class="sec-sub">Работаем с застройщиками, фасадными компаниями и рекламными агентствами Краснодарского края.</p>
-    <div class="specs">
-      <div class="spec-item">
-        <h3>Рабочее поле 2000 × 4000 мм</h3>
-        <p>Раскрой крупноформатных листов композита целиком без лишних стыков и потери жёсткости конструкции.</p>
-      </div>
-      <div class="spec-item">
-        <h3>3D-моделирование и развёртки</h3>
-        <p>Переводим архитектурный эскиз в точные чертежи развёрток с учётом радиуса гиба и толщины сердечника АКП.</p>
-      </div>
-      <div class="spec-item">
-        <h3>Маркировка под монтаж</h3>
-        <p>Нумеруем каждую готовую 3D-кассету согласно монтажной схеме, чтобы бригада собрала фасад без ошибок.</p>
-      </div>
-      <div class="spec-item">
-        <h3>Работа без выходных</h3>
-        <p>Принимаем заказы ежедневно с 08:00 до 21:00. Оплата наличными или по безналу (договор, УПД).</p>
-      </div>
+<section class="section section-white">
+    <div class="container">
+        <div class="section-head">
+            <h2>Живые образцы с нашего производства</h2>
+            <p>Реальные фотографии кассет, изготовленных в цеху DEKOR-KRD (нажмите на снимок для увеличения)</p>
+        </div>
+        <div class="gallery-4">
+            <div class="photo-box">
+                <img src="images/poligon-1.jpg" alt="Полигональная кассета из АКП — вид сверху" onclick="openZoom(this.src)">
+                <div class="photo-cap">Многогранная пирамидальная кассета из АКП 4 мм — точный V-паз и чистая стыковка углов</div>
+            </div>
+            <div class="photo-box">
+                <img src="images/poligon-2.jpg" alt="Полигональная кассета — боковая грань" onclick="openZoom(this.src)">
+                <div class="photo-cap">Контроль геометрии бортов и рёбер жёсткости на рабочем столе 2000×4000 мм</div>
+            </div>
+            <div class="photo-box">
+                <img src="images/poligon-3.jpg" alt="3D-элемент фасада на производстве" onclick="openZoom(this.src)">
+                <div class="photo-cap">Объёмная облицовка для входных групп, автосалонов и коммерческих зданий</div>
+            </div>
+            <div class="photo-box">
+                <img src="images/poligon-4.jpg" alt="Готовая полигональная кассета крупным планом" onclick="openZoom(this.src)">
+                <div class="photo-cap">Идеальная плоскость граней без заломов покрытия при гибке композита</div>
+            </div>
+        </div>
     </div>
-  </div>
 </section>
 
-<footer>
-  <div class="container">
-    DEKOR-KRD • Краснодар, Прикубанский округ • +7 (927) 117-92-01 • ИП Чалян Армен Серёжаевич
-  </div>
-</footer>
+<section class="section">
+    <div class="container">
+        <div class="grid-3">
+            <div class="spec-card">
+                <h3>Подготовка развёрток</h3>
+                <p>Переводим архитектурный эскиз или 3D-модель в точные карты раскроя (DXF/DWG) с учётом радиуса гибки.</p>
+            </div>
+            <div class="spec-card">
+                <h3>Любой масштаб элементов</h3>
+                <p>Рабочее поле 2000×4000 мм позволяет изготавливать крупногабаритные кассеты без лишних стыков на фасаде.</p>
+            </div>
+            <div class="spec-card">
+                <h3>Работаем без выходных</h3>
+                <p>Соблюдаем жёсткие сроки сдачи объектов. Работаем на материале заказчика или комплектуем АКП со склада.</p>
+            </div>
+        </div>
+    </div>
+</section>
 
-<div class="lightbox" id="lb" onclick="this.classList.remove('open')">
-  <span class="lb-close">&times;</span>
-  <img id="lbImg" src="" alt="Образец полигональной кассеты DEKOR-KRD">
-</div>
-
-<script>
-  function openLb(src) {
-    document.getElementById('lbImg').src = src;
-    document.getElementById('lb').classList.add('open');
-  }
-  document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape') document.getElementById('lb').classList.remove('open');
-  });
-</script>
-</body>
-</html>
+<section id="order" class="section section-white">
+    <div class="container">
+        <div class="order-box">
