@@ -1,158 +1,221 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ЧПУ-фрезеровка и V-пазовка композита (АКП) 2000×4000 мм в Краснодаре — DEKOR-KRD</title>
-    <meta name="description" content="Раскрой и пазовка алюминиевых композитных панелей (АКП) от 50 ₽/м.п. на станке 2000×4000 мм в Краснодаре. Изготовление фасадных кассет без выходных.">
-    <link rel="canonical" href="https://dekor-23.ru">
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <style>
-        :root {
-            --bg-stone: #f5f3ef;
-            --bg-white: #ffffff;
-            --bg-soft: #ebe7df;
-            --ink: #1b1c1e;
-            --ink-muted: #5a5d62;
-            --bronze: #a37846;
-            --bronze-dark: #855e32;
-            --border: #dfd9ce;
-        }
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background: var(--bg-stone); color: var(--ink); line-height: 1.65; }
-        a { text-decoration: none; color: inherit; }
-        img { max-width: 100%; display: block; }
-        .container { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
-
-        header { background: rgba(255,255,255,0.95); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; backdrop-filter: blur(8px); }
-        .nav-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 14px 0; gap: 14px; }
-        .brand { display: flex; align-items: center; gap: 12px; }
-        .brand-mark { background: var(--ink); color: #fff; font-weight: 800; padding: 6px 10px; border-radius: 6px; letter-spacing: 1px; font-size: 0.9rem; }
-        .brand-title { font-weight: 800; font-size: 1.15rem; letter-spacing: 0.5px; }
-        .nav-links { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
-        .nav-link { font-size: 0.86rem; font-weight: 600; color: var(--ink-muted); padding: 7px 12px; border-radius: 6px; transition: 0.2s; }
-        .nav-link:hover, .nav-link.active { color: var(--ink); background: var(--bg-soft); }
-        .nav-phone { font-weight: 700; font-size: 0.95rem; color: var(--bronze-dark); }
-
-        .hero { padding: 64px 0; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px; align-items: center; }
-        .eyebrow { display: inline-block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: var(--bronze-dark); background: var(--bg-soft); padding: 6px 14px; border-radius: 20px; margin-bottom: 18px; }
-        h1 { font-size: clamp(2rem, 3.8vw, 3rem); line-height: 1.15; font-weight: 800; margin-bottom: 20px; }
-        .hero p { font-size: 1.08rem; color: var(--ink-muted); margin-bottom: 30px; }
-        .btn-gold { display: inline-block; background: var(--bronze); color: #fff; padding: 15px 30px; border-radius: 8px; font-weight: 700; transition: 0.2s; border: none; cursor: pointer; }
-        .btn-gold:hover { background: var(--bronze-dark); }
-        .btn-outline { display: inline-block; border: 1px solid var(--ink); color: var(--ink); padding: 14px 26px; border-radius: 8px; font-weight: 600; transition: 0.2s; }
-        .btn-outline:hover { background: var(--ink); color: #fff; }
-        .hero-card { background: var(--bg-white); padding: 14px; border-radius: 16px; border: 1px solid var(--border); box-shadow: 0 18px 40px rgba(27,28,30,0.06); }
-        .hero-card img { border-radius: 10px; width: 100%; height: 380px; object-fit: cover; }
-
-        .section { padding: 64px 0; border-top: 1px solid var(--border); }
-        .section-white { background: var(--bg-white); }
-        .section-head { max-width: 700px; margin-bottom: 40px; }
-        .section-head h2 { font-size: 2rem; font-weight: 800; margin-bottom: 10px; }
-        .section-head p { color: var(--ink-muted); font-size: 1.02rem; }
-
-        .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-        .spec-card { background: var(--bg-white); border: 1px solid var(--border); border-radius: 14px; padding: 28px; }
-        .section-white .spec-card { background: var(--bg-stone); }
-        .spec-card h3 { font-size: 1.15rem; margin-bottom: 10px; color: var(--ink); }
-        .spec-card p { color: var(--ink-muted); font-size: 0.95rem; }
-
-        .calc-box { background: var(--bg-white); border: 1px solid var(--border); border-radius: 18px; padding: 36px; max-width: 720px; margin: 0 auto; box-shadow: 0 14px 34px rgba(0,0,0,0.04); }
-        .calc-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px; }
-        label { display: block; font-size: 0.9rem; font-weight: 600; margin-bottom: 8px; color: var(--ink); }
-        select, input { width: 100%; padding: 13px 15px; border: 1px solid var(--border); border-radius: 8px; font-size: 1rem; background: var(--bg-stone); color: var(--ink); }
-        .calc-result { background: var(--bg-soft); padding: 20px; border-radius: 12px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px; flex-wrap: wrap; gap: 12px; }
-        .calc-price { font-size: 1.65rem; font-weight: 800; color: var(--bronze-dark); }
-
-        footer { background: var(--ink); color: #d1d5db; padding: 48px 0 32px; font-size: 0.92rem; }
-        .footer-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-bottom: 30px; }
-        .footer-col h4 { color: #fff; margin-bottom: 12px; font-size: 1rem; }
-        .footer-col a { display: block; color: #9ca3af; margin-bottom: 8px; }
-        .footer-col a:hover { color: #fff; }
-        .footer-bottom { border-top: 1px solid #2e3035; padding-top: 20px; text-align: center; color: #6b7280; font-size: 0.85rem; }
-
-        @media (max-width: 860px) {
-            .hero, .grid-3, .calc-row, .footer-grid { grid-template-columns: 1fr; }
-            .hero-card img { height: 280px; }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ЧПУ-фрезеровка и V-пазовка композита АКП 2000×4000 мм в Краснодаре — DEKOR-KRD</title>
+  <meta name="description" content="Крупноформатный ЧПУ-раскрой и V-пазовка алюминиевых композитных панелей 3–4 мм в Краснодаре от 50 ₽/пог. м. Работаем 24/7. Скидка −15% на первый заказ.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0f12' stroke='%2319b5b0' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='900' font-size='27' fill='%23eceef2'%3EDK%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header>
-    <div class="container nav-inner">
-        <a href="index.html" class="brand">
-            <span class="brand-mark">DK</span>
-            <span class="brand-title">DEKOR-KRD</span>
-        </a>
-        <nav class="nav-links">
-            <a href="index.html" class="nav-link">Главная</a>
-            <a href="poligonalnye-kassety.html" class="nav-link">3D-кассеты</a>
-            <a href="frezerovka-kompozita.html" class="nav-link active">Раскрой АКП</a>
-            <a href="frezerovka-pvh-akrila.html" class="nav-link">ПВХ и акрил</a>
-            <a href="horeca.html" class="nav-link">Посуда HoReCa</a>
-            <a href="tantra-kreslo.html" class="nav-link">Кресло Тантра</a>
-        </nav>
-        <a href="tel:+79271179201" class="nav-phone">+7 (927) 117-92-01</a>
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <div class="brand-mark">DK</div>
+      <div class="brand-text">
+        <strong>DEKOR-KRD</strong>
+        <span>Архитектурное ЧПУ-бюро • Краснодар</span>
+      </div>
+    </a>
+
+    <nav class="nav-links">
+      <a href="index.html">Главная</a>
+      <a href="poligonalnye-kassety.html">3D-фасады</a>
+      <a href="frezerovka-kompozita.html" class="active">Раскрой АКП</a>
+      <a href="frezerovka-pvh-akrila.html">ПВХ и Акрил</a>
+      <a href="horeca.html">HoReCa</a>
+      <a href="tantra-kreslo.html">Кресло Tantra</a>
+    </nav>
+
+    <div class="header-contacts">
+      <div class="phone-main">
+        <a href="tel:+79054086759">+7 (905) 408-67-59</a>
+        <span>Цех 24/7 • Без выходных</span>
+      </div>
+      <a href="#order" class="btn btn-primary">Расчёт / Заказ</a>
     </div>
+  </div>
 </header>
 
-<section class="container hero">
+<main>
+  <section class="hero">
+    <div class="laser-line"></div>
+    <div class="container">
+      <div class="eyebrow">Услуга для фасадчиков и рекламщиков • Стол 2000 × 4000 мм • 24/7</div>
+      <h1>Фрезеровка и V-образная пазовка композита (АКП) на ЧПУ в Краснодаре</h1>
+      <p class="hero-lead">
+        Крупноформатный сквозной раскрой и высокоточная выборка пазов под гибку фасадных кассет и фризов из композита 3 и 4 мм от 50 ₽/пог. м. Скидка −15% первому клиенту.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://t.me/+79271179201" target="_blank" rel="noopener">Отправить файл в Telegram</a>
+        <button type="button" class="btn btn-outline" onclick="copyMax()">MAX: +7 (927) 117-92-01</button>
+        <a class="btn btn-outline" href="https://wa.me/79271179201" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Возможности цеха по раскрою алюминиевых композитных панелей</h2>
+        <p>Режем Alucobond, Bildex, Goldstar, Grossbond без сколов и заломов лицевого слоя при гибке.</p>
+      </div>
+      <div class="portal-grid">
+        <div class="tilt-card">
+          <div class="card-glow"></div>
+          <div>
+            <div class="portal-tag">01 / ГАБАРИТ</div>
+            <h3>Рабочее поле 2000 × 4000 мм</h3>
+            <p>Кроим длинные фризы и габаритные листы АКП целиком, избавляя фасад от лишних промежуточных стыков.</p>
+          </div>
+          <div class="portal-meta"><span>Без лишних швов</span><span class="portal-arrow">ЧПУ</span></div>
+        </div>
+        <div class="tilt-card">
+          <div class="card-glow"></div>
+          <div>
+            <div class="portal-tag">02 / ТОЧНОСТЬ</div>
+            <h3>V-пазовка с допуском 0,05 мм</h3>
+            <p>Контролируем остаточную толщину стенки под углы 90°, 135° и сложную полигональную геометрию.</p>
+          </div>
+          <div class="portal-meta"><span>Зеркальная развёртка</span><span class="portal-arrow">0,05 мм</span></div>
+        </div>
+        <div class="tilt-card">
+          <div class="card-glow"></div>
+          <div>
+            <div class="portal-tag">03 / СРОКИ 24/7</div>
+            <h3>Запуск в ночь и выходные</h3>
+            <p>Выручаем при горящих сроках сдачи объектов: принимаем макеты и запускаем резку круглосуточно.</p>
+          </div>
+          <div class="portal-meta"><span>Без выходных</span><span class="portal-arrow">24/7</span></div>
+        </div>
+        <div class="tilt-card">
+          <div class="card-glow"></div>
+          <div>
+            <div class="portal-tag">04 / ЛОГИСТИКА</div>
+            <h3>Удобный подъезд и нестинг</h3>
+            <p>Свободный заезд для Газелей и длинномеров без центральных пробок. Оптимальная раскладка на лист.</p>
+          </div>
+          <div class="portal-meta"><span>Минимум отхода</span><span class="portal-arrow">Краснодар</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="container">
+      <div class="priv-card" style="display:grid; grid-template-columns: 1.3fr 0.7fr; gap:24px; align-items:center;">
+        <div>
+          <span class="priv-badge">ОТДЕЛЬНОЕ ОКНО ДЛЯ ФАСАДНЫХ КОМПАНИЙ</span>
+          <h3>Производство тригонометрических и полигональных 3D-кассет под ключ</h3>
+          <p style="margin-bottom:16px;">
+            Помимо линейного раскроя, наше бюро проектирует и изготавливает объёмные 3D-фасады сложной тригонометрической и полигональной геометрии с интегрированной LED-подсветкой. Помогаем фасадчикам забирать статусные объекты без головной боли со сложной развёрткой и сборкой.
+          </p>
+          <a href="poligonalnye-kassety.html" class="btn btn-primary">Смотреть 3D и полигональные кассеты →</a>
+        </div>
+        <div style="background:var(--anthracite); border:1px solid var(--concrete-border); border-radius:12px; padding:18px; text-align:center;">
+          <svg viewBox="0 0 220 170" fill="none" style="width:100%; max-width:200px;">
+            <polygon points="110,12 202,62 166,155 54,155 18,62" stroke="#19b5b0" stroke-width="2" fill="rgba(25,181,176,0.08)"/>
+            <line x1="110" y1="12" x2="110" y2="92" stroke="#19b5b0" stroke-width="1.5"/>
+            <line x1="202" y1="62" x2="110" y2="92" stroke="#19b5b0" stroke-width="1.5"/>
+            <line x1="166" y1="155" x2="110" y2="92" stroke="#19b5b0" stroke-width="1.5"/>
+            <line x1="54" y1="155" x2="110" y2="92" stroke="#19b5b0" stroke-width="1.5"/>
+            <line x1="18" y1="62" x2="110" y2="92" stroke="#19b5b0" stroke-width="1.5"/>
+            <circle cx="110" cy="92" r="4" fill="#19b5b0"/>
+          </svg>
+          <div style="font-size:12px; color:var(--concrete-muted); margin-top:6px;">Тригонометрическая развёртка • Сборка • LED</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="order" class="reveal">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Калькулятор раскроя и V-пазовки композита</h2>
+        <p>Применяется приветственная скидка −15% первому клиенту и оптовый тариф от 500 пог. м.</p>
+      </div>
+      <div class="calc-wrap">
+        <div class="form-grid">
+          <div class="field">
+            <label>Тип обработки АКП</label>
+            <select id="calcType" onchange="updateServiceCalc()">
+              <option value="50" data-unit="пог. м">Сквозной раскрой АКП 3–4 мм (50 ₽/м)</option>
+              <option value="50" data-unit="пог. м">V-образная пазовка под гибку (50 ₽/м)</option>
+              <option value="55" data-unit="пог. м">Комбинированный рез + V-пазовка (55 ₽/м)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label id="qtyLabel">Объём (пог. м)</label>
+            <input type="number" id="calcQty" value="150" min="1" oninput="updateServiceCalc()">
+          </div>
+          <div class="field">
+            <label>Срочность</label>
+            <select id="calcUrgent" onchange="updateServiceCalc()">
+              <option value="1">Стандартный график (1–2 дня)</option>
+              <option value="1.2">Срочно / ночная смена / выходной (+20%)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Подготовка файла</label>
+            <select id="calcFile" onchange="updateServiceCalc()">
+              <option value="0">Готовый файл CDR / DXF / DWG (0 ₽)</option>
+              <option value="1500">Развёртка кассет по эскизу (+1 500 ₽)</option>
+            </select>
+          </div>
+          <label class="check-row">
+            <input type="checkbox" id="firstClient" checked onchange="updateServiceCalc()">
+            <span>Применить приветственную скидку <strong>−15% первому клиенту</strong></span>
+          </label>
+        </div>
+        <div class="calc-result">
+          <div>
+            <span style="font-size:12px; color:var(--concrete-muted); text-transform:uppercase;">Предварительный расчёт:</span>
+            <div class="calc-sum" id="calcTotal">6 375 ₽</div>
+            <div class="discount-note" id="discountNote">Применено: скидка −15% первому клиенту</div>
+            <p style="font-size:13px; color:var(--concrete-muted); margin-top:8px;">Отправьте чертёж — проверим раскладку и запустим в цех за 15 минут.</p>
+          </div>
+          <div class="cta-row" style="margin-top:18px;">
+            <a id="tgCalcLink" href="https://t.me/+79271179201" target="_blank" rel="noopener" class="btn btn-primary" style="width:100%;">Отправить расчёт в Telegram</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container footer-grid">
     <div>
-        <span class="eyebrow">Крупноформатный ЧПУ-центр 2000×4000 мм</span>
-        <h1>Раскрой и V-пазовка композита (АКП) от 50 ₽/м.п.</h1>
-        <p>Прецизионная фрезеровка алюминиевых композитных панелей толщиной 3 и 4 мм в Краснодаре. Точная глубина паза под гибочный радиус без прорезания лицевого слоя. Работаем без выходных.</p>
-        <div style="display:flex; flex-wrap:wrap; gap:14px;">
-            <a href="#calc" class="btn-gold">Рассчитать стоимость</a>
-            <a href="poligonalnye-kassety.html" class="btn-outline">Образцы 3D-кассет →</a>
-        </div>
+      <h4>DK DEKOR-KRD</h4>
+      <p>Архитектурные 3D-фасады, крупноформатная ЧПУ-фрезеровка 2000×4000 мм и авторские изделия из дерева и камня в Краснодаре.</p>
     </div>
-    <div class="hero-card">
-        <img src="images/poligon-1.jpg" alt="Фрезеровка и гибка АКП на станке DEKOR-KRD">
+    <div>
+      <h4>Профильные витрины</h4>
+      <ul>
+        <li><a href="poligonalnye-kassety.html">3D-фасады и полигональные кассеты</a></li>
+        <li><a href="frezerovka-kompozita.html">ЧПУ-раскрой и пазовка АКП</a></li>
+        <li><a href="frezerovka-pvh-akrila.html">Фрезеровка ПВХ, акрила и МДФ</a></li>
+        <li><a href="horeca.html">Посуда и интерьер для HoReCa</a></li>
+        <li><a href="tantra-kreslo.html">Дизайнерское кресло Tantra</a></li>
+      </ul>
     </div>
-</section>
+    <div>
+      <h4>Связь и график</h4>
+      <p>+7 (905) 408-67-59 • +7 (927) 117-92-01 (MAX/TG/WA)</p>
+      <p style="margin-top:6px;">г. Краснодар • Работаем 24/7 без выходных</p>
+      <p style="margin-top:8px;">© 2026 Чалян Армен Серёжаевич (DEKOR-KRD)</p>
+    </div>
+  </div>
+</footer>
 
-<section class="section section-white">
-    <div class="container">
-        <div class="section-head">
-            <h2>Преимущества нашего цеха для фасадчиков и рекламщиков</h2>
-            <p>Оборудование настроено под серийный раскрой облицовочных кассет и сложных архитектурных элементов</p>
-        </div>
-        <div class="grid-3">
-            <div class="spec-card">
-                <h3>Рабочий стол 2000×4000 мм</h3>
-                <p>Помещаются листы композита максимального формата без предварительного ручного раскроя и лишних отходов.</p>
-            </div>
-            <div class="spec-card">
-                <h3>Идеальный V-паз 90° и 135°</h3>
-                <p>Вакуумный прижим гарантирует равномерную глубину фрезеровки по всей длине листа — сгиб получается ровным и без трещин.</p>
-            </div>
-            <div class="spec-card">
-                <h3>Срочность без выходных</h3>
-                <p>Принимаем макеты DXF, DWG, CDR. Запускаем резку в день обращения с 08:00 до 21:00, работаем на вашем или нашем материале.</p>
-            </div>
-        </div>
-    </div>
-</section>
+<div class="lightbox" id="lightbox" onclick="this.style.display='none'">
+  <img id="lightboxImg" src="" alt="Просмотр фото">
+</div>
 
-<section id="calc" class="section">
-    <div class="container">
-        <div class="calc-box">
-            <h2 style="font-size:1.75rem; margin-bottom:8px;">Калькулятор раскроя и пазовки АКП</h2>
-            <p style="color:var(--ink-muted); margin-bottom:24px;">Укажите параметры партии для предварительного расчёта и отправки в WhatsApp</p>
-            <div class="calc-row">
-                <div>
-                    <label>Тип обработки композита</label>
-                    <select id="akpType" onchange="calcAkp()">
-                        <option value="50">Сквозной раскрой АКП 3–4 мм (50 ₽/м.п.)</option>
-                        <option value="65">Раскрой + V-пазовка под гибку (65 ₽/м.п.)</option>
-                        <option value="95">Сложные полигональные 3D-кассеты (95 ₽/м.п.)</option>
-                    </select>
-                </div>
-                <div>
-                    <label>Ориентировочный метраж реза (м.п.)</label>
-                    <input type="number" id="akpMeters" value="100" min="10" oninput="calcAkp()">
-                </div>
-            </div>
-            <div class="calc-result">
-                <div>
+<script src="script.js"></script>
+
+</body>
+</html>

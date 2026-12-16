@@ -1,163 +1,226 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Полигональные 3D-кассеты из АКП на заказ в Краснодаре — DEKOR-KRD</title>
-    <meta name="description" content="Изготовление объёмных полигональных фасадных кассет из алюминиевых композитных панелей (АКП) на ЧПУ 2000×4000 мм в Краснодаре. Живые образцы с производства. Работаем без выходных.">
-    <link rel="canonical" href="https://dekor-23.ru">
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <style>
-        :root {
-            --bg-stone: #f5f3ef;
-            --bg-white: #ffffff;
-            --bg-soft: #ebe7df;
-            --ink: #1b1c1e;
-            --ink-muted: #5a5d62;
-            --bronze: #a37846;
-            --bronze-dark: #855e32;
-            --border: #dfd9ce;
-        }
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background: var(--bg-stone); color: var(--ink); line-height: 1.65; }
-        a { text-decoration: none; color: inherit; }
-        img { max-width: 100%; display: block; }
-        .container { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
-
-        header { background: rgba(255,255,255,0.96); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; }
-        .nav-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 14px 0; gap: 14px; }
-        .brand { display: flex; align-items: center; gap: 12px; }
-        .brand-mark { background: var(--ink); color: #fff; font-weight: 800; padding: 6px 10px; border-radius: 6px; letter-spacing: 1px; font-size: 0.9rem; }
-        .brand-title { font-weight: 800; font-size: 1.15rem; letter-spacing: 0.5px; }
-        .nav-links { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-        .nav-link { font-size: 0.86rem; font-weight: 600; color: var(--ink-muted); padding: 7px 12px; border-radius: 6px; transition: 0.2s; }
-        .nav-link:hover, .nav-link.active { color: var(--ink); background: var(--bg-soft); }
-        .nav-phone { font-weight: 700; font-size: 0.95rem; color: var(--bronze-dark); }
-
-        .hero { padding: 64px 0; display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 40px; align-items: center; }
-        .eyebrow { display: inline-block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: var(--bronze-dark); background: var(--bg-soft); padding: 6px 14px; border-radius: 20px; margin-bottom: 18px; }
-        h1 { font-size: clamp(2rem, 3.8vw, 3rem); line-height: 1.15; font-weight: 800; margin-bottom: 20px; }
-        .hero p { font-size: 1.08rem; color: var(--ink-muted); margin-bottom: 30px; }
-        .btn-gold { display: inline-block; background: var(--bronze); color: #fff; padding: 15px 28px; border-radius: 8px; font-weight: 700; transition: 0.2s; border: none; cursor: pointer; font-size: 1rem; }
-        .btn-gold:hover { background: var(--bronze-dark); }
-        .hero-card { background: var(--bg-white); padding: 14px; border-radius: 16px; border: 1px solid var(--border); box-shadow: 0 18px 40px rgba(27,28,30,0.06); }
-        .hero-card img { border-radius: 10px; width: 100%; height: 390px; object-fit: cover; }
-
-        .section { padding: 64px 0; border-top: 1px solid var(--border); }
-        .section-white { background: var(--bg-white); }
-        .section-head { max-width: 740px; margin-bottom: 36px; }
-        .section-head h2 { font-size: 2rem; font-weight: 800; margin-bottom: 10px; }
-        .section-head p { color: var(--ink-muted); font-size: 1.02rem; }
-
-        .gallery-4 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
-        .photo-box { background: var(--bg-stone); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; }
-        .photo-box img { width: 100%; height: 340px; object-fit: cover; cursor: zoom-in; }
-        .photo-cap { padding: 16px 20px; font-size: 0.94rem; font-weight: 600; color: var(--ink); }
-
-        .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-        .spec-card { background: var(--bg-white); border: 1px solid var(--border); border-radius: 14px; padding: 28px; }
-        .spec-card h3 { font-size: 1.15rem; margin-bottom: 10px; }
-        .spec-card p { color: var(--ink-muted); font-size: 0.95rem; }
-
-        .order-box { background: var(--bg-white); border: 1px solid var(--border); border-radius: 18px; padding: 36px; max-width: 680px; margin: 0 auto; box-shadow: 0 14px 34px rgba(0,0,0,0.04); }
-        label { display: block; font-size: 0.9rem; font-weight: 600; margin-bottom: 8px; }
-        select, input { width: 100%; padding: 13px 15px; border: 1px solid var(--border); border-radius: 8px; font-size: 1rem; background: var(--bg-stone); color: var(--ink); margin-bottom: 18px; }
-
-        .lightbox { display: none; position: fixed; inset: 0; background: rgba(27,28,30,0.92); z-index: 999; justify-content: center; align-items: center; padding: 20px; }
-        .lightbox.active { display: flex; }
-        .lightbox img { max-height: 90vh; max-width: 94vw; border-radius: 10px; }
-
-        footer { background: var(--ink); color: #d1d5db; padding: 48px 0 32px; font-size: 0.92rem; }
-        .footer-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-bottom: 30px; }
-        .footer-col h4 { color: #fff; margin-bottom: 12px; font-size: 1rem; }
-        .footer-col a { display: block; color: #9ca3af; margin-bottom: 8px; }
-        .footer-col a:hover { color: #fff; }
-        .footer-bottom { border-top: 1px solid #2e3035; padding-top: 20px; text-align: center; color: #6b7280; font-size: 0.85rem; }
-
-        @media (max-width: 860px) {
-            .hero, .gallery-4, .grid-3, .footer-grid { grid-template-columns: 1fr; }
-            .hero-card img, .photo-box img { height: 280px; }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D-фасады, тригонометрические и полигональные кассеты в Краснодаре — DEKOR-KRD</title>
+  <meta name="description" content="Проектирование и производство объёмных 3D-фасадов и полигональных кассет из композита с LED-подсветкой в Краснодаре. Партнёрские 10–15% архитекторам.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0f12' stroke='%2319b5b0' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='900' font-size='27' fill='%23eceef2'%3EDK%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header>
-    <div class="container nav-inner">
-        <a href="index.html" class="brand">
-            <span class="brand-mark">DK</span>
-            <span class="brand-title">DEKOR-KRD</span>
-        </a>
-        <nav class="nav-links">
-            <a href="index.html" class="nav-link">Главная</a>
-            <a href="poligonalnye-kassety.html" class="nav-link active">3D-кассеты</a>
-            <a href="frezerovka-kompozita.html" class="nav-link">Раскрой АКП</a>
-            <a href="frezerovka-pvh-akrila.html" class="nav-link">ПВХ и акрил</a>
-            <a href="horeca.html" class="nav-link">Посуда HoReCa</a>
-            <a href="tantra-kreslo.html" class="nav-link">Кресло Тантра</a>
-        </nav>
-        <a href="tel:+79271179201" class="nav-phone">+7 (927) 117-92-01</a>
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <div class="brand-mark">DK</div>
+      <div class="brand-text">
+        <strong>DEKOR-KRD</strong>
+        <span>Архитектурное ЧПУ-бюро • Краснодар</span>
+      </div>
+    </a>
+
+    <nav class="nav-links">
+      <a href="index.html">Главная</a>
+      <a href="poligonalnye-kassety.html" class="active">3D-фасады</a>
+      <a href="frezerovka-kompozita.html">Раскрой АКП</a>
+      <a href="frezerovka-pvh-akrila.html">ПВХ и Акрил</a>
+      <a href="horeca.html">HoReCa</a>
+      <a href="tantra-kreslo.html">Кресло Tantra</a>
+    </nav>
+
+    <div class="header-contacts">
+      <div class="phone-main">
+        <a href="tel:+79054086759">+7 (905) 408-67-59</a>
+        <span>Цех 24/7 • Без выходных</span>
+      </div>
+      <a href="#order" class="btn btn-primary">Расчёт / Заказ</a>
     </div>
+  </div>
 </header>
 
-<section class="container hero">
+<main>
+  <section class="hero">
+    <div class="laser-line"></div>
+    <div class="container">
+      <div class="eyebrow">Архитекторам, дизайнерам и застройщикам • Проектирование + Производство</div>
+      <h1>3D-фасады, тригонометрические и полигональные кассеты под ключ</h1>
+      <p class="hero-lead">
+        Создаём выразительную параметрическую архитектуру из композита и металла с интегрированной LED-подсветкой. Фиксированное вознаграждение 10–15% архитекторам и дизайнерам.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#order">Рассчитать фасад по м²</a>
+        <a class="btn btn-outline" href="https://t.me/+79271179201" target="_blank" rel="noopener">Обсудить проект в Telegram</a>
+        <button type="button" class="btn btn-outline" onclick="copyMax()">MAX: +7 (927) 117-92-01</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Интерактивный симулятор: День / Ночь (LED-подсветка)</h2>
+        <p>Переключите режим, чтобы оценить, как полигональная геометрия работает при дневном свете и с контурной подсветкой в вечернее время.</p>
+      </div>
+      <div id="ledStage" style="background:var(--concrete-card); border:1px solid var(--concrete-border); border-radius:16px; padding:28px; transition:all 0.5s ease;">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:16px; margin-bottom:22px;">
+          <div>
+            <strong id="ledModeTitle" style="font-size:18px; color:var(--concrete-light);">Режим: Архитектурный дневной бетон и графит</strong>
+            <p id="ledModeDesc" style="font-size:14px; color:var(--concrete-muted);">Игра естественных теней на тригонометрических гранях кассет.</p>
+          </div>
+          <div class="cta-row">
+            <button type="button" class="btn btn-outline" onclick="setLedMode('day')">☀ Дневной вид</button>
+            <button type="button" class="btn btn-primary" onclick="setLedMode('night')">✦ Ночь + LED-подсветка</button>
+          </div>
+        </div>
+        <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap:18px;">
+          <div class="gal-item" onclick="openLightbox(this)">
+            <img id="ledImg1" src="images/1.jpg" alt="Полигональный фасад" style="transition: filter 0.5s ease;">
+            <div class="gal-caption"><span>Объект 01</span><h4>Тригонометрическая фасадная кассета</h4></div>
+          </div>
+          <div class="gal-item" onclick="openLightbox(this)">
+            <img id="ledImg2" src="images/2.jpg" alt="Входная группа с 3D кассетами" style="transition: filter 0.5s ease;">
+            <div class="gal-caption"><span>Объект 02</span><h4>Объёмная облицовка входной группы</h4></div>
+          </div>
+          <div class="gal-item" onclick="openLightbox(this)">
+            <img id="ledImg3" src="images/5.jpg" alt="Коммерческий 3D фасад" style="transition: filter 0.5s ease;">
+            <div class="gal-caption"><span>Объект 03</span><h4>Параметрический фриз ТЦ</h4></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="container">
+      <div class="privileges-grid">
+        <div class="priv-card">
+          <span class="priv-badge">ПАРТНЁРАМ 10–15%</span>
+          <h3>Условия для архитекторов и дизайнеров</h3>
+          <p>Берём на себя 3D-развёртку, раскрой на столе 2000×4000 мм, сборку кассет и шеф-монтаж. Вы получаете 10–15% агентского бонуса по договору.</p>
+        </div>
+        <div class="priv-card">
+          <span class="priv-badge">ОТ 15 000 ₽ / М²</span>
+          <h3>Полный цикл в Краснодаре</h3>
+          <p>От 3D-модели и расчёта ветровых нагрузок до готовых маркированных кассет, которые стыкуются на объекте как конструктор.</p>
+        </div>
+        <div class="priv-card">
+          <span class="priv-badge">−15% НА ПИЛОТ</span>
+          <h3>Скидка на первый объект</h3>
+          <p>Для новых застройщиков и коммерческих заказчиков действует стартовая привилегия −15% на первый фасад или входную группу.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="order" class="reveal">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Калькулятор 3D-фасадов и полигональных кассет</h2>
+        <p>Ориентировочный расчёт стоимости изготовления квадратного метра объёмного фасада.</p>
+      </div>
+      <div class="calc-wrap">
+        <div class="form-grid">
+          <div class="field">
+            <label>Конфигурация 3D-системы</label>
+            <select id="calcType" onchange="updateServiceCalc()">
+              <option value="15000" data-unit="кв. м">Полигональные 3D-кассеты (от 15 000 ₽/м²)</option>
+              <option value="18500" data-unit="кв. м">Тригонометрические кассеты + LED (18 500 ₽/м²)</option>
+              <option value="12500" data-unit="кв. м">Параметрические интерьерные 3D-панели (12 500 ₽/м²)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label id="qtyLabel">Площадь (кв. м)</label>
+            <input type="number" id="calcQty" value="25" min="1" oninput="updateServiceCalc()">
+          </div>
+          <div class="field">
+            <label>Срочность производства</label>
+            <select id="calcUrgent" onchange="updateServiceCalc()">
+              <option value="1">Стандартный срок (7–14 дней)</option>
+              <option value="1.2">Ускоренный запуск цеха 24/7 (+20%)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>3D-проектирование и развёртка</label>
+            <select id="calcFile" onchange="updateServiceCalc()">
+              <option value="0">Есть готовая 3D-модель (0 ₽)</option>
+              <option value="15000">Разработка 3D-проекта с нуля (+15 000 ₽)</option>
+            </select>
+          </div>
+          <label class="check-row">
+            <input type="checkbox" id="firstClient" checked onchange="updateServiceCalc()">
+            <span>Первый проект с DEKOR-KRD — применить скидку <strong>−15%</strong></span>
+          </label>
+        </div>
+        <div class="calc-result">
+          <div>
+            <span style="font-size:12px; color:var(--concrete-muted); text-transform:uppercase;">Ориентир бюджета:</span>
+            <div class="calc-sum" id="calcTotal">318 750 ₽</div>
+            <div class="discount-note" id="discountNote">Применено: скидка −15% первому клиенту</div>
+            <p style="font-size:13px; color:var(--concrete-muted); margin-top:8px;">Пришлём узлы крепления и образец кассеты для согласования с заказчиком.</p>
+          </div>
+          <div class="cta-row" style="margin-top:18px;">
+            <a id="tgCalcLink" href="https://t.me/+79271179201" target="_blank" rel="noopener" class="btn btn-primary" style="width:100%;">Отправить запрос архитектору бюро</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container footer-grid">
     <div>
-        <span class="eyebrow">Архитектурные фасады и входные группы</span>
-        <h1>Полигональные 3D-кассеты из композита (АКП)</h1>
-        <p>Проектируем, фрезеруем и собираем объёмные трёхмерные фасадные кассеты любой геометрии на собственном ЧПУ-станке 2000×4000 мм в Краснодаре. Чёткие грани, точная стыковка углов и готовность к монтажу на подсистему.</p>
-        <a href="#order" class="btn-gold">Рассчитать фасад в WhatsApp</a>
+      <h4>DK DEKOR-KRD</h4>
+      <p>Архитектурные 3D-фасады, крупноформатная ЧПУ-фрезеровка 2000×4000 мм и авторские изделия из дерева и камня в Краснодаре.</p>
     </div>
-    <div class="hero-card">
-        <img src="images/poligon-4.jpg" alt="Образец полигональной 3D-кассеты из АКП на станке DEKOR-KRD">
+    <div>
+      <h4>Профильные витрины</h4>
+      <ul>
+        <li><a href="poligonalnye-kassety.html">3D-фасады и полигональные кассеты</a></li>
+        <li><a href="frezerovka-kompozita.html">ЧПУ-раскрой и пазовка АКП</a></li>
+        <li><a href="frezerovka-pvh-akrila.html">Фрезеровка ПВХ, акрила и МДФ</a></li>
+        <li><a href="horeca.html">Посуда и интерьер для HoReCa</a></li>
+        <li><a href="tantra-kreslo.html">Дизайнерское кресло Tantra</a></li>
+      </ul>
     </div>
-</section>
+    <div>
+      <h4>Связь и график</h4>
+      <p>+7 (905) 408-67-59 • +7 (927) 117-92-01 (MAX/TG/WA)</p>
+      <p style="margin-top:6px;">г. Краснодар • Работаем 24/7 без выходных</p>
+      <p style="margin-top:8px;">© 2026 Чалян Армен Серёжаевич (DEKOR-KRD)</p>
+    </div>
+  </div>
+</footer>
 
-<section class="section section-white">
-    <div class="container">
-        <div class="section-head">
-            <h2>Живые образцы с нашего производства</h2>
-            <p>Реальные фотографии кассет, изготовленных в цеху DEKOR-KRD (нажмите на снимок для увеличения)</p>
-        </div>
-        <div class="gallery-4">
-            <div class="photo-box">
-                <img src="images/poligon-1.jpg" alt="Полигональная кассета из АКП — вид сверху" onclick="openZoom(this.src)">
-                <div class="photo-cap">Многогранная пирамидальная кассета из АКП 4 мм — точный V-паз и чистая стыковка углов</div>
-            </div>
-            <div class="photo-box">
-                <img src="images/poligon-2.jpg" alt="Полигональная кассета — боковая грань" onclick="openZoom(this.src)">
-                <div class="photo-cap">Контроль геометрии бортов и рёбер жёсткости на рабочем столе 2000×4000 мм</div>
-            </div>
-            <div class="photo-box">
-                <img src="images/poligon-3.jpg" alt="3D-элемент фасада на производстве" onclick="openZoom(this.src)">
-                <div class="photo-cap">Объёмная облицовка для входных групп, автосалонов и коммерческих зданий</div>
-            </div>
-            <div class="photo-box">
-                <img src="images/poligon-4.jpg" alt="Готовая полигональная кассета крупным планом" onclick="openZoom(this.src)">
-                <div class="photo-cap">Идеальная плоскость граней без заломов покрытия при гибке композита</div>
-            </div>
-        </div>
-    </div>
-</section>
+<div class="lightbox" id="lightbox" onclick="this.style.display='none'">
+  <img id="lightboxImg" src="" alt="Просмотр фото">
+</div>
 
-<section class="section">
-    <div class="container">
-        <div class="grid-3">
-            <div class="spec-card">
-                <h3>Подготовка развёрток</h3>
-                <p>Переводим архитектурный эскиз или 3D-модель в точные карты раскроя (DXF/DWG) с учётом радиуса гибки.</p>
-            </div>
-            <div class="spec-card">
-                <h3>Любой масштаб элементов</h3>
-                <p>Рабочее поле 2000×4000 мм позволяет изготавливать крупногабаритные кассеты без лишних стыков на фасаде.</p>
-            </div>
-            <div class="spec-card">
-                <h3>Работаем без выходных</h3>
-                <p>Соблюдаем жёсткие сроки сдачи объектов. Работаем на материале заказчика или комплектуем АКП со склада.</p>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section id="order" class="section section-white">
-    <div class="container">
-        <div class="order-box">
+<script src="script.js"></script>
+<script>
+function setLedMode(mode) {
+  const stage = document.getElementById('ledStage');
+  const title = document.getElementById('ledModeTitle');
+  const desc = document.getElementById('ledModeDesc');
+  const imgs = [document.getElementById('ledImg1'), document.getElementById('ledImg2'), document.getElementById('ledImg3')];
+  if (mode === 'night') {
+    stage.style.borderColor = '#19b5b0';
+    stage.style.boxShadow = '0 0 42px rgba(25, 181, 176, 0.25)';
+    title.textContent = 'Режим: Ночной сценарий + контурная LED-подсветка';
+    title.style.color = '#19b5b0';
+    desc.textContent = 'Скрытые профили подсветки подчёркивают глубину полигонов и выделяют здание среди конкурентов.';
+    imgs.forEach(i => { if (i) i.style.filter = 'contrast(1.18) brightness(0.85) drop-shadow(0 0 12px rgba(25,181,176,0.5))'; });
+  } else {
+    stage.style.borderColor = 'var(--concrete-border)';
+    stage.style.boxShadow = 'none';
+    title.textContent = 'Режим: Архитектурный дневной бетон и графит';
+    title.style.color = 'var(--concrete-light)';
+    desc.textContent = 'Игра естественных теней на тригонометрических гранях кассет.';
+    imgs.forEach(i => { if (i) i.style.filter = 'none'; });
+  }
+}
+</script>
+</body>
+</html>

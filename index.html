@@ -4,349 +4,328 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DEKOR-KRD — Архитектурные 3D-фасады, ЧПУ-раскрой 2000×4000 мм и авторский декор в Краснодаре</title>
-  <meta name="description" content="Производственное бюро DEKOR-KRD в Краснодаре: 3D-фасады и полигональные кассеты, крупноформатная ЧПУ-фрезеровка АКП/ПВХ/акрила 2000×4000 мм 24/7, изделия для HoReCa и интерьера.">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0f12' stroke='%2319b5b0' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='900' font-size='27' fill='%23eceef2'%3EDK%3C/text%3E%3C/svg%3E">
-  <style>
-    :root {
-      --anthracite: #0d0f12;
-      --concrete-dark: #16191e;
-      --concrete-card: #1d2128;
-      --concrete-border: #2c323d;
-      --concrete-light: #eceef2;
-      --concrete-muted: #98a1b0;
-      --turquoise: #19b5b0;
-      --turquoise-soft: rgba(25, 181, 176, 0.14);
-      --turquoise-glow: rgba(25, 181, 176, 0.35);
-    }
+  <meta name="description" content="Инженерно-производственное бюро DEKOR-KRD в Краснодаре: 3D-фасады и полигональные кассеты, крупноформатный ЧПУ-раскрой 2000×4000 мм 24/7, изделия для HoReCa и интерьера. Скидки на первый заказ и опт.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0f12' stroke='%2319b5b0' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='900' font-size='27' fill='%23eceef2'%3EDK%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
-      background-color: var(--anthracite);
-      background-image:
-        radial-gradient(circle at 85% 8%, rgba(25, 181, 176, 0.08), transparent 42%),
-        radial-gradient(circle at 12% 45%, rgba(255, 255, 255, 0.02), transparent 50%);
-      color: var(--concrete-light);
-      line-height: 1.6;
-    }
-    a { color: inherit; text-decoration: none; }
-    .container { max-width: 1220px; margin: 0 auto; padding: 0 22px; }
+<header>
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <div class="brand-mark">DK</div>
+      <div class="brand-text">
+        <strong>DEKOR-KRD</strong>
+        <span>Архитектурное ЧПУ-бюро • Краснодар</span>
+      </div>
+    </a>
 
-    /* Header */
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(13, 15, 18, 0.92);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--concrete-border);
-    }
-    .header-inner {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      padding: 14px 0;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-    .brand-mark {
-      width: 42px;
-      height: 42px;
-      border-radius: 10px;
-      background: var(--concrete-card);
-      border: 1.5px solid var(--turquoise);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 900;
-      font-size: 16px;
-      letter-spacing: 0.5px;
-      color: var(--concrete-light);
-      box-shadow: 0 0 18px var(--turquoise-soft);
-    }
-    .brand-text strong {
-      display: block;
-      font-size: 18px;
-      letter-spacing: 1px;
-      font-weight: 800;
-    }
-    .brand-text span {
-      display: block;
-      font-size: 11px;
-      color: var(--concrete-muted);
-      text-transform: uppercase;
-      letter-spacing: 0.8px;
-    }
-    .nav-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 20px;
-      font-size: 14px;
-      color: var(--concrete-muted);
-    }
-    .nav-links a:hover { color: var(--turquoise); }
-    .header-contacts {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-    }
-    .phone-main {
-      text-align: right;
-    }
-    .phone-main a {
-      display: block;
-      font-weight: 700;
-      font-size: 15px;
-    }
-    .phone-main a:hover { color: var(--turquoise); }
-    .phone-main span {
-      font-size: 11px;
-      color: var(--turquoise);
-    }
+    <nav class="nav-links">
+      <a href="poligonalnye-kassety.html">3D-фасады</a>
+      <a href="frezerovka-kompozita.html">Раскрой АКП</a>
+      <a href="frezerovka-pvh-akrila.html">ПВХ и Акрил</a>
+      <a href="horeca.html">HoReCa</a>
+      <a href="#calc">Калькулятор</a>
+    </nav>
 
-    /* Buttons */
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 12px 20px;
-      border-radius: 8px;
-      font-size: 14px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.2s ease;
-      border: 1px solid transparent;
-    }
-    .btn-primary {
-      background: var(--turquoise);
-      color: #081012;
-      font-weight: 700;
-    }
-    .btn-primary:hover {
-      background: #20cbc5;
-      box-shadow: 0 0 22px var(--turquoise-glow);
-    }
-    .btn-outline {
-      background: var(--concrete-card);
-      border-color: var(--concrete-border);
-      color: var(--concrete-light);
-    }
-    .btn-outline:hover {
-      border-color: var(--turquoise);
-      color: var(--turquoise);
-    }
+    <div class="header-contacts">
+      <div class="phone-main">
+        <a href="tel:+79054086759">+7 (905) 408-67-59</a>
+        <span>Цех 24/7 • Без выходных</span>
+      </div>
+      <a href="#contacts" class="btn btn-primary">Связаться</a>
+    </div>
+  </div>
+</header>
 
-    /* Hero & Multi-Window Portal */
-    .hero {
-      padding: 54px 0 60px;
-      border-bottom: 1px solid var(--concrete-border);
-    }
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 6px 14px;
-      background: var(--concrete-card);
-      border: 1px solid var(--concrete-border);
-      border-left: 3px solid var(--turquoise);
-      border-radius: 6px;
-      font-size: 12px;
-      letter-spacing: 0.6px;
-      text-transform: uppercase;
-      color: var(--concrete-muted);
-      margin-bottom: 20px;
-    }
-    h1 {
-      font-size: clamp(28px, 4.2vw, 46px);
-      line-height: 1.15;
-      font-weight: 800;
-      max-width: 920px;
-      margin-bottom: 16px;
-      letter-spacing: -0.02em;
-    }
-    .hero-lead {
-      font-size: 17px;
-      color: var(--concrete-muted);
-      max-width: 760px;
-      margin-bottom: 36px;
-    }
+<main>
+  <section class="hero">
+    <div class="laser-line"></div>
+    <div class="container">
+      <div class="eyebrow">Краснодар • Собственное производство • Рабочее поле 2000 × 4000 мм</div>
+      <h1>Инженерное производство 3D-фасадов, крупноформатный ЧПУ-раскрой и авторский декор</h1>
+      <p class="hero-lead">
+        Выберите профильную витрину под вашу задачу — каждый раздел открывается в отдельном окне со своими характеристиками, калькулятором услуг или прайсом товаров.
+      </p>
 
-    /* 4 Segment Windows */
-    .portal-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
-      gap: 20px;
-    }
-    .portal-card {
-      background: linear-gradient(180deg, var(--concrete-card) 0%, var(--concrete-dark) 100%);
-      border: 1px solid var(--concrete-border);
-      border-radius: 14px;
-      padding: 26px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: all 0.25s ease;
-      position: relative;
-      overflow: hidden;
-    }
-    .portal-card::before {
-      content: "";
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 2px;
-      background: linear-gradient(90deg, var(--turquoise), transparent);
-      opacity: 0.45;
-      transition: opacity 0.25s;
-    }
-    .portal-card:hover {
-      transform: translateY(-4px);
-      border-color: var(--turquoise);
-      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.45);
-    }
-    .portal-card:hover::before { opacity: 1; }
-    .portal-tag {
-      font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      color: var(--turquoise);
-      font-weight: 700;
-      margin-bottom: 10px;
-    }
-    .portal-card h2 {
-      font-size: 20px;
-      line-height: 1.3;
-      margin-bottom: 10px;
-    }
-    .portal-card p {
-      font-size: 14px;
-      color: var(--concrete-muted);
-      margin-bottom: 20px;
-    }
-    .portal-meta {
-      font-size: 12px;
-      color: var(--concrete-light);
-      padding-top: 14px;
-      border-top: 1px solid var(--concrete-border);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .portal-arrow {
-      color: var(--turquoise);
-      font-weight: 700;
-    }
+      <div class="portal-grid">
+        <a href="poligonalnye-kassety.html" class="tilt-card">
+          <div class="card-glow"></div>
+          <div>
+            <div class="portal-tag">Услуги • Архитекторам и застройщикам</div>
+            <h2>3D-фасады и полигональные кассеты</h2>
+            <p>Тригонометрические и параметрические кассеты из композита, входные группы, объёмные стены с LED-подсветкой под ключ.</p>
+          </div>
+          <div class="portal-meta">
+            <span>от 15 000 ₽/м² • Партнёрам 10–15%</span>
+            <span class="portal-arrow">Открыть →</span>
+          </div>
+        </a>
 
-    /* Sections */
-    section { padding: 64px 0; border-bottom: 1px solid var(--concrete-border); }
-    .sec-head {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 16px;
-      margin-bottom: 32px;
-    }
-    .sec-head h2 { font-size: clamp(24px, 3vw, 34px); }
-    .sec-head p { color: var(--concrete-muted); max-width: 620px; font-size: 15px; }
+        <a href="frezerovka-kompozita.html" class="tilt-card">
+          <div class="card-glow"></div>
+          <div>
+            <div class="portal-tag">Услуги • Фасадным и рекламным компаниям</div>
+            <h2>ЧПУ-раскрой и V-пазовка АКП</h2>
+            <p>Крупноформатная фрезеровка алюминиевых композитных панелей 3–4 мм на столе 2000×4000 мм без сколов и стыков.</p>
+          </div>
+          <div class="portal-meta">
+            <span>от 50 ₽/пог. м • 24/7</span>
+            <span class="portal-arrow">Открыть →</span>
+          </div>
+        </a>
 
-    /* Capabilities bar */
-    .specs-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 18px;
-    }
-    .spec-box {
-      background: var(--concrete-card);
-      border: 1px solid var(--concrete-border);
-      border-radius: 12px;
-      padding: 22px;
-    }
-    .spec-num {
-      font-size: 26px;
-      font-weight: 800;
-      color: var(--turquoise);
-      margin-bottom: 6px;
-    }
-    .spec-title { font-weight: 700; font-size: 15px; margin-bottom: 4px; }
-    .spec-desc { font-size: 13px; color: var(--concrete-muted); }
+        <a href="frezerovka-pvh-akrila.html" class="tilt-card">
+          <div class="card-glow"></div>
+          <div>
+            <div class="portal-tag">Услуги • Реклама, POS и интерьеры</div>
+            <h2>Фрезеровка ПВХ, акрила и МДФ</h2>
+            <p>Криволинейный раскрой, 3D-рельефы, нестинг с экономией листа и срочная ночная резка в выходные дни.</p>
+          </div>
+          <div class="portal-meta">
+            <span>Точность 0,05 мм</span>
+            <span class="portal-arrow">Открыть →</span>
+          </div>
+        </a>
 
-    /* Calculator */
-    .calc-wrap {
-      display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 24px;
-      background: var(--concrete-card);
-      border: 1px solid var(--concrete-border);
-      border-radius: 16px;
-      padding: 30px;
-    }
-    @media (max-width: 820px) { .calc-wrap { grid-template-columns: 1fr; } }
-    .form-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 16px;
-    }
-    @media (max-width: 540px) { .form-grid { grid-template-columns: 1fr; } }
-    .field label {
-      display: block;
-      font-size: 12px;
-      color: var(--concrete-muted);
-      margin-bottom: 6px;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-    }
-    .field select, .field input {
-      width: 100%;
-      padding: 12px 14px;
-      background: var(--anthracite);
-      border: 1px solid var(--concrete-border);
-      border-radius: 8px;
-      color: var(--concrete-light);
-      font-size: 14px;
-    }
-    .field select:focus, .field input:focus {
-      outline: none;
-      border-color: var(--turquoise);
-    }
-    .calc-result {
-      background: var(--anthracite);
-      border: 1px solid var(--concrete-border);
-      border-left: 3px solid var(--turquoise);
-      border-radius: 12px;
-      padding: 24px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-    .calc-sum {
-      font-size: 34px;
-      font-weight: 800;
-      color: var(--turquoise);
-      margin: 8px 0;
-    }
+        <a href="horeca.html" class="tilt-card">
+          <div class="card-glow"></div>
+          <div>
+            <div class="portal-tag">Товары • Ресторанам, отелям и дизайнерам</div>
+            <h2>HoReCa и интерьерный арт</h2>
+            <p>Премиальная посуда из массива ясеня для подачи, дизайнерские часы, светильники и объекты из камня. Опт от 10 шт.</p>
+          </div>
+          <div class="portal-meta">
+            <span>Скидки от 10 шт.</span>
+            <span class="portal-arrow">Открыть →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
 
-    /* Gallery */
-    .filter-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 24px;
-    }
-    .filter-btn {
-      padding: 8px 16px;
-      border-radius: 999px;
-      background: var(--concrete-card);
-      border: 1px solid var(--concrete-border);
-      color: var(--concrete-muted);
-      font-size: 13px;
-      cursor: pointer;
-      transition: 0.2s;
-    }
-    .filter-btn.active, .filter-btn:hover {
+  <section class="reveal">
+    <div class="container">
+      <div class="specs-grid">
+        <div class="spec-box">
+          <div class="spec-num">2000×4000</div>
+          <div class="spec-title">Крупноформатный стол ЧПУ (мм)</div>
+          <div class="spec-desc">Режем габаритные фасадные листы и панели целиком без лишних соединений.</div>
+        </div>
+        <div class="spec-box">
+          <div class="spec-num">24 / 7</div>
+          <div class="spec-title">Работаем без выходных</div>
+          <div class="spec-desc">Выручаем при горящих сроках сдачи фасадов, вывесок и коммерческих объектов.</div>
+        </div>
+        <div class="spec-box">
+          <div class="spec-num">0,05 мм</div>
+          <div class="spec-title">Инженерная точность</div>
+          <div class="spec-desc">Идеальная геометрия V-пазов и полигональных стыков сложных 3D-конструкций.</div>
+        </div>
+        <div class="spec-box">
+          <div class="spec-num">B2B / VIP</div>
+          <div class="spec-title">Прямой цех в Краснодаре</div>
+          <div class="spec-desc">Удобный подъезд для грузового транспорта без центральных пробок.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Программа лояльности и условия для партнёров</h2>
+        <p>Прозрачные привилегии для новых клиентов, оптовых заказчиков и архитектурных бюро.</p>
+      </div>
+      <div class="privileges-grid">
+        <div class="priv-card">
+          <span class="priv-badge">−15% НА СТАРТ</span>
+          <h3>Скидка первому клиенту</h3>
+          <p>Даём приветственную скидку 15% на первый заказ ЧПУ-раскроя или пробную партию изделий, чтобы вы оценили точность нашего цеха на деле.</p>
+        </div>
+        <div class="priv-card">
+          <span class="priv-badge">ОПТ ОТ 10 ШТ. / 500 М</span>
+          <h3>Оптовая выгода на серии</h3>
+          <p>При заказе от 10 единиц товарных позиций (HoReCa, свет, декор) или от 500 пог. м резки автоматически включается оптовый тариф цеха.</p>
+        </div>
+        <div class="priv-card">
+          <span class="priv-badge">БОНУС 10–15%</span>
+          <h3>Архитекторам и дизайнерам</h3>
+          <p>Фиксированное агентское вознаграждение 10–15% с каждого реализованного объекта по 3D-фасадам, параметрике и комплексному декору.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="calc" class="reveal">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Интерактивный калькулятор услуг</h2>
+        <p>Рассчитайте ориентировочный бюджет с учётом скидки первого клиента и объёма.</p>
+      </div>
+
+      <div class="calc-wrap">
+        <div class="form-grid">
+          <div class="field">
+            <label>Услуга / материал</label>
+            <select id="calcType" onchange="updateServiceCalc()">
+              <option value="50" data-unit="пог. м">Раскрой / V-пазовка АКП (композит)</option>
+              <option value="45" data-unit="пог. м">Фрезеровка ПВХ (3–10 мм)</option>
+              <option value="65" data-unit="пог. м">Фрезеровка акрила / оргстекла</option>
+              <option value="70" data-unit="пог. м">Фрезеровка МДФ / фанеры</option>
+              <option value="15000" data-unit="кв. м">3D / полигональные фасады под ключ</option>
+            </select>
+          </div>
+          <div class="field">
+            <label id="qtyLabel">Объём (пог. м)</label>
+            <input type="number" id="calcQty" value="120" min="1" oninput="updateServiceCalc()">
+          </div>
+          <div class="field">
+            <label>Срочность запуска</label>
+            <select id="calcUrgent" onchange="updateServiceCalc()">
+              <option value="1">Стандартный график (1–2 дня)</option>
+              <option value="1.2">Срочно / в ночь / выходной (+20%)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Подготовка макета</label>
+            <select id="calcFile" onchange="updateServiceCalc()">
+              <option value="0">Есть готовый файл CDR / DXF</option>
+              <option value="1500">Отрисовка / раскладка по эскизу (+1 500 ₽)</option>
+            </select>
+          </div>
+          <label class="check-row">
+            <input type="checkbox" id="firstClient" checked onchange="updateServiceCalc()">
+            <span>Я обращаюсь впервые — применить скидку <strong>−15% первому клиенту</strong></span>
+          </label>
+        </div>
+
+        <div class="calc-result">
+          <div>
+            <span style="font-size:12px; color:var(--concrete-muted); text-transform:uppercase;">Предварительная смета:</span>
+            <div class="calc-sum" id="calcTotal">5 100 ₽</div>
+            <div class="discount-note" id="discountNote">Применена скидка −15% для первого заказа</div>
+            <p style="font-size:13px; color:var(--concrete-muted); margin-top:8px;">Пришлите файл — зафиксируем точную цену и запустим в работу за 15 минут.</p>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:18px;">
+            <a id="tgCalcLink" href="https://t.me/+79271179201" target="_blank" rel="noopener" class="btn btn-primary">Отправить расчёт в Telegram</a>
+            <button type="button" class="btn btn-outline" onclick="copyMax()">MAX: +7 (927) 117-92-01</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio" class="reveal">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Реализованные проекты и изделия цеха</h2>
+        <p>Нажмите на любое фото, чтобы рассмотреть детализацию фрезеровки и текстуру.</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" onclick="filterGal('all', this)">Все направления</button>
+        <button class="filter-btn" onclick="filterGal('facade', this)">3D-фасады и кассеты</button>
+        <button class="filter-btn" onclick="filterGal('cnc', this)">ЧПУ-раскрой</button>
+        <button class="filter-btn" onclick="filterGal('decor', this)">Интерьер, свет и камень</button>
+      </div>
+
+      <div class="gallery-grid" id="galGrid">
+        <div class="gal-item" data-cat="facade" onclick="openLightbox(this)">
+          <img src="images/1.jpg" alt="3D фасад из полигональных кассет">
+          <div class="gal-caption"><span>3D-фасады</span><h4>Полигональная фасадная система</h4></div>
+        </div>
+        <div class="gal-item" data-cat="facade" onclick="openLightbox(this)">
+          <img src="images/2.jpg" alt="Объёмная облицовка композитом">
+          <div class="gal-caption"><span>Архитектура</span><h4>Объёмные кассеты из АКП</h4></div>
+        </div>
+        <div class="gal-item" data-cat="cnc" onclick="openLightbox(this)">
+          <img src="images/3.jpg" alt="ЧПУ раскрой листовых материалов">
+          <div class="gal-caption"><span>ЧПУ-цех 2000×4000</span><h4>Крупноформатная фрезеровка</h4></div>
+        </div>
+        <div class="gal-item" data-cat="cnc" onclick="openLightbox(this)">
+          <img src="images/4.jpg" alt="Точная пазовка и резка">
+          <div class="gal-caption"><span>Производство</span><h4>Точный раскрой по векторным картам</h4></div>
+        </div>
+        <div class="gal-item" data-cat="decor" onclick="openLightbox(this)">
+          <img src="images/clock-1.jpg" alt="Дизайнерские настенные часы">
+          <div class="gal-caption"><span>Интерьерный арт</span><h4>Авторские часы в стиле модерн</h4></div>
+        </div>
+        <div class="gal-item" data-cat="decor" onclick="openLightbox(this)">
+          <img src="images/lamp-1.jpg" alt="Дизайнерский светильник">
+          <div class="gal-caption"><span>Свет</span><h4>Параметрический светильник</h4></div>
+        </div>
+        <div class="gal-item" data-cat="decor" onclick="openLightbox(this)">
+          <img src="images/stone-1.jpg" alt="Декоративный камень и рельеф">
+          <div class="gal-caption"><span>Фактура и камень</span><h4>Архитектурный рельеф</h4></div>
+        </div>
+        <div class="gal-item" data-cat="facade" onclick="openLightbox(this)">
+          <img src="images/5.jpg" alt="Входная группа с 3D элементами">
+          <div class="gal-caption"><span>Коммерция</span><h4>Оформление входных групп</h4></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacts" class="reveal">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Прямая связь с производством в Краснодаре</h2>
+        <p>Отправьте чертёж, визуализацию или заявку удобным способом.</p>
+      </div>
+      <div class="specs-grid">
+        <div class="spec-box">
+          <div class="spec-desc">Приём заказов и расчёты</div>
+          <div class="spec-num" style="font-size:20px;"><a href="tel:+79054086759">+7 (905) 408-67-59</a></div>
+          <div class="spec-desc">Ежедневно, Краснодар</div>
+        </div>
+        <div class="spec-box">
+          <div class="spec-desc">MAX / Telegram / WhatsApp</div>
+          <div class="spec-num" style="font-size:20px;"><a href="tel:+79271179201">+7 (927) 117-92-01</a></div>
+          <div class="spec-desc">Быстрый обмен файлами CDR/DXF</div>
+        </div>
+        <div class="spec-box">
+          <div class="spec-desc">Дежурный инженер цеха 24/7</div>
+          <div class="spec-num" style="font-size:20px;"><a href="tel:+79372257478">+7 (937) 225-74-78</a></div>
+          <div class="spec-desc">Срочные и ночные запуски станка</div>
+        </div>
+        <div class="spec-box" style="display:flex; flex-direction:column; justify-content:center; gap:10px;">
+          <a href="https://t.me/+79271179201" target="_blank" rel="noopener" class="btn btn-primary">Написать в Telegram</a>
+          <a href="https://wa.me/79271179201" target="_blank" rel="noopener" class="btn btn-outline">Написать в WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <h4>DK DEKOR-KRD</h4>
+      <p>Архитектурные 3D-фасады, крупноформатная ЧПУ-фрезеровка 2000×4000 мм и авторские изделия из дерева и камня в Краснодаре.</p>
+    </div>
+    <div>
+      <h4>Профильные витрины</h4>
+      <ul>
+        <li><a href="poligonalnye-kassety.html">3D-фасады и полигональные кассеты</a></li>
+        <li><a href="frezerovka-kompozita.html">ЧПУ-раскрой и пазовка АКП</a></li>
+        <li><a href="frezerovka-pvh-akrila.html">Фрезеровка ПВХ, акрила и МДФ</a></li>
+        <li><a href="horeca.html">Посуда и интерьер для HoReCa</a></li>
+        <li><a href="tantra-kreslo.html">Дизайнерское кресло Tantra</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Реквизиты и график</h4>
+      <p>г. Краснодар • Работаем 24/7 без выходных</p>
+      <p style="margin-top:8px;">© 2026 Чалян Армен Серёжаевич (DEKOR-KRD)</p>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" onclick="this.style.display='none'">
+  <img id="lightboxImg" src="" alt="Просмотр фото">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
