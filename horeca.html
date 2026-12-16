@@ -8,16 +8,14 @@
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23f5d77f'/%3E%3Cstop offset='50%25' stop-color='%23d4af37'/%3E%3Cstop offset='100%25' stop-color='%23997315'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%2316181a' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia, serif' font-weight='bold' font-size='28' fill='url(%23g)'%3EDK%3C/text%3E%3C/svg%3E">
   <style>
     :root {
-      --bg-anthracite: #151719;
-      --surface: #1d2023;
-      --surface-wood: #1f1916;
+      --bg-anthracite: #141618;
+      --surface: #1c1f22;
       --teal: #1ecad3;
-      --teal-glow: rgba(30, 202, 211, 0.35);
+      --teal-glow: rgba(30, 202, 211, 0.32);
       --gold: #d4af37;
-      --text: #f3f1ed;
-      --muted: #a3a8ae;
-      --border: rgba(30, 202, 211, 0.22);
-      --border-wood: rgba(212, 175, 55, 0.22);
+      --text: #f4f2ee;
+      --muted: #a6acb3;
+      --border: rgba(30, 202, 211, 0.24);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -34,7 +32,7 @@
     /* Шапка */
     header {
       position: sticky; top: 0; z-index: 100;
-      background: rgba(21, 23, 25, 0.94);
+      background: rgba(18, 20, 22, 0.96);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
     }
@@ -42,9 +40,7 @@
       display: flex; align-items: center; justify-content: space-between;
       min-height: 76px; padding: 10px 0; gap: 16px;
     }
-    .logo {
-      display: flex; align-items: center; gap: 12px;
-    }
+    .logo { display: flex; align-items: center; gap: 12px; }
     .logo-badge {
       width: 42px; height: 42px; border-radius: 10px;
       border: 1.5px solid var(--gold);
@@ -53,12 +49,8 @@
       background: linear-gradient(145deg, #24272b, #121416);
       flex-shrink: 0;
     }
-    .logo-text strong {
-      display: block; font-size: 1.1rem; letter-spacing: 1.4px; color: var(--text);
-    }
-    .logo-text span {
-      display: block; font-size: 0.76rem; color: var(--teal); letter-spacing: 0.3px;
-    }
+    .logo-text strong { display: block; font-size: 1.1rem; letter-spacing: 1.4px; color: var(--text); }
+    .logo-text span { display: block; font-size: 0.76rem; color: var(--teal); letter-spacing: 0.3px; }
     .nav-links { display: flex; align-items: center; gap: 20px; font-size: 0.94rem; flex-wrap: wrap; }
     .nav-links a { transition: color 0.2s; }
     .nav-links a:hover { color: var(--teal); }
@@ -69,44 +61,71 @@
     }
     .nav-pill:hover { background: var(--teal); color: #111315; }
 
-    /* Полигональный 3D-фон с бирюзовыми переливами в стыках (для фасадного и главного блока) */
+    /* Мелкоячеистый полигональный 3D-фон с мягкой бирюзовой подсветкой по краям и затемнением центра */
     .poly-zone {
       position: relative;
-      background: #141618;
+      background: #131517;
       overflow: hidden;
       border-bottom: 1px solid var(--border);
     }
     .poly-bg-svg {
       position: absolute; inset: 0; width: 100%; height: 100%;
       pointer-events: none; z-index: 1;
+      opacity: 0.65;
+    }
+    .poly-zone::after {
+      content: "";
+      position: absolute; inset: 0; z-index: 1; pointer-events: none;
+      background: radial-gradient(ellipse 68% 65% at 50% 35%, rgba(19, 21, 23, 0.92) 0%, rgba(19, 21, 23, 0.45) 75%, rgba(19, 21, 23, 0.2) 100%);
     }
     @keyframes seamPulse {
-      0%, 100% { stroke-opacity: 0.28; filter: drop-shadow(0 0 2px rgba(30,202,211,0.3)); }
-      50% { stroke-opacity: 0.88; filter: drop-shadow(0 0 8px rgba(30,202,211,0.85)); }
+      0%, 100% { stroke-opacity: 0.22; }
+      50% { stroke-opacity: 0.72; }
     }
     @keyframes seamPulseAlt {
-      0%, 100% { stroke-opacity: 0.75; filter: drop-shadow(0 0 7px rgba(30,202,211,0.75)); }
-      50% { stroke-opacity: 0.22; filter: drop-shadow(0 0 2px rgba(30,202,211,0.2)); }
+      0%, 100% { stroke-opacity: 0.65; }
+      50% { stroke-opacity: 0.18; }
     }
-    .seam-1 { animation: seamPulse 5.5s ease-in-out infinite; }
-    .seam-2 { animation: seamPulseAlt 7s ease-in-out infinite; }
+    .seam-1 { animation: seamPulse 6s ease-in-out infinite; }
+    .seam-2 { animation: seamPulseAlt 7.5s ease-in-out infinite; }
+
+    /* Чистая матовая подложка под текстовые блоки, чтобы линии не мешали чтению */
+    .text-shield {
+      background: rgba(20, 22, 25, 0.92);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 18px;
+      padding: 34px 36px;
+      box-shadow: 0 18px 44px rgba(0, 0, 0, 0.55);
+    }
+    .section-head-box {
+      background: rgba(20, 22, 25, 0.9);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 14px;
+      padding: 22px 26px;
+      margin-bottom: 32px;
+      display: inline-block;
+      max-width: 100%;
+    }
+    .section-head-box h2 { font-size: clamp(1.55rem, 2.9vw, 2.15rem); margin-bottom: 8px; }
+    .section-head-box p { color: var(--muted); max-width: 740px; }
 
     /* Фон текстуры тёмного термоясеня (для интерьерного декора и посуды HoReCa) */
     .thermowood-zone {
       position: relative;
       background-color: #191310;
       background-image:
-        radial-gradient(ellipse at 15% 10%, rgba(30, 202, 211, 0.06), transparent 50%),
+        radial-gradient(ellipse at 15% 10%, rgba(30, 202, 211, 0.05), transparent 50%),
         repeating-linear-gradient(
           92deg,
-          rgba(38, 26, 20, 0.55) 0px,
+          rgba(38, 26, 20, 0.52) 0px,
           rgba(24, 17, 13, 0.85) 14px,
-          rgba(46, 31, 23, 0.45) 28px,
+          rgba(46, 31, 23, 0.42) 28px,
           rgba(20, 14, 11, 0.9) 46px
         ),
         repeating-linear-gradient(
           180deg,
-          rgba(255, 255, 255, 0.015) 0px,
+          rgba(255, 255, 255, 0.014) 0px,
           rgba(0, 0, 0, 0.18) 3px,
           transparent 7px
         );
@@ -114,48 +133,45 @@
     }
 
     /* Первый экран */
-    .hero { padding: 76px 0 64px; }
+    .hero { padding: 64px 0 48px; }
     .hero-tag {
       display: inline-flex; align-items: center; gap: 8px;
       padding: 6px 14px; border-radius: 20px;
-      background: rgba(30, 202, 211, 0.1); color: var(--teal);
-      font-size: 0.84rem; margin-bottom: 20px; border: 1px solid var(--border);
+      background: rgba(30, 202, 211, 0.12); color: var(--teal);
+      font-size: 0.84rem; margin-bottom: 18px; border: 1px solid var(--border);
     }
     .hero h1 {
-      font-size: clamp(1.9rem, 3.8vw, 3.1rem); line-height: 1.16;
-      max-width: 880px; margin-bottom: 18px; font-weight: 700;
+      font-size: clamp(1.85rem, 3.6vw, 2.95rem); line-height: 1.18;
+      max-width: 860px; margin-bottom: 16px; font-weight: 700;
     }
     .hero h1 span { color: var(--teal); }
     .hero p {
-      color: #c2c7cd; font-size: 1.08rem; max-width: 720px; margin-bottom: 30px;
+      color: #d0d5db; font-size: 1.06rem; max-width: 740px; margin-bottom: 28px;
     }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
     .btn-primary {
       background: linear-gradient(135deg, #2be0e9, #159da5);
-      color: #0e1113; font-weight: 700; padding: 14px 26px; border-radius: 10px;
+      color: #0e1113; font-weight: 700; padding: 13px 24px; border-radius: 10px;
       transition: transform 0.25s ease, box-shadow 0.25s ease; display: inline-block;
     }
     .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 26px var(--teal-glow); }
     .btn-outline {
-      border: 1px solid rgba(255, 255, 255, 0.22); background: rgba(25, 28, 31, 0.85);
-      color: var(--text); font-weight: 600; padding: 14px 24px; border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.22); background: rgba(25, 28, 31, 0.9);
+      color: var(--text); font-weight: 600; padding: 13px 22px; border-radius: 10px;
       transition: all 0.25s ease; display: inline-block;
     }
     .btn-outline:hover { border-color: var(--teal); color: var(--teal); }
 
-    section { padding: 68px 0; }
-    .section-head { margin-bottom: 36px; }
-    .section-head h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin-bottom: 10px; }
-    .section-head p { color: var(--muted); max-width: 700px; }
+    section { padding: 60px 0; }
 
     /* Сетка карточек и живая анимация фотографий */
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-      gap: 26px;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 24px;
     }
     .card {
-      background: rgba(24, 26, 29, 0.92);
+      background: rgba(22, 24, 27, 0.96);
       border: 1px solid rgba(255, 255, 255, 0.1);
       border-radius: 16px; overflow: hidden;
       transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.35s ease;
@@ -163,13 +179,13 @@
       position: relative;
     }
     .thermowood-zone .card {
-      background: rgba(28, 21, 18, 0.92);
-      border-color: rgba(212, 175, 55, 0.18);
+      background: rgba(26, 20, 17, 0.95);
+      border-color: rgba(212, 175, 55, 0.2);
     }
     .card:hover {
       transform: translateY(-6px);
       border-color: var(--teal);
-      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.55), 0 0 20px rgba(30, 202, 211, 0.18);
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.6), 0 0 20px rgba(30, 202, 211, 0.18);
     }
     .card.highlight-target {
       border-color: var(--teal) !important;
@@ -184,7 +200,7 @@
     .card-img-wrap::after {
       content: "";
       position: absolute; top: 0; left: -120%; width: 70%; height: 100%;
-      background: linear-gradient(115deg, transparent 20%, rgba(255, 255, 255, 0.22) 50%, transparent 80%);
+      background: linear-gradient(115deg, transparent 20%, rgba(255, 255, 255, 0.24) 50%, transparent 80%);
       transform: skewX(-20deg);
       transition: left 0.65s ease;
       pointer-events: none;
@@ -206,7 +222,7 @@
     }
     .zoom-badge {
       position: absolute; right: 12px; bottom: 12px;
-      background: rgba(15, 18, 20, 0.85); color: var(--teal);
+      background: rgba(15, 18, 20, 0.88); color: var(--teal);
       font-size: 0.78rem; font-weight: 600; padding: 5px 11px; border-radius: 7px;
       border: 1px solid var(--border); pointer-events: none;
       transition: background 0.25s, color 0.25s;
@@ -215,26 +231,26 @@
       background: var(--teal); color: #0e1113;
     }
 
-    .card-body { padding: 22px; flex: 1; display: flex; flex-direction: column; }
-    .card-cat { font-size: 0.77rem; color: var(--teal); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; font-weight: 600; }
-    .card-title { font-size: 1.15rem; font-weight: 600; margin-bottom: 8px; }
-    .card-desc { color: var(--muted); font-size: 0.92rem; margin-bottom: 18px; flex: 1; }
+    .card-body { padding: 20px; flex: 1; display: flex; flex-direction: column; }
+    .card-cat { font-size: 0.76rem; color: var(--teal); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; font-weight: 600; }
+    .card-title { font-size: 1.12rem; font-weight: 600; margin-bottom: 8px; }
+    .card-desc { color: var(--muted); font-size: 0.91rem; margin-bottom: 16px; flex: 1; }
     .card-footer {
       display: flex; align-items: center; justify-content: space-between;
       padding-top: 14px; border-top: 1px solid rgba(255,255,255,0.08); gap: 10px;
     }
-    .card-price { font-size: 1.05rem; font-weight: 700; color: var(--gold); }
-    .card-order { color: var(--teal); font-weight: 600; font-size: 0.92rem; }
+    .card-price { font-size: 1.04rem; font-weight: 700; color: var(--gold); }
+    .card-order { color: var(--teal); font-weight: 600; font-size: 0.9rem; }
     .card-order:hover { text-decoration: underline; }
 
     /* Контакты */
     .contacts-box {
       background: var(--surface); border: 1px solid var(--border);
-      border-radius: 16px; padding: 34px;
+      border-radius: 16px; padding: 32px;
       display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px;
     }
     .contact-item h4 { color: var(--teal); margin-bottom: 10px; font-size: 1.05rem; }
-    .contact-item p { color: var(--text); font-size: 0.98rem; margin-bottom: 8px; }
+    .contact-item p { color: var(--text); font-size: 0.96rem; margin-bottom: 8px; }
     .phone-row { margin-bottom: 10px; }
     .phone-row a { font-weight: 600; font-size: 1.05rem; }
     .phone-row a:hover { color: var(--teal); }
@@ -248,12 +264,12 @@
     .msg-btn:hover { background: var(--teal); color: #101214; }
 
     footer {
-      border-top: 1px solid rgba(255,255,255,0.08); padding: 28px 0;
+      border-top: 1px solid rgba(255,255,255,0.08); padding: 26px 0;
       color: var(--muted); font-size: 0.88rem; text-align: center;
       background: #111315;
     }
 
-    /* Интерактивная полноэкранная галерея с анимацией раскрытия и перелистыванием */
+    /* Интерактивная полноэкранная галерея */
     .lightbox {
       position: fixed; inset: 0; background: rgba(8, 10, 12, 0.94);
       backdrop-filter: blur(8px);
@@ -306,11 +322,12 @@
 
     @media (max-width: 768px) {
       .nav-links a:not(.nav-pill) { display: none; }
+      .text-shield { padding: 22px 18px; }
       .lightbox-dialog { padding: 14px; }
     }
 
     .price-window {
-      background: rgba(20, 16, 14, 0.95);
+      background: rgba(20, 16, 14, 0.96);
       border: 1px solid var(--gold);
       border-radius: 16px;
       padding: 28px;
@@ -365,21 +382,23 @@
 </header>
 
 <main class="thermowood-zone">
-  <section class="hero" style="padding-bottom: 40px;">
+  <section class="hero" style="padding-bottom: 36px;">
     <div class="container">
-      <span class="hero-tag">Для ресторанов, кафе, стейк-хаусов и шеф-поваров</span>
-      <h1>Сервировочная посуда и доски из <span>массива ясеня</span></h1>
-      <p>Изготавливаем профессиональные стейк-доски, подносы и менажницы из кавказского ясеня камерной сушки (8–10%). Пропитка пищевым маслом и воском, брендирование логотипом вашего заведения.</p>
-      <div class="hero-actions">
-        <a href="#price-list" class="btn-primary">Открыть прайс со скидками</a>
-        <a href="#boards" class="btn-outline">Смотреть модели</a>
+      <div class="text-shield">
+        <span class="hero-tag">Для ресторанов, кафе, стейк-хаусов и шеф-поваров</span>
+        <h1>Сервировочная посуда и доски из <span>массива ясеня</span></h1>
+        <p>Изготавливаем профессиональные стейк-доски, подносы и менажницы из кавказского ясеня камерной сушки (8–10%). Пропитка пищевым маслом и воском, брендирование логотипом вашего заведения.</p>
+        <div class="hero-actions">
+          <a href="#price-list" class="btn-primary">Открыть прайс со скидками</a>
+          <a href="#boards" class="btn-outline">Смотреть модели</a>
+        </div>
       </div>
     </div>
   </section>
 
-  <section id="boards" style="padding-top: 20px;">
+  <section id="boards" style="padding-top: 16px;">
     <div class="container">
-      <div class="section-head">
+      <div class="section-head-box">
         <h2>Коллекция посуды из массива ясеня</h2>
         <p>Нажмите на фотографию любого изделия, чтобы открыть полноэкранный просмотр с перелистыванием.</p>
       </div>
@@ -387,7 +406,7 @@
       <div class="grid">
         <article class="card" data-id="board-set">
           <div class="card-img-wrap">
-            <img src="img/horeca-1.jpg" alt="Сервировочный сет из ясеня с соусником и порционными досками">
+            <img src="images/horeca-1.jpg" alt="Сервировочный сет из ясеня с соусником и порционными досками">
             <span class="zoom-badge">Рассмотреть</span>
           </div>
           <div class="card-body">
@@ -403,7 +422,7 @@
 
         <article class="card" data-id="board-dark">
           <div class="card-img-wrap">
-            <img src="img/horeca-2.jpg" alt="Коллекция досок из термообработанного ясеня">
+            <img src="images/horeca-2.jpg" alt="Коллекция досок из термообработанного ясеня">
             <span class="zoom-badge">Рассмотреть</span>
           </div>
           <div class="card-body">
@@ -419,7 +438,7 @@
 
         <article class="card" data-id="board-round">
           <div class="card-img-wrap">
-            <img src="img/horeca-3.jpg" alt="Глубокий круглый поднос-тарелка из массива ясеня с ручками">
+            <img src="images/horeca-3.jpg" alt="Глубокий круглый поднос-тарелка из массива ясеня с ручками">
             <span class="zoom-badge">Рассмотреть</span>
           </div>
           <div class="card-body">
@@ -435,7 +454,7 @@
 
         <article class="card" data-id="board-carved">
           <div class="card-img-wrap">
-            <img src="img/horeca-4.jpg" alt="Сервировочная доска из ясеня с глубокой ЧПУ-резьбой орнамента">
+            <img src="images/horeca-4.jpg" alt="Сервировочная доска из ясеня с глубокой ЧПУ-резьбой орнамента">
             <span class="zoom-badge">Рассмотреть</span>
           </div>
           <div class="card-body">
@@ -451,7 +470,7 @@
 
         <article class="card" data-id="board-steak">
           <div class="card-img-wrap">
-            <img src="img/horeca-5.jpg" alt="Профессиональная стейк-доска Шеф из массива ясеня">
+            <img src="images/horeca-collage.jpg" alt="Профессиональная стейк-доска Шеф из массива ясеня">
             <span class="zoom-badge">Рассмотреть</span>
           </div>
           <div class="card-body">
@@ -533,7 +552,7 @@
   
   <section id="contacts" style="background:#131517;">
     <div class="container">
-      <div class="section-head">
+      <div class="section-head-box">
         <h2>Контакты мастерской DEKOR-KRD</h2>
         <p>Присылайте чертежи, размеры или фото объекта — рассчитаем стоимость раскроя и изготовления.</p>
       </div>
