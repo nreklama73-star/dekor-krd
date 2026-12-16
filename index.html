@@ -1,149 +1,140 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DEKOR-KRD — 3D-фасады из АКП, ЧПУ-раскрой 2000×4000 мм и изделия из массива в Краснодаре</title>
-    <meta name="description" content="Производственный центр DEKOR-KRD в Краснодаре: полигональные 3D-кассеты из АКП, ЧПУ-раскрой материалов, посуда для HoReCa из 100% массива с натуральным маслом. Работаем без выходных.">
-    <link rel="canonical" href="https://dekor-23.ru">
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <style>
-        :root {
-            --bg-stone: #f5f3ef;
-            --bg-white: #ffffff;
-            --bg-soft: #ebe7df;
-            --ink: #1b1c1e;
-            --ink-muted: #5a5d62;
-            --bronze: #a37846;
-            --bronze-dark: #855e32;
-            --border: #dfd9ce;
-        }
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background: var(--bg-stone); color: var(--ink); line-height: 1.65; }
-        a { text-decoration: none; color: inherit; }
-        img { max-width: 100%; display: block; }
-        .container { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
-
-        header { background: rgba(255,255,255,0.96); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; }
-        .nav-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 14px 0; gap: 14px; }
-        .brand { display: flex; align-items: center; gap: 12px; }
-        .brand-mark { background: var(--ink); color: #fff; font-weight: 800; padding: 6px 10px; border-radius: 6px; letter-spacing: 1px; font-size: 0.9rem; }
-        .brand-title { font-weight: 800; font-size: 1.15rem; letter-spacing: 0.5px; }
-        .nav-links { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-        .nav-link { font-size: 0.86rem; font-weight: 600; color: var(--ink-muted); padding: 7px 12px; border-radius: 6px; transition: 0.2s; }
-        .nav-link:hover, .nav-link.active { color: var(--ink); background: var(--bg-soft); }
-        .nav-phone { font-weight: 700; font-size: 0.95rem; color: var(--bronze-dark); }
-
-        .hero { padding: 64px 0; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px; align-items: center; }
-        .eyebrow { display: inline-block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: var(--bronze-dark); background: var(--bg-soft); padding: 6px 14px; border-radius: 20px; margin-bottom: 18px; }
-        h1 { font-size: clamp(2rem, 3.8vw, 3.1rem); line-height: 1.14; font-weight: 800; margin-bottom: 20px; }
-        .hero p { font-size: 1.08rem; color: var(--ink-muted); margin-bottom: 30px; }
-        .btn-gold { display: inline-block; background: var(--bronze); color: #fff; padding: 15px 28px; border-radius: 8px; font-weight: 700; transition: 0.2s; border: none; cursor: pointer; }
-        .btn-gold:hover { background: var(--bronze-dark); }
-        .btn-outline { display: inline-block; border: 1px solid var(--ink); color: var(--ink); padding: 14px 24px; border-radius: 8px; font-weight: 600; transition: 0.2s; }
-        .btn-outline:hover { background: var(--ink); color: #fff; }
-        .hero-card { background: var(--bg-white); padding: 14px; border-radius: 16px; border: 1px solid var(--border); box-shadow: 0 18px 40px rgba(27,28,30,0.06); }
-        .hero-card img { border-radius: 10px; width: 100%; height: 390px; object-fit: cover; }
-
-        .section { padding: 64px 0; border-top: 1px solid var(--border); }
-        .section-white { background: var(--bg-white); }
-        .division-tag { font-size: 0.78rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; color: var(--bronze-dark); margin-bottom: 8px; display: block; }
-        .section-head { max-width: 740px; margin-bottom: 36px; }
-        .section-head h2 { font-size: 2rem; font-weight: 800; margin-bottom: 10px; }
-        .section-head p { color: var(--ink-muted); font-size: 1.02rem; }
-
-        .cards-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-        .item-card { background: var(--bg-white); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; transition: 0.25s; }
-        .section-white .item-card { background: var(--bg-stone); }
-        .item-card:hover { transform: translateY(-3px); border-color: var(--bronze); box-shadow: 0 12px 28px rgba(0,0,0,0.06); }
-        .item-card img { width: 100%; height: 230px; object-fit: cover; }
-        .item-body { padding: 22px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
-        .item-body h3 { font-size: 1.15rem; margin-bottom: 8px; }
-        .item-body p { font-size: 0.94rem; color: var(--ink-muted); margin-bottom: 16px; }
-        .item-link { font-weight: 700; font-size: 0.9rem; color: var(--bronze-dark); }
-
-        .calc-box { background: var(--bg-white); border: 1px solid var(--border); border-radius: 18px; padding: 36px; max-width: 740px; margin: 0 auto; box-shadow: 0 14px 34px rgba(0,0,0,0.04); }
-        .calc-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px; }
-        label { display: block; font-size: 0.9rem; font-weight: 600; margin-bottom: 8px; }
-        select, input { width: 100%; padding: 13px 15px; border: 1px solid var(--border); border-radius: 8px; font-size: 1rem; background: var(--bg-stone); color: var(--ink); }
-        .calc-result { background: var(--bg-soft); padding: 20px; border-radius: 12px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px; flex-wrap: wrap; gap: 12px; }
-        .calc-price { font-size: 1.65rem; font-weight: 800; color: var(--bronze-dark); }
-
-        footer { background: var(--ink); color: #d1d5db; padding: 48px 0 32px; font-size: 0.92rem; }
-        .footer-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-bottom: 30px; }
-        .footer-col h4 { color: #fff; margin-bottom: 12px; font-size: 1rem; }
-        .footer-col a { display: block; color: #9ca3af; margin-bottom: 8px; }
-        .footer-col a:hover { color: #fff; }
-        .footer-bottom { border-top: 1px solid #2e3035; padding-top: 20px; text-align: center; color: #6b7280; font-size: 0.85rem; }
-
-        @media (max-width: 860px) {
-            .hero, .cards-3, .calc-row, .footer-grid { grid-template-columns: 1fr; }
-            .hero-card img { height: 280px; }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DEKOR-KRD — 3D-фасады из АКП, ЧПУ-раскрой 2000×4000 мм и посуда из массива в Краснодаре</title>
+<meta name="description" content="Производственный центр DEKOR-KRD в Краснодаре: полигональные 3D-кассеты из АКП, ЧПУ-раскрой материалов, посуда для HoReCa из 100% массива с натуральным маслом. Без выходных.">
+<link rel="canonical" href="https://dekor-23.ru">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>
+:root{--bg:#f2f5f8;--white:#ffffff;--anth:#1e242b;--anth2:#2a323c;--ink:#171c22;--muted:#5a6573;--teal:#0d9488;--teal-d:#0f766e;--teal-s:#e6f5f3;--brd:#d8e0e8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+header{background:var(--anth);color:#fff;position:sticky;top:0;z-index:100;border-bottom:2px solid var(--teal)}
+.nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:12px 0;gap:12px}
+.brand{display:flex;align-items:center;gap:10px}
+.mark{background:var(--teal);color:#fff;font-weight:900;padding:6px 10px;border-radius:6px;letter-spacing:1px;font-size:.9rem}
+.btitle{font-weight:800;font-size:1.15rem;letter-spacing:.5px}
+.links{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.nlink{font-size:.85rem;font-weight:600;color:#cbd5e1;padding:7px 11px;border-radius:6px;transition:.2s}
+.nlink:hover,.nlink.act{color:#fff;background:var(--anth2)}
+.hright{display:flex;align-items:center;gap:8px;position:relative;flex-wrap:wrap}
+.pbtn{background:var(--anth2);border:1px solid #3f4a57;color:#fff;padding:8px 12px;border-radius:7px;font-weight:700;font-size:.88rem;cursor:pointer;display:flex;align-items:center;gap:6px}
+.pbtn span{color:var(--teal);font-size:.75rem}
+.pdrop{display:none;position:absolute;top:calc(100% + 8px);right:0;background:var(--white);color:var(--ink);border:1px solid var(--brd);border-radius:10px;padding:10px;min-width:240px;box-shadow:0 16px 34px rgba(0,0,0,.25);flex-direction:column;gap:6px;z-index:200}
+.pdrop.open{display:flex}
+.pdrop a{padding:7px 10px;border-radius:6px;font-weight:700;font-size:.9rem;color:var(--anth)}
+.pdrop a:hover{background:var(--teal-s);color:var(--teal-d)}
+.bmsg{padding:8px 13px;border-radius:7px;font-size:.83rem;font-weight:700;color:#fff;transition:.2s}
+.bwa{background:var(--teal)}.bwa:hover{background:var(--teal-d)}
+.btg{background:#0284c7}.btg:hover{background:#0369a1}
+.hero{padding:54px 0;display:grid;grid-template-columns:1.05fr .95fr;gap:38px;align-items:center}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:1.2px;color:var(--teal-d);background:var(--teal-s);padding:6px 14px;border-radius:20px;margin-bottom:16px}
+h1{font-size:clamp(1.95rem,3.6vw,2.9rem);line-height:1.15;font-weight:800;margin-bottom:16px;color:var(--anth)}
+.hero p{font-size:1.04rem;color:var(--muted);margin-bottom:26px}
+.btn-t{display:inline-block;background:var(--teal);color:#fff;padding:14px 26px;border-radius:8px;font-weight:700;border:none;cursor:pointer;font-size:.96rem;transition:.2s}
+.btn-t:hover{background:var(--teal-d);transform:translateY(-1px)}
+.btn-a{display:inline-block;background:var(--anth);color:#fff;padding:14px 24px;border-radius:8px;font-weight:600;transition:.2s}
+.btn-a:hover{background:var(--anth2)}
+.collage{display:grid;grid-template-columns:1fr 1fr;gap:12px;background:var(--white);padding:14px;border-radius:16px;border:1px solid var(--brd);box-shadow:0 16px 36px rgba(30,36,43,.08)}
+.collage img{width:100%;height:190px;object-fit:cover;border-radius:10px;cursor:zoom-in;transition:transform .3s}
+.collage img:hover{transform:scale(1.02)}
+.sec{padding:58px 0;border-top:1px solid var(--brd)}
+.sec-w{background:var(--white)}
+.dtag{font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:1.4px;color:var(--teal-d);margin-bottom:6px;display:block}
+.shead{max-width:760px;margin-bottom:32px}
+.shead h2{font-size:1.9rem;font-weight:800;margin-bottom:8px;color:var(--anth)}
+.shead p{color:var(--muted);font-size:1rem}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:var(--white);border:1px solid var(--brd);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s}
+.sec-w .card{background:var(--bg)}
+.card:hover{transform:translateY(-4px);border-color:var(--teal);box-shadow:0 14px 28px rgba(13,148,136,.12)}
+.card img{width:100%;height:230px;object-fit:cover;cursor:zoom-in}
+.cbody{padding:20px;flex:1;display:flex;flex-direction:column;justify-content:space-between}
+.cbody h3{font-size:1.12rem;margin-bottom:8px;color:var(--anth)}
+.cbody p{font-size:.92rem;color:var(--muted);margin-bottom:14px}
+.clink{font-weight:700;font-size:.88rem;color:var(--teal-d)}
+.gal-item{background:var(--white);border:1px solid var(--brd);border-radius:12px;overflow:hidden;transition:.25s}
+.gal-item:hover{border-color:var(--teal);transform:translateY(-3px)}
+.gal-item img{width:100%;height:210px;object-fit:cover;cursor:zoom-in}
+.gal-cap{padding:11px 14px;font-size:.86rem;font-weight:600;color:var(--anth)}
+.calc{background:var(--white);border:1px solid var(--brd);border-radius:16px;padding:34px;max-width:760px;margin:0 auto;box-shadow:0 14px 30px rgba(0,0,0,.05)}
+.crow{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:20px}
+label{display:block;font-size:.9rem;font-weight:600;margin-bottom:8px;color:var(--anth)}
+select,input{width:100%;padding:13px 15px;border:1px solid var(--brd);border-radius:8px;font-size:1rem;background:var(--bg);color:var(--ink)}
+.cres{background:var(--teal-s);padding:20px;border-radius:12px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.cprice{font-size:1.65rem;font-weight:800;color:var(--teal-d)}
+footer{background:var(--anth);color:#cbd5e1;padding:48px 0 28px;font-size:.92rem}
+.fgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-bottom:26px}
+.fcol h4{color:#fff;margin-bottom:12px;font-size:1rem;border-left:3px solid var(--teal);padding-left:10px}
+.fcol a{display:block;color:#94a3b8;margin-bottom:8px}
+.fcol a:hover{color:var(--teal)}
+.fbot{border-top:1px solid #333c47;padding-top:18px;text-align:center;color:#64748b;font-size:.84rem}
+.lb{display:none;position:fixed;inset:0;background:rgba(15,20,26,.94);z-index:9999;justify-content:center;align-items:center;padding:20px}
+.lb.open{display:flex}
+.lb img{max-height:86vh;max-width:88vw;border-radius:10px;box-shadow:0 20px 50px rgba(0,0,0,.6)}
+.lb-btn{position:fixed;background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.25);width:46px;height:46px;border-radius:50%;font-size:22px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.2s}
+.lb-btn:hover{background:var(--teal)}
+.lb-close{top:20px;right:24px}
+.lb-prev{left:20px;top:50%;transform:translateY(-50%)}
+.lb-next{right:20px;top:50%;transform:translateY(-50%)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease}
+.reveal.vis{opacity:1;transform:none}
+@media(max-width:920px){.hero,.grid3,.crow,.fgrid{grid-template-columns:1fr}.grid4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.grid4{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
-
 <header>
-    <div class="container nav-inner">
-        <a href="index.html" class="brand">
-            <span class="brand-mark">DK</span>
-            <span class="brand-title">DEKOR-KRD</span>
-        </a>
-        <nav class="nav-links">
-            <a href="index.html" class="nav-link active">Главная</a>
-            <a href="poligonalnye-kassety.html" class="nav-link">3D-кассеты</a>
-            <a href="frezerovka-kompozita.html" class="nav-link">Раскрой АКП</a>
-            <a href="frezerovka-pvh-akrila.html" class="nav-link">ПВХ и акрил</a>
-            <a href="horeca.html" class="nav-link">Посуда HoReCa</a>
-            <a href="tantra-kreslo.html" class="nav-link">Кресло Тантра</a>
-        </nav>
-        <a href="tel:+79271179201" class="nav-phone">+7 (927) 117-92-01</a>
-    </div>
+<div class="wrap nav">
+<a href="index.html" class="brand"><span class="mark">DK</span><span class="btitle">DEKOR-KRD</span></a>
+<nav class="links">
+<a href="index.html" class="nlink act">Главная</a>
+<a href="poligonalnye-kassety.html" class="nlink">3D-кассеты</a>
+<a href="frezerovka-kompozita.html" class="nlink">Раскрой АКП</a>
+<a href="frezerovka-pvh-akrila.html" class="nlink">ПВХ и акрил</a>
+<a href="horeca.html" class="nlink">Посуда HoReCa</a>
+<a href="tantra-kreslo.html" class="nlink">Кресло Тантра</a>
+</nav>
+<div class="hright">
+<button type="button" class="pbtn" onclick="document.getElementById('pDrop').classList.toggle('open')">+7 (927) 117-92-01 <span>▼ все 3</span></button>
+<div class="pdrop" id="pDrop">
+<a href="tel:+79271179201">+7 (927) 117-92-01 (Основной)</a>
+<a href="tel:+79054086759">+7 (905) 408-67-59 (Цех ЧПУ)</a>
+<a href="tel:+79372257478">+7 (937) 225-74-78 (Заказы)</a>
+</div>
+<a href="https://wa.me" target="_blank" rel="noopener" class="bmsg bwa">WhatsApp</a>
+<a href="https://t.me" target="_blank" rel="noopener" class="bmsg btg">Telegram</a>
+</div>
+</div>
 </header>
 
-<section class="container hero">
-    <div>
-        <span class="eyebrow">Производственный центр в Краснодаре · Без выходных</span>
-        <h1>Архитектурные 3D-фасады, ЧПУ-раскрой и декор из массива</h1>
-        <p>Два профильных цеха на одной базе: крупноформатная фрезеровка композита и пластиков (стол 2000×4000 мм) для строительства и рекламы, а также производство изделий из 100% натурального дерева с чистым маслом.</p>
-        <div style="display:flex; flex-wrap:wrap; gap:14px;">
-            <a href="#b2b" class="btn-gold">Фасады и ЧПУ (B2B)</a>
-            <a href="#decor" class="btn-outline">HoReCa и Декор</a>
-        </div>
-    </div>
-    <div class="hero-card">
-        <img src="images/poligon-1.jpg" alt="Полигональная фасадная кассета на станке DEKOR-KRD">
-    </div>
+<section class="wrap hero reveal">
+<div>
+<span class="eyebrow">Производственный центр в Краснодаре · Без выходных</span>
+<h1>Архитектурные 3D-фасады, ЧПУ-раскрой и посуда из массива</h1>
+<p>Два профильных цеха на одной базе: крупноформатная фрезеровка композита и пластиков (стол 2000×4000 мм) для строительства и рекламы, а также выпуск посуды и декора из 100% натурального дерева с чистым маслом.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a href="#b2b" class="btn-t">Фасады и ЧПУ (B2B)</a>
+<a href="#decor" class="btn-a">Посуда HoReCa и Декор</a>
+</div>
+</div>
+<div class="collage">
+<img src="images/poligon-1.jpg" alt="Полигональная 3D-кассета из АКП" class="zoom">
+<img src="images/horeca-2.jpg" alt="Доска для стейков из массива дуба" class="zoom">
+<img src="images/1.jpg" alt="Сервировочное блюдо на подставке из ясеня" class="zoom">
+<img src="images/tantra-1.jpg" alt="Интерьерное кресло Тантра" class="zoom">
+</div>
 </section>
 
-<section id="b2b" class="section section-white">
-    <div class="container">
-        <div class="section-head">
-            <span class="division-tag">Направление 01 · Строительство и Реклама</span>
-            <h2>Фасадные кассеты и ЧПУ-раскрой материалов</h2>
-            <p>Работаем на поле 2000×4000 мм с вашим или складским материалом. Сроки от 1 дня, безналичный расчёт и закрывающие документы.</p>
-        </div>
-        <div class="cards-3">
-            <a href="poligonalnye-kassety.html" class="item-card">
-                <img src="images/poligon-1.jpg" alt="Полигональные 3D-кассеты из АКП">
-                <div class="item-body">
-                    <div>
-                        <h3>Полигональные 3D-кассеты из АКП</h3>
-                        <p>Объёмная геометрия для входных групп, ТЦ и коммерческих фасадов. Живые образцы с нашего станка.</p>
-                    </div>
-                    <span class="item-link">Смотреть образцы и параметры →</span>
-                </div>
-            </a>
-            <a href="frezerovka-kompozita.html" class="item-card">
-                <img src="images/poligon-3.jpg" alt="Раскрой и V-пазовка АКП">
-                <div class="item-body">
-                    <div>
-                        <h3>Раскрой и V-пазовка композита</h3>
-                        <p>Фрезеровка АКП 3–4 мм от 50 ₽/м.п. Идеальная глубина паза под гибку без трещин лицевого слоя.</p>
-                    </div>
-                    <span class="item-link">Калькулятор и цены АКП →</span>
-                </div>
-            </a>
-            <a href="frezerovka-pvh-akrila.html" class="item-card">
-                <img src="images/poligon-2.jpg" alt="Фрезеровка ПВХ, акрила и фанеры">
+<section id="b2b" class="sec sec-w reveal">
+<div class="wrap">
+<div class="shead">
+<span class="dtag">Направление 01 · Строительство и Реклама</span>
+<h2>Фасадные 3D-кассеты и ЧПУ-раскрой материалов</h2>
