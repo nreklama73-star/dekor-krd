@@ -4,572 +4,678 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Посуда и доски из ясеня для ресторанов (HoReCa) — DEKOR-KRD Краснодар</title>
-  <meta name="description" content="Сервировочные доски, стейк-доски, менажницы и подносы из массива ясеня для ресторанов, кафе и баров в Краснодаре, ул. им. Котлярова Н.С., 6. Опт и брендирование логотипом.">
+  <meta name="description" content="Сервировочные и стейк-доски из массива кавказского ясеня для ресторанов, кафе и баров в Краснодаре. Оптовый прайс со скидками и гравировка логотипа.">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23f5d77f'/%3E%3Cstop offset='50%25' stop-color='%23d4af37'/%3E%3Cstop offset='100%25' stop-color='%23997315'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%2316181a' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia, serif' font-weight='bold' font-size='28' fill='url(%23g)'%3EDK%3C/text%3E%3C/svg%3E">
   <style>
     :root {
-      --bg: #16181a;          /* Глубокий антрацит */
-      --surface: #1e2124;     /* Карточки антрацит */
-      --surface-2: #25292d;
-      --turq: #1ecad3;        /* Бирюзовый акцент */
-      --turq-soft: rgba(30, 202, 211, 0.14);
-      --turq-glow: rgba(30, 202, 211, 0.35);
-      --gold: #d4af37;        /* Золотой акцент под DK */
-      --gold-light: #f0d377;
-      --text: #f2f4f6;
-      --muted: #9aa2aa;
+      --bg-anthracite: #151719;
+      --surface: #1d2023;
+      --surface-wood: #1f1916;
+      --teal: #1ecad3;
+      --teal-glow: rgba(30, 202, 211, 0.35);
+      --gold: #d4af37;
+      --text: #f3f1ed;
+      --muted: #a3a8ae;
       --border: rgba(30, 202, 211, 0.22);
+      --border-wood: rgba(212, 175, 55, 0.22);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
-      background-color: var(--bg);
+      background-color: var(--bg-anthracite);
       color: var(--text);
       line-height: 1.6;
       overflow-x: hidden;
-      position: relative;
     }
     a { color: inherit; text-decoration: none; }
     .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; position: relative; z-index: 2; }
 
-    /* Перетекающие бирюзовые линии на фоне */
-    .ambient-bg {
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 0;
-      overflow: hidden;
-    }
-    .ambient-bg svg {
-      position: absolute;
-      width: 140%;
-      height: 100%;
-      left: -20%;
-      top: 0;
-      opacity: 0.45;
-    }
-    .flow-line {
-      fill: none;
-      stroke: url(#turqFlow);
-      stroke-width: 1.6;
-      stroke-dasharray: 280 180;
-      animation: dashFlow 18s linear infinite;
-    }
-    .flow-line.slow {
-      stroke-width: 1.1;
-      opacity: 0.6;
-      animation-duration: 28s;
-      animation-direction: reverse;
-    }
-    @keyframes dashFlow {
-      to { stroke-dashoffset: -920; }
-    }
-
-    /* Плавное появление блоков при прокрутке */
-    .reveal {
-      opacity: 0;
-      transform: translateY(26px);
-      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
     /* Шапка */
     header {
       position: sticky; top: 0; z-index: 100;
-      background: rgba(22, 24, 26, 0.88);
+      background: rgba(21, 23, 25, 0.94);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
     }
     .nav {
       display: flex; align-items: center; justify-content: space-between;
-      height: 74px; gap: 16px;
+      min-height: 76px; padding: 10px 0; gap: 16px;
     }
     .logo {
       display: flex; align-items: center; gap: 12px;
-      font-weight: 700; letter-spacing: 1.5px; font-size: 1.15rem;
     }
     .logo-badge {
-      width: 40px; height: 40px; border-radius: 10px;
+      width: 42px; height: 42px; border-radius: 10px;
       border: 1.5px solid var(--gold);
       display: grid; place-items: center;
-      font-family: Georgia, serif; color: var(--gold); font-size: 1.05rem;
-      background: linear-gradient(145deg, #232629, #131517);
-      box-shadow: 0 0 14px rgba(212, 175, 55, 0.18);
+      font-family: Georgia, serif; color: var(--gold); font-size: 1.05rem; font-weight: 700;
+      background: linear-gradient(145deg, #24272b, #121416);
+      flex-shrink: 0;
     }
-    .nav-links { display: flex; align-items: center; gap: 24px; font-size: 0.95rem; }
-    .nav-links a { transition: color 0.25s; }
-    .nav-links a:hover { color: var(--turq); }
+    .logo-text strong {
+      display: block; font-size: 1.1rem; letter-spacing: 1.4px; color: var(--text);
+    }
+    .logo-text span {
+      display: block; font-size: 0.76rem; color: var(--teal); letter-spacing: 0.3px;
+    }
+    .nav-links { display: flex; align-items: center; gap: 20px; font-size: 0.94rem; flex-wrap: wrap; }
+    .nav-links a { transition: color 0.2s; }
+    .nav-links a:hover { color: var(--teal); }
     .nav-pill {
-      padding: 9px 18px; border-radius: 9px;
-      border: 1px solid var(--turq);
-      color: var(--turq);
-      font-weight: 600;
-      background: rgba(30, 202, 211, 0.06);
-      transition: all 0.3s ease;
+      padding: 8px 15px; border-radius: 8px;
+      border: 1px solid var(--teal); color: var(--teal); font-weight: 600;
+      transition: all 0.25s ease;
     }
-    .nav-pill:hover {
-      background: var(--turq);
-      color: #111416;
-      box-shadow: 0 0 20px var(--turq-glow);
+    .nav-pill:hover { background: var(--teal); color: #111315; }
+
+    /* Полигональный 3D-фон с бирюзовыми переливами в стыках (для фасадного и главного блока) */
+    .poly-zone {
+      position: relative;
+      background: #141618;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+    }
+    .poly-bg-svg {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      pointer-events: none; z-index: 1;
+    }
+    @keyframes seamPulse {
+      0%, 100% { stroke-opacity: 0.28; filter: drop-shadow(0 0 2px rgba(30,202,211,0.3)); }
+      50% { stroke-opacity: 0.88; filter: drop-shadow(0 0 8px rgba(30,202,211,0.85)); }
+    }
+    @keyframes seamPulseAlt {
+      0%, 100% { stroke-opacity: 0.75; filter: drop-shadow(0 0 7px rgba(30,202,211,0.75)); }
+      50% { stroke-opacity: 0.22; filter: drop-shadow(0 0 2px rgba(30,202,211,0.2)); }
+    }
+    .seam-1 { animation: seamPulse 5.5s ease-in-out infinite; }
+    .seam-2 { animation: seamPulseAlt 7s ease-in-out infinite; }
+
+    /* Фон текстуры тёмного термоясеня (для интерьерного декора и посуды HoReCa) */
+    .thermowood-zone {
+      position: relative;
+      background-color: #191310;
+      background-image:
+        radial-gradient(ellipse at 15% 10%, rgba(30, 202, 211, 0.06), transparent 50%),
+        repeating-linear-gradient(
+          92deg,
+          rgba(38, 26, 20, 0.55) 0px,
+          rgba(24, 17, 13, 0.85) 14px,
+          rgba(46, 31, 23, 0.45) 28px,
+          rgba(20, 14, 11, 0.9) 46px
+        ),
+        repeating-linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.015) 0px,
+          rgba(0, 0, 0, 0.18) 3px,
+          transparent 7px
+        );
+      border-bottom: 1px solid rgba(255,255,255,0.06);
     }
 
     /* Первый экран */
-    .hero {
-      padding: 84px 0 68px;
-      position: relative;
-      border-bottom: 1px solid var(--border);
-      background:
-        radial-gradient(circle at 82% 18%, rgba(30, 202, 211, 0.13), transparent 50%),
-        radial-gradient(circle at 12% 85%, rgba(212, 175, 55, 0.07), transparent 45%);
-    }
+    .hero { padding: 76px 0 64px; }
     .hero-tag {
       display: inline-flex; align-items: center; gap: 8px;
       padding: 6px 14px; border-radius: 20px;
-      background: var(--turq-soft); color: var(--turq);
-      font-size: 0.85rem; margin-bottom: 20px; border: 1px solid var(--border);
-    }
-    .hero-tag::before {
-      content: ""; width: 7px; height: 7px; border-radius: 50%;
-      background: var(--turq); box-shadow: 0 0 8px var(--turq);
-      animation: pulseDot 2.2s infinite ease-in-out;
-    }
-    @keyframes pulseDot {
-      0%, 100% { transform: scale(1); opacity: 1; }
-      50% { transform: scale(1.45); opacity: 0.55; }
+      background: rgba(30, 202, 211, 0.1); color: var(--teal);
+      font-size: 0.84rem; margin-bottom: 20px; border: 1px solid var(--border);
     }
     .hero h1 {
-      font-size: clamp(2rem, 4.1vw, 3.25rem); line-height: 1.16;
-      max-width: 840px; margin-bottom: 20px; font-weight: 700;
+      font-size: clamp(1.9rem, 3.8vw, 3.1rem); line-height: 1.16;
+      max-width: 880px; margin-bottom: 18px; font-weight: 700;
     }
-    .hero h1 .accent-turq {
-      background: linear-gradient(90deg, #6ef3fa, var(--turq), #38b2ac);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-    .hero h1 .accent-gold { color: var(--gold-light); }
+    .hero h1 span { color: var(--teal); }
     .hero p {
-      color: var(--muted); font-size: 1.1rem; max-width: 660px; margin-bottom: 34px;
+      color: #c2c7cd; font-size: 1.08rem; max-width: 720px; margin-bottom: 30px;
     }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
-
     .btn-primary {
-      background: linear-gradient(135deg, #3ae0e8, var(--turq));
-      color: #0e1214; font-weight: 700; padding: 14px 28px; border-radius: 10px;
-      transition: transform 0.25s ease, box-shadow 0.25s ease;
-      display: inline-block;
-      box-shadow: 0 4px 18px rgba(30, 202, 211, 0.22);
+      background: linear-gradient(135deg, #2be0e9, #159da5);
+      color: #0e1113; font-weight: 700; padding: 14px 26px; border-radius: 10px;
+      transition: transform 0.25s ease, box-shadow 0.25s ease; display: inline-block;
     }
-    .btn-primary:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 10px 28px rgba(30, 202, 211, 0.4);
-    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 26px var(--teal-glow); }
     .btn-outline {
-      border: 1px solid rgba(212, 175, 55, 0.45); background: rgba(30, 33, 36, 0.75);
-      color: var(--gold-light); font-weight: 600; padding: 14px 26px; border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.22); background: rgba(25, 28, 31, 0.85);
+      color: var(--text); font-weight: 600; padding: 14px 24px; border-radius: 10px;
       transition: all 0.25s ease; display: inline-block;
     }
-    .btn-outline:hover {
-      border-color: var(--gold);
-      background: rgba(212, 175, 55, 0.12);
-      transform: translateY(-2px);
-    }
+    .btn-outline:hover { border-color: var(--teal); color: var(--teal); }
 
-    /* Секции и разделительная бирюзовая волна */
-    section { padding: 72px 0; position: relative; }
-    .section-head { margin-bottom: 38px; }
-    .section-head h2 {
-      font-size: clamp(1.6rem, 3vw, 2.2rem); margin-bottom: 10px;
-      display: inline-block; position: relative;
-    }
-    .section-head h2::after {
-      content: ""; display: block; width: 68px; height: 3px; margin-top: 10px;
-      border-radius: 3px;
-      background: linear-gradient(90deg, var(--turq), transparent);
-    }
-    .section-head p { color: var(--muted); max-width: 650px; }
+    section { padding: 68px 0; }
+    .section-head { margin-bottom: 36px; }
+    .section-head h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin-bottom: 10px; }
+    .section-head p { color: var(--muted); max-width: 700px; }
 
-    /* Карточки с бирюзовым переливом границы */
+    /* Сетка карточек и живая анимация фотографий */
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(315px, 1fr));
-      gap: 24px;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 26px;
     }
     .card {
-      background: linear-gradient(165deg, var(--surface), #181a1d);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 15px; overflow: hidden;
+      background: rgba(24, 26, 29, 0.92);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 16px; overflow: hidden;
       transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.35s ease;
       display: flex; flex-direction: column;
       position: relative;
     }
+    .thermowood-zone .card {
+      background: rgba(28, 21, 18, 0.92);
+      border-color: rgba(212, 175, 55, 0.18);
+    }
     .card:hover {
       transform: translateY(-6px);
-      border-color: var(--turq);
-      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.45), 0 0 22px rgba(30, 202, 211, 0.14);
+      border-color: var(--teal);
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.55), 0 0 20px rgba(30, 202, 211, 0.18);
     }
+    .card.highlight-target {
+      border-color: var(--teal) !important;
+      box-shadow: 0 0 0 2px var(--teal), 0 0 32px var(--teal-glow) !important;
+    }
+
+    /* Контейнер фото с эффектом светового блика и плавного зума при касании/наведении */
     .card-img-wrap {
       position: relative; aspect-ratio: 4 / 3; overflow: hidden;
-      background: #101214; cursor: zoom-in;
+      background: #0e1012; cursor: zoom-in;
+    }
+    .card-img-wrap::after {
+      content: "";
+      position: absolute; top: 0; left: -120%; width: 70%; height: 100%;
+      background: linear-gradient(115deg, transparent 20%, rgba(255, 255, 255, 0.22) 50%, transparent 80%);
+      transform: skewX(-20deg);
+      transition: left 0.65s ease;
+      pointer-events: none;
+    }
+    .card-img-wrap:hover::after,
+    .card-img-wrap:active::after {
+      left: 160%;
     }
     .card-img-wrap img {
       width: 100%; height: 100%; object-fit: cover;
-      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), filter 0.4s ease;
     }
-    .card:hover .card-img-wrap img { transform: scale(1.06); }
-    .zoom-hint {
+    .card-img-wrap:hover img {
+      transform: scale(1.07);
+      filter: brightness(1.06);
+    }
+    .card-img-wrap:active img {
+      transform: scale(1.03);
+    }
+    .zoom-badge {
       position: absolute; right: 12px; bottom: 12px;
-      background: rgba(22, 24, 26, 0.85); color: var(--turq);
-      font-size: 0.78rem; padding: 5px 11px; border-radius: 7px;
+      background: rgba(15, 18, 20, 0.85); color: var(--teal);
+      font-size: 0.78rem; font-weight: 600; padding: 5px 11px; border-radius: 7px;
       border: 1px solid var(--border); pointer-events: none;
-      backdrop-filter: blur(4px);
+      transition: background 0.25s, color 0.25s;
     }
+    .card-img-wrap:hover .zoom-badge {
+      background: var(--teal); color: #0e1113;
+    }
+
     .card-body { padding: 22px; flex: 1; display: flex; flex-direction: column; }
-    .card-cat { font-size: 0.78rem; color: var(--turq); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; font-weight: 600; }
+    .card-cat { font-size: 0.77rem; color: var(--teal); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; font-weight: 600; }
     .card-title { font-size: 1.15rem; font-weight: 600; margin-bottom: 8px; }
-    .card-desc { color: var(--muted); font-size: 0.93rem; margin-bottom: 18px; flex: 1; }
+    .card-desc { color: var(--muted); font-size: 0.92rem; margin-bottom: 18px; flex: 1; }
     .card-footer {
       display: flex; align-items: center; justify-content: space-between;
-      padding-top: 14px; border-top: 1px solid rgba(30, 202, 211, 0.14);
+      padding-top: 14px; border-top: 1px solid rgba(255,255,255,0.08); gap: 10px;
     }
-    .card-price { font-size: 1.12rem; font-weight: 700; color: var(--gold-light); }
-    .card-order { color: var(--turq); font-weight: 600; font-size: 0.92rem; transition: 0.2s; }
-    .card-order:hover { color: #7ef6fc; transform: translateX(3px); }
-
-    /* Баннер HoReCa */
-    .horeca-banner {
-      background: linear-gradient(135deg, #1d2326 0%, #17191c 100%);
-      border: 1px solid var(--turq);
-      box-shadow: 0 0 32px rgba(30, 202, 211, 0.1);
-      border-radius: 18px;
-      padding: 40px; display: grid; grid-template-columns: 1.2fr 0.8fr;
-      gap: 32px; align-items: center;
-    }
-    .horeca-banner h3 { font-size: 1.8rem; margin-bottom: 12px; }
-    .horeca-banner p { color: var(--muted); margin-bottom: 24px; }
-    .horeca-preview {
-      border-radius: 12px; overflow: hidden; border: 1px solid var(--border);
-      aspect-ratio: 4 / 3;
-    }
-    .horeca-preview img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease; }
-    .horeca-banner:hover .horeca-preview img { transform: scale(1.04); }
-
-    /* Преимущества HoReCa */
-    .features {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 16px; margin-top: 38px;
-    }
-    .feat {
-      background: rgba(30, 33, 36, 0.82); border: 1px solid var(--border);
-      padding: 18px; border-radius: 12px;
-      transition: transform 0.3s ease, border-color 0.3s ease;
-    }
-    .feat:hover { transform: translateY(-3px); border-color: var(--turq); }
-    .feat strong { display: block; color: var(--turq); margin-bottom: 4px; font-size: 0.98rem; }
-    .feat span { color: var(--muted); font-size: 0.88rem; }
+    .card-price { font-size: 1.05rem; font-weight: 700; color: var(--gold); }
+    .card-order { color: var(--teal); font-weight: 600; font-size: 0.92rem; }
+    .card-order:hover { text-decoration: underline; }
 
     /* Контакты */
     .contacts-box {
       background: var(--surface); border: 1px solid var(--border);
-      border-radius: 16px; padding: 36px;
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 28px;
+      border-radius: 16px; padding: 34px;
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px;
     }
-    .contact-item h4 { color: var(--turq); margin-bottom: 12px; font-size: 1.05rem; }
-    .contact-item p { color: var(--text); font-size: 0.98rem; }
-    .phone-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
-    .phone-list li { display: flex; flex-direction: column; }
-    .phone-list a { font-size: 1.08rem; font-weight: 600; transition: 0.2s; }
-    .phone-list a:hover { color: var(--turq); }
-    .phone-note { font-size: 0.82rem; color: var(--muted); }
-    .msg-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .contact-item h4 { color: var(--teal); margin-bottom: 10px; font-size: 1.05rem; }
+    .contact-item p { color: var(--text); font-size: 0.98rem; margin-bottom: 8px; }
+    .phone-row { margin-bottom: 10px; }
+    .phone-row a { font-weight: 600; font-size: 1.05rem; }
+    .phone-row a:hover { color: var(--teal); }
+    .phone-note { display: block; font-size: 0.82rem; color: var(--muted); }
+    .msg-buttons { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
     .msg-btn {
-      padding: 9px 15px; border-radius: 8px; font-size: 0.88rem; font-weight: 600;
-      border: 1px solid var(--border); background: var(--surface-2); transition: 0.25s;
+      padding: 8px 14px; border-radius: 8px; font-size: 0.86rem; font-weight: 600;
+      border: 1px solid var(--border); background: rgba(30, 202, 211, 0.1); color: var(--teal);
+      transition: 0.2s;
     }
-    .msg-btn:hover { border-color: var(--turq); color: var(--turq); box-shadow: 0 0 14px rgba(30, 202, 211, 0.2); }
-
-    .cta-box {
-      background: linear-gradient(135deg, #1d2327, #16181b);
-      border: 1px solid var(--turq); border-radius: 16px;
-      padding: 38px; text-align: center;
-      box-shadow: 0 0 30px rgba(30, 202, 211, 0.1);
-    }
-    .cta-box h3 { font-size: 1.7rem; margin-bottom: 12px; }
-    .cta-box p { color: var(--muted); max-width: 660px; margin: 0 auto 24px; }
-    .phones-row {
-      display: flex; flex-wrap: wrap; justify-content: center; gap: 14px;
-      margin-bottom: 20px;
-    }
-    .phone-pill {
-      background: var(--surface); border: 1px solid var(--border);
-      padding: 12px 20px; border-radius: 10px; transition: 0.25s;
-    }
-    .phone-pill:hover { border-color: var(--turq); transform: translateY(-2px); }
-    .phone-pill strong { display: block; color: var(--text); font-size: 1.05rem; }
-    .phone-pill span { font-size: 0.8rem; color: var(--turq); }
+    .msg-btn:hover { background: var(--teal); color: #101214; }
 
     footer {
-      border-top: 1px solid var(--border); padding: 28px 0;
-      color: var(--muted); font-size: 0.9rem; text-align: center;
-      position: relative; z-index: 2;
+      border-top: 1px solid rgba(255,255,255,0.08); padding: 28px 0;
+      color: var(--muted); font-size: 0.88rem; text-align: center;
+      background: #111315;
     }
 
-    /* Плавный лайтбокс */
+    /* Интерактивная полноэкранная галерея с анимацией раскрытия и перелистыванием */
     .lightbox {
-      position: fixed; inset: 0; background: rgba(14, 16, 18, 0.94);
+      position: fixed; inset: 0; background: rgba(8, 10, 12, 0.94);
+      backdrop-filter: blur(8px);
       display: flex; align-items: center; justify-content: center;
       z-index: 1000; padding: 20px;
       opacity: 0; visibility: hidden;
-      transition: opacity 0.3s ease, visibility 0.3s ease;
-      backdrop-filter: blur(8px);
+      transition: opacity 0.32s ease, visibility 0.32s ease;
     }
     .lightbox.open { opacity: 1; visibility: visible; }
-    .lightbox-content {
-      max-width: 92vw; max-height: 88vh; text-align: center;
-      transform: scale(0.92);
-      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    .lightbox-dialog {
+      max-width: 960px; width: 100%; background: #181b1e;
+      border: 1px solid var(--teal); border-radius: 16px;
+      padding: 20px; position: relative;
+      transform: scale(0.86) translateY(18px);
+      transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.85), 0 0 30px rgba(30, 202, 211, 0.2);
     }
-    .lightbox.open .lightbox-content { transform: scale(1); }
-    .lightbox-content img {
-      max-width: 100%; max-height: 78vh; border-radius: 12px;
-      border: 1px solid var(--turq);
-      box-shadow: 0 16px 48px rgba(0,0,0,0.75), 0 0 28px rgba(30, 202, 211, 0.2);
+    .lightbox.open .lightbox-dialog { transform: scale(1) translateY(0); }
+    .lightbox-stage {
+      position: relative; display: flex; align-items: center; justify-content: center;
+      background: #0e1012; border-radius: 10px; overflow: hidden; min-height: 300px;
     }
-    .lightbox-caption { color: var(--text); margin-top: 14px; font-size: 1rem; }
+    .lightbox-stage img {
+      max-width: 100%; max-height: 68vh; object-fit: contain;
+      transition: opacity 0.25s ease, transform 0.3s ease;
+    }
+    .lb-nav {
+      position: absolute; top: 50%; transform: translateY(-50%);
+      width: 44px; height: 44px; border-radius: 50%;
+      background: rgba(20, 23, 26, 0.85); border: 1px solid var(--teal);
+      color: var(--teal); font-size: 1.3rem; cursor: pointer;
+      display: grid; place-items: center; transition: 0.2s;
+    }
+    .lb-nav:hover { background: var(--teal); color: #101214; }
+    .lb-prev { left: 12px; }
+    .lb-next { right: 12px; }
+    .lightbox-meta {
+      margin-top: 16px; display: flex; flex-wrap: wrap;
+      align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .lightbox-meta h3 { font-size: 1.2rem; margin-bottom: 4px; }
+    .lightbox-meta p { color: var(--muted); font-size: 0.93rem; max-width: 680px; }
+    .lightbox-price { font-size: 1.15rem; font-weight: 700; color: var(--gold); }
     .lightbox-close {
-      position: fixed; top: 20px; right: 26px; font-size: 2.3rem;
-      color: var(--turq); cursor: pointer; background: none; border: none; line-height: 1;
-      transition: transform 0.2s;
+      position: absolute; top: -14px; right: -14px; width: 38px; height: 38px;
+      border-radius: 50%; background: var(--teal); color: #101214;
+      font-size: 1.5rem; font-weight: 700; border: none; cursor: pointer;
+      display: grid; place-items: center; box-shadow: 0 4px 14px rgba(0,0,0,0.5);
     }
-    .lightbox-close:hover { transform: rotate(90deg); }
 
     @media (max-width: 768px) {
-      .horeca-banner { grid-template-columns: 1fr; padding: 26px; }
       .nav-links a:not(.nav-pill) { display: none; }
+      .lightbox-dialog { padding: 14px; }
     }
-</style>
+
+    .price-window {
+      background: rgba(20, 16, 14, 0.95);
+      border: 1px solid var(--gold);
+      border-radius: 16px;
+      padding: 28px;
+      margin-top: 48px;
+      box-shadow: 0 16px 40px rgba(0,0,0,0.6);
+      transition: box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+    .price-window.highlight-target {
+      border-color: var(--teal);
+      box-shadow: 0 0 0 2px var(--teal), 0 0 34px var(--teal-glow);
+    }
+    .price-window-head {
+      display: flex; flex-wrap: wrap; justify-content: space-between;
+      align-items: center; gap: 14px; margin-bottom: 20px;
+      padding-bottom: 16px; border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .discount-badges { display: flex; flex-wrap: wrap; gap: 10px; }
+    .disc-badge {
+      padding: 6px 12px; border-radius: 8px; font-size: 0.84rem; font-weight: 600;
+      background: rgba(30, 202, 211, 0.12); color: var(--teal); border: 1px solid var(--border);
+    }
+    table { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.94rem; }
+    th, td { padding: 13px 12px; border-bottom: 1px solid rgba(255,255,255,0.07); }
+    th { color: var(--teal); font-weight: 600; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.5px; }
+    td.num { font-weight: 700; color: var(--gold); white-space: nowrap; }
+    @media (max-width: 680px) {
+      table, thead, tbody, th, td, tr { display: block; }
+      thead { display: none; }
+      tr { padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.1); }
+      td { border: none; padding: 4px 0; }
+    }
+  </style>
 </head>
 <body>
-
-<div class="ambient-bg" aria-hidden="true">
-  <svg viewBox="0 0 1440 900" preserveAspectRatio="none">
-    <defs>
-      <linearGradient id="turqFlow" x1="0%" y1="0%" x2="100%" y2="0%">
-        <stop offset="0%" stop-color="#1ecad3" stop-opacity="0"/>
-        <stop offset="35%" stop-color="#1ecad3" stop-opacity="0.75"/>
-        <stop offset="65%" stop-color="#5ff5fc" stop-opacity="0.9"/>
-        <stop offset="100%" stop-color="#1ecad3" stop-opacity="0"/>
-      </linearGradient>
-    </defs>
-    <path class="flow-line" d="M-120,160 C260,60 520,310 880,190 C1160,95 1340,240 1580,140"/>
-    <path class="flow-line slow" d="M-120,420 C310,540 620,280 980,450 C1240,560 1410,360 1580,440"/>
-    <path class="flow-line" d="M-120,730 C240,610 590,820 960,690 C1220,600 1390,760 1580,680"/>
-  </svg>
-</div>
-
 
 <header>
   <div class="container nav">
     <a href="index.html" class="logo">
       <span class="logo-badge">DK</span>
-      <span>DEKOR-KRD <small style="color:var(--turq);font-weight:600;">HoReCa</small></span>
+      <div class="logo-text">
+        <strong>DEKOR-KRD • HoReCa</strong>
+        <span>Мастерская архитектурного и интерьерного декора</span>
+      </div>
     </a>
     <nav class="nav-links">
-      <a href="index.html" class="nav-pill">← На главную (Декор)</a>
+      <a href="#boards">Каталог досок</a>
+      <a href="#price-list">Прайс и скидки</a>
+      <a href="#contacts">Контакты</a>
+      <a href="index.html" class="nav-pill">← На главную (Фасады и декор)</a>
     </nav>
   </div>
 </header>
 
-<main>
-  <section class="hero">
-    <div class="container reveal">
-      <span class="hero-tag">Для ресторанов, кафе и баров • Краснодар, ул. им. Котлярова Н.С., 6</span>
-      <h1>Сервировочные и стейк-доски из <span class="accent-turq">массива кавказского ясеня</span></h1>
-      <p>Прочная древесина ясеня по твёрдости не уступает дубу и обладает выразительной текстурой. Изготавливаем посуду для подачи блюд, менажницы и подносы по вашим чертежам с гравировкой логотипа.</p>
-      <a href="#order-horeca" class="btn-primary">Запросить оптовый прайс</a>
-
-      <div class="features">
-        <div class="feat">
-          <strong>100% массив ясеня</strong>
-          <span>Камерная сушка 8–10%, доски не ведёт от перепадов влажности</span>
-        </div>
-        <div class="feat">
-          <strong>Пищевая пропитка</strong>
-          <span>Покрытие сертифицированным минеральным маслом и пчелиным воском</span>
-        </div>
-        <div class="feat">
-          <strong>Брендирование ЧПУ / лазер</strong>
-          <span>Нанесём логотип ресторана на борт или лицевую часть доски</span>
-        </div>
-        <div class="feat">
-          <strong>Любая геометрия</strong>
-          <span>Кровостоки, выемки под соусники, ручки и секции под конкретное блюдо</span>
-        </div>
+<main class="thermowood-zone">
+  <section class="hero" style="padding-bottom: 40px;">
+    <div class="container">
+      <span class="hero-tag">Для ресторанов, кафе, стейк-хаусов и шеф-поваров</span>
+      <h1>Сервировочная посуда и доски из <span>массива ясеня</span></h1>
+      <p>Изготавливаем профессиональные стейк-доски, подносы и менажницы из кавказского ясеня камерной сушки (8–10%). Пропитка пищевым маслом и воском, брендирование логотипом вашего заведения.</p>
+      <div class="hero-actions">
+        <a href="#price-list" class="btn-primary">Открыть прайс со скидками</a>
+        <a href="#boards" class="btn-outline">Смотреть модели</a>
       </div>
     </div>
   </section>
 
-  <section>
+  <section id="boards" style="padding-top: 20px;">
     <div class="container">
-      <div class="section-head reveal">
-        <h2>Модели и цены для подачи блюд</h2>
-        <p>Ориентировочная стоимость указана за 1 изделие при заказе от 10 шт. Нажмите на фотографию, чтобы увеличить изображение.</p>
+      <div class="section-head">
+        <h2>Коллекция посуды из массива ясеня</h2>
+        <p>Нажмите на фотографию любого изделия, чтобы открыть полноэкранный просмотр с перелистыванием.</p>
       </div>
 
       <div class="grid">
-        <article class="card reveal">
-          <div class="card-img-wrap" onclick="openLightbox(this)">
-            <img src="img/horeca-1.jpg" alt="Сервировочный сет из ясеня с выемкой под соусник и порционными досками">
-            <span class="zoom-hint">Увеличить</span>
+        <article class="card" data-id="board-set">
+          <div class="card-img-wrap">
+            <img src="img/horeca-1.jpg" alt="Сервировочный сет из ясеня с соусником и порционными досками">
+            <span class="zoom-badge">Рассмотреть</span>
           </div>
           <div class="card-body">
-            <span class="card-cat">Сет для подачи</span>
+            <span class="card-cat">Комплексная подача</span>
             <h3 class="card-title">Поднос с соусником и порционные доски</h3>
-            <p class="card-desc">Овальный поднос с прорезными ручками, доска с посадочным местом под керамический рамекин и набор порционных досок на подставке.</p>
+            <p class="card-desc">Овальный поднос с прорезными ручками, доска с выемкой под рамекин и набор порционных досок на подставке.</p>
             <div class="card-footer">
-              <span class="card-price">от 1 400 ₽ / шт.</span>
-              <a href="#order-horeca" class="card-order">Рассчитать партию →</a>
+              <span class="card-price">от 1 450 ₽ / шт.</span>
+              <a href="#price-list" class="card-order">Оптовый прайс →</a>
             </div>
           </div>
         </article>
 
-        <article class="card reveal">
-          <div class="card-img-wrap" onclick="openLightbox(this)">
-            <img src="img/horeca-2.jpg" alt="Коллекция подачи из тонированного ясеня: блюда и доски с кровостоком">
-            <span class="zoom-hint">Увеличить</span>
+        <article class="card" data-id="board-dark">
+          <div class="card-img-wrap">
+            <img src="img/horeca-2.jpg" alt="Коллекция досок из термообработанного ясеня">
+            <span class="zoom-badge">Рассмотреть</span>
           </div>
           <div class="card-body">
             <span class="card-cat">Тёмная серия</span>
             <h3 class="card-title">Коллекция из тонированного ясеня</h3>
             <p class="card-desc">Круглые доски для пиццы и хачапури, прямоугольные доски с глубоким кровостоком и овальное блюдо-лодочка для горячих закусок.</p>
             <div class="card-footer">
-              <span class="card-price">от 1 200 ₽ / шт.</span>
-              <a href="#order-horeca" class="card-order">Рассчитать партию →</a>
+              <span class="card-price">от 1 300 ₽ / шт.</span>
+              <a href="#price-list" class="card-order">Оптовый прайс →</a>
             </div>
           </div>
         </article>
 
-        <article class="card reveal">
-          <div class="card-img-wrap" onclick="openLightbox(this)">
-            <img src="img/horeca-3.jpg" alt="Глубокая круглая тарелка-поднос из массива ясеня с двумя ручками">
-            <span class="zoom-hint">Увеличить</span>
+        <article class="card" data-id="board-round">
+          <div class="card-img-wrap">
+            <img src="img/horeca-3.jpg" alt="Глубокий круглый поднос-тарелка из массива ясеня с ручками">
+            <span class="zoom-badge">Рассмотреть</span>
           </div>
           <div class="card-body">
             <span class="card-cat">Подача на компанию</span>
             <h3 class="card-title">Круглый поднос-тарелка с ручками</h3>
-            <p class="card-desc">Углублённая чаша из цельного массива ясеня с двумя удобными прорезными ручками для эффектной выносной подачи в зал.</p>
+            <p class="card-desc">Углублённая чаша из цельного массива ясеня с двумя эргономичными прорезными ручками для эффектной выносной подачи в зал.</p>
             <div class="card-footer">
-              <span class="card-price">от 1 600 ₽ / шт.</span>
-              <a href="#order-horeca" class="card-order">Рассчитать партию →</a>
+              <span class="card-price">от 1 650 ₽ / шт.</span>
+              <a href="#price-list" class="card-order">Оптовый прайс →</a>
             </div>
           </div>
         </article>
 
-        <article class="card reveal">
-          <div class="card-img-wrap" onclick="openLightbox(this)">
-            <img src="img/horeca-4.jpg" alt="Авторская сервировочная доска с глубокой ЧПУ-резьбой орнамента по периметру">
-            <span class="zoom-hint">Увеличить</span>
+        <article class="card" data-id="board-carved">
+          <div class="card-img-wrap">
+            <img src="img/horeca-4.jpg" alt="Сервировочная доска из ясеня с глубокой ЧПУ-резьбой орнамента">
+            <span class="zoom-badge">Рассмотреть</span>
           </div>
           <div class="card-body">
             <span class="card-cat">Премиум-подача</span>
             <h3 class="card-title">Доска с резным орнаментом по борту</h3>
-            <p class="card-desc">Рельефная фрезеровка по периметру и удобная сквозная ручка. Подходит для ресторанов национальной кухни и VIP-банкетных залов.</p>
+            <p class="card-desc">Рельефная фрезеровка узора по периметру и удобная ручка. Идеально для ресторанов кавказской, кубанской и авторской кухни.</p>
             <div class="card-footer">
-              <span class="card-price">от 2 400 ₽ / шт.</span>
-              <a href="#order-horeca" class="card-order">Рассчитать партию →</a>
+              <span class="card-price">от 2 200 ₽ / шт.</span>
+              <a href="#price-list" class="card-order">Оптовый прайс →</a>
             </div>
           </div>
         </article>
 
-        <article class="card reveal">
-          <div class="card-img-wrap" onclick="openLightbox(this)">
-            <img src="img/horeca-5.jpg" alt="Профессиональная стейк-доска из ясеня с кровостоком и секциями под гарнир и соус">
-            <span class="zoom-hint">Увеличить</span>
+        <article class="card" data-id="board-steak">
+          <div class="card-img-wrap">
+            <img src="img/horeca-5.jpg" alt="Профессиональная стейк-доска Шеф из массива ясеня">
+            <span class="zoom-badge">Рассмотреть</span>
           </div>
           <div class="card-body">
             <span class="card-cat">Хит продаж для стейк-хаусов</span>
             <h3 class="card-title">Профессиональная стейк-доска «Шеф»</h3>
-            <p class="card-desc">Продуманная эргономика: зона нарезки с глубоким кровостоком, две отдельные секции под гарнир и соус, фигурная ручка под хват рукой.</p>
+            <p class="card-desc">Зона нарезки с глубоким кровостоком, две отдельные секции под гарнир и соусник, удобная ручка. Место под логотип ресторана.</p>
             <div class="card-footer">
-              <span class="card-price">от 1 900 ₽ / шт.</span>
-              <a href="#order-horeca" class="card-order">Рассчитать партию →</a>
+              <span class="card-price">от 1 850 ₽ / шт.</span>
+              <a href="#price-list" class="card-order">Оптовый прайс →</a>
             </div>
           </div>
         </article>
       </div>
-    </div>
-  </section>
 
-  <section id="order-horeca">
-    <div class="container reveal">
-      <div class="cta-box">
-        <h3>Заказать тестовый образец или партию для ресторана</h3>
-        <p>Адрес в Краснодаре: <strong>Прикубанский округ, мкр. Московский, ул. им. Котлярова Н.С., 6</strong> (350016). Можем привезти образцы досок из ясеня в ваше заведение для согласования с шеф-поваром.</p>
-        <div class="phones-row">
-          <a href="tel:+79054086759" class="phone-pill">
-            <strong>+7 (905) 408-67-59</strong>
-            <span>Краснодар (местный)</span>
-          </a>
-          <a href="tel:+79271179201" class="phone-pill">
-            <strong>+7 (927) 117-92-01</strong>
-            <span>МегаФон</span>
-          </a>
-          <a href="tel:+79372257478" class="phone-pill">
-            <strong>+7 (937) 225-74-78</strong>
-            <span>МегаФон</span>
-          </a>
+      <div class="price-window" id="price-list">
+        <div class="price-window-head">
+          <div>
+            <h3 style="font-size:1.45rem;margin-bottom:4px;">Прайс-лист и оптовые скидки для HoReCa</h3>
+            <p style="color:var(--muted);font-size:0.92rem;">Изготовим пилотный образец и привезём в ваше заведение в Краснодаре на согласование с шеф-поваром.</p>
+          </div>
+          <div class="discount-badges">
+            <span class="disc-badge">От 10 шт. — скидка 10%</span>
+            <span class="disc-badge">От 30 шт. — скидка 15% + гравировка логотипа</span>
+          </div>
         </div>
-        <a href="https://wa.me/79054086759" target="_blank" rel="noopener" class="btn-primary">Написать в WhatsApp</a>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Наименование изделия (массив ясеня, толщина 20–35 мм)</th>
+              <th>Розница / до 9 шт.</th>
+              <th>От 10 шт. (−10%)</th>
+              <th>От 30 шт. (−15%)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Порционная доска для подачи закусок / бургеров</td>
+              <td class="num">1 200 ₽</td>
+              <td class="num">1 080 ₽</td>
+              <td class="num">1 020 ₽</td>
+            </tr>
+            <tr>
+              <td>Коллекция из тонированного ясеня (блюда, доски с кровостоком)</td>
+              <td class="num">1 300 ₽</td>
+              <td class="num">1 170 ₽</td>
+              <td class="num">1 105 ₽</td>
+            </tr>
+            <tr>
+              <td>Сервировочный сет с выемкой под соусник / поднос</td>
+              <td class="num">1 450 ₽</td>
+              <td class="num">1 305 ₽</td>
+              <td class="num">1 230 ₽</td>
+            </tr>
+            <tr>
+              <td>Круглый глубокий поднос-тарелка с двумя ручками</td>
+              <td class="num">1 650 ₽</td>
+              <td class="num">1 485 ₽</td>
+              <td class="num">1 400 ₽</td>
+            </tr>
+            <tr>
+              <td>Профессиональная стейк-доска «Шеф» с секциями под гарнир и соус</td>
+              <td class="num">1 850 ₽</td>
+              <td class="num">1 665 ₽</td>
+              <td class="num">1 570 ₽</td>
+            </tr>
+            <tr>
+              <td>Авторская сервировочная доска с ЧПУ-резьбой орнамента</td>
+              <td class="num">2 200 ₽</td>
+              <td class="num">1 980 ₽</td>
+              <td class="num">1 870 ₽</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </div>
   </section>
+
+  
+  <section id="contacts" style="background:#131517;">
+    <div class="container">
+      <div class="section-head">
+        <h2>Контакты мастерской DEKOR-KRD</h2>
+        <p>Присылайте чертежи, размеры или фото объекта — рассчитаем стоимость раскроя и изготовления.</p>
+      </div>
+      <div class="contacts-box">
+        <div class="contact-item">
+          <h4>Телефоны для связи</h4>
+          <div class="phone-row">
+            <a href="tel:+79054086759">+7 (905) 408-67-59</a>
+            <span class="phone-note">Местный номер (Краснодар, только звонки)</span>
+          </div>
+          <div class="phone-row">
+            <a href="tel:+79271179201">+7 (927) 117-92-01</a>
+            <span class="phone-note">МегаФон (звонки, WhatsApp, Telegram)</span>
+          </div>
+          <div class="phone-row">
+            <a href="tel:+79372257478">+7 (937) 225-74-78</a>
+            <span class="phone-note">МегаФон (звонки, WhatsApp, Telegram)</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <h4>Мессенджеры и расчёт</h4>
+          <p>Отправьте файл раскроя (DXF/CDR), размеры ниши или запрос на прайс для ресторана:</p>
+          <div class="msg-buttons">
+            <a href="https://wa.me/79271179201" target="_blank" rel="noopener" class="msg-btn">WhatsApp (927)</a>
+            <a href="https://wa.me/79372257478" target="_blank" rel="noopener" class="msg-btn">WhatsApp (937)</a>
+            <a href="https://t.me/+79271179201" target="_blank" rel="noopener" class="msg-btn">Telegram</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <h4>Адрес производства</h4>
+          <p>г. Краснодар, Прикубанский округ, мкр. Московский, ул. им. Котлярова Н.С., 6 (индекс 350016)</p>
+          <p style="color:var(--muted);font-size:0.88rem;">Самовывоз из цеха, доставка по Краснодару и отправка транспортными компаниями по РФ.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer>
   <div class="container">
-    © 2026 DEKOR-KRD (dekor-23.ru) — г. Краснодар, Прикубанский округ, мкр. Московский, ул. им. Котлярова Н.С., 6.
+    © 2026 DEKOR-KRD (dekor-23.ru) — Мастерская архитектурного и интерьерного декора. г. Краснодар, Прикубанский округ, мкр. Московский, ул. им. Котлярова Н.С., 6.
   </div>
 </footer>
 
 
 <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
-  <button class="lightbox-close" aria-label="Закрыть">&times;</button>
-  <div class="lightbox-content">
-    <img id="lightbox-img" src="" alt="">
-    <div class="lightbox-caption" id="lightbox-caption"></div>
+  <div class="lightbox-dialog" onclick="event.stopPropagation()">
+    <button class="lightbox-close" onclick="forceCloseLightbox()" aria-label="Закрыть">&times;</button>
+    <div class="lightbox-stage">
+      <button class="lb-nav lb-prev" onclick="stepLightbox(-1)" aria-label="Предыдущее фото">&#10094;</button>
+      <img id="lightbox-img" src="" alt="">
+      <button class="lb-nav lb-next" onclick="stepLightbox(1)" aria-label="Следующее фото">&#10095;</button>
+    </div>
+    <div class="lightbox-meta">
+      <div>
+        <h3 id="lightbox-title"></h3>
+        <p id="lightbox-desc"></p>
+      </div>
+      <div class="lightbox-price" id="lightbox-price"></div>
+    </div>
   </div>
 </div>
 
 <script>
-  function openLightbox(el) {
-    const img = el.querySelector('img');
-    document.getElementById('lightbox-img').src = img.src;
-    document.getElementById('lightbox-caption').textContent = img.alt;
-    document.getElementById('lightbox').classList.add('open');
-  }
-  function closeLightbox(e) {
-    if (e.target.id === 'lightbox' || e.target.classList.contains('lightbox-close')) {
-      document.getElementById('lightbox').classList.remove('open');
-    }
-  }
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') document.getElementById('lightbox').classList.remove('open');
-  });
+  let galleryCards = [];
+  let currentIndex = 0;
 
-  // Плавное появление элементов при скролле
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-        observer.unobserve(entry.target);
+  function initGallery() {
+    galleryCards = Array.from(document.querySelectorAll('.card[data-id]'));
+    galleryCards.forEach((card, idx) => {
+      const wrap = card.querySelector('.card-img-wrap');
+      if (wrap) {
+        wrap.addEventListener('click', () => openLightboxByIndex(idx));
       }
     });
-  }, { threshold: 0.12 });
 
-  document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+    const params = new URLSearchParams(window.location.search);
+    const openId = params.get('open');
+    if (openId) {
+      const targetIdx = galleryCards.findIndex(c => c.dataset.id === openId);
+      if (targetIdx !== -1) {
+        const targetCard = galleryCards[targetIdx];
+        targetCard.classList.add('highlight-target');
+        targetCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        setTimeout(() => openLightboxByIndex(targetIdx), 350);
+      }
+    }
+
+    if (window.location.hash) {
+      const el = document.querySelector(window.location.hash);
+      if (el) {
+        el.classList.add('highlight-target');
+        setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: 'start' }), 200);
+      }
+    }
+  }
+
+  function openLightboxByIndex(idx) {
+    if (!galleryCards.length) return;
+    currentIndex = (idx + galleryCards.length) % galleryCards.length;
+    const card = galleryCards[currentIndex];
+    const img = card.querySelector('img');
+    const title = card.querySelector('.card-title')?.textContent || '';
+    const desc = card.querySelector('.card-desc')?.textContent || '';
+    const price = card.querySelector('.card-price')?.textContent || '';
+
+    const lbImg = document.getElementById('lightbox-img');
+    lbImg.style.opacity = '0.2';
+    setTimeout(() => {
+      lbImg.src = img.src;
+      lbImg.alt = title;
+      lbImg.style.opacity = '1';
+    }, 100);
+
+    document.getElementById('lightbox-title').textContent = title;
+    document.getElementById('lightbox-desc').textContent = desc;
+    document.getElementById('lightbox-price').textContent = price;
+    document.getElementById('lightbox').classList.add('open');
+  }
+
+  function stepLightbox(dir) {
+    openLightboxByIndex(currentIndex + dir);
+  }
+
+  function closeLightbox(e) {
+    if (e.target.id === 'lightbox') forceCloseLightbox();
+  }
+
+  function forceCloseLightbox() {
+    document.getElementById('lightbox').classList.remove('open');
+  }
+
+  document.addEventListener('keydown', (e) => {
+    const lb = document.getElementById('lightbox');
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') forceCloseLightbox();
+    if (e.key === 'ArrowRight') stepLightbox(1);
+    if (e.key === 'ArrowLeft') stepLightbox(-1);
+  });
+
+  window.addEventListener('DOMContentLoaded', initGallery);
 </script>
 
 </body>
