@@ -282,7 +282,7 @@
       background: rgba(14, 16, 19, 0.96);
     }
 
-    /* Индивидуальное модальное окно просмотра конкретного изделия */
+    /* Индивидуальное модальное окно одного изделия */
     .modal-backdrop {
       position: fixed; inset: 0; background: rgba(8, 10, 12, 0.9);
       backdrop-filter: blur(6px);
@@ -388,6 +388,7 @@
       </div>
 
       <div class="grid">
+        <!-- Карточка 1: Тригональные и полигональные 3D-кассеты -->
         <article class="card" id="facade-trigonal">
           <div class="card-img-wrap" onclick="openItemModal(this.closest('.card'))">
             <img src="images/poligon-1.jpg" alt="Тригональные и полигональные 3D-фасадные кассеты из АКП">
@@ -404,25 +405,10 @@
           </div>
         </article>
 
-        <article class="card" id="facade-object">
-          <div class="card-img-wrap" onclick="openItemModal(this.closest('.card'))">
-            <img src="images/5.jpg" onerror="this.onerror=null;this.src='images/1.jpg';" alt="Выполненный объект — облицовка фасада здания кассетами АКП">
-            <span class="zoom-badge">Открыть изделие</span>
-          </div>
-          <div class="card-body">
-            <span class="card-cat">Реализованный объект</span>
-            <h3 class="card-title">Облицовка фасадов зданий кассетами АКП</h3>
-            <p class="card-desc">Выполненный объект под ключ: проектирование, изготовление кассет, облицовка входной группы и монтаж с точной подгонкой стыков. Каждый проект просчитывается индивидуально.</p>
-            <div class="card-footer">
-              <span class="card-price">от 12 000 ₽ / м²</span>
-              <button type="button" class="card-btn" onclick="openItemModal(this.closest('.card'))">Подробнее →</button>
-            </div>
-          </div>
-        </article>
-
+        <!-- Карточка 2: ЧПУ-раскрой и V-пазовка АКП (перенесена с 3-й позиции на 2-ю) -->
         <article class="card" id="facade-cut">
           <div class="card-img-wrap" onclick="openItemModal(this.closest('.card'))">
-            <img src="images/2.jpg" onerror="this.onerror=null;this.src='images/3.jpg';" alt="ЧПУ-раскрой и V-пазовка композитных панелей АКП на станке">
+            <img src="images/2.jpg" onerror="this.onerror=null;this.src='images/poligon-2.jpg';" alt="ЧПУ-раскрой и V-пазовка композитных панелей АКП на станке">
             <span class="zoom-badge">Открыть изделие</span>
           </div>
           <div class="card-body">
@@ -431,6 +417,23 @@
             <p class="card-desc">Фрезеровка и пазовка алюминиевых композитных панелей по вашим файлам DXF/CDR по единой ставке за погонный метр реза — вне зависимости от сложности контура.</p>
             <div class="card-footer">
               <span class="card-price">45 – 50 ₽ / пог. м</span>
+              <button type="button" class="card-btn" onclick="openItemModal(this.closest('.card'))">Подробнее →</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Карточка 3: Архитектурные фасады и панели со световым оформлением -->
+        <article class="card" id="facade-light">
+          <div class="card-img-wrap" onclick="openItemModal(this.closest('.card'))">
+            <img src="images/7.jpg" onerror="this.onerror=null;this.src='images/8.jpg';" alt="Архитектурные перфорированные фасады и кассеты со световым оформлением">
+            <span class="zoom-badge">Открыть изделие</span>
+          </div>
+          <div class="card-body">
+            <span class="card-cat">Световое оформление • Под ключ</span>
+            <h3 class="card-title">Архитектурные фасады и панели с подсветкой</h3>
+            <p class="card-desc">Изготовление и монтаж объёмных кассетных фасадов, входных групп и перфорированных экранов с яркой архитектурной LED-подсветкой. Каждый проект просчитывается индивидуально.</p>
+            <div class="card-footer">
+              <span class="card-price">от 12 000 ₽ / м²</span>
               <button type="button" class="card-btn" onclick="openItemModal(this.closest('.card'))">Подробнее →</button>
             </div>
           </div>
