@@ -34,7 +34,7 @@
     a { color: inherit; text-decoration: none; }
     .container { max-width: 1220px; margin: 0 auto; padding: 0 20px; position: relative; z-index: 2; }
 
-    /* Единый благородный антрацитовый фон с хаотичной ломаной полигональной 3D-геометрией (Voronoi / асимметричные грани) и деликатным бирюзовым свечением швов */
+    /* Единый благородный антрацитовый фон с хаотичной ломаной полигональной 3D-геометрией */
     .bg-mesh {
       position: fixed;
       inset: 0;
@@ -214,6 +214,7 @@
       padding-top: 14px; border-top: 1px solid rgba(255, 255, 255, 0.07);
     }
     .card-price { font-weight: 700; color: var(--gold-light); font-size: 1rem; }
+    .card-price.indiv { color: var(--turq); font-size: 0.92rem; }
     .card-btn {
       color: var(--turq); font-weight: 600; font-size: 0.88rem;
       cursor: pointer; background: none; border: none; font-family: inherit;
@@ -405,13 +406,13 @@
 
         <article class="card" id="facade-object">
           <div class="card-img-wrap" onclick="openItemModal(this.closest('.card'))">
-            <img src="images/poligon-4.jpg" onerror="this.onerror=null;this.src='images/5.jpg';" alt="Готовый фасад и входная группа из объёмных кассет АКП">
+            <img src="images/5.jpg" onerror="this.onerror=null;this.src='images/1.jpg';" alt="Выполненный объект — облицовка фасада здания кассетами АКП">
             <span class="zoom-badge">Открыть изделие</span>
           </div>
           <div class="card-body">
-            <span class="card-cat">Архитектурные решения</span>
-            <h3 class="card-title">Облицовка фасадов и входных групп кассетами АКП</h3>
-            <p class="card-desc">Изготовление и монтаж объёмных кассетных фасадов со сложными углами стыковки. Точная стоимость определяется после изучения чертежей и технического задания.</p>
+            <span class="card-cat">Реализованный объект</span>
+            <h3 class="card-title">Облицовка фасадов зданий кассетами АКП</h3>
+            <p class="card-desc">Выполненный объект под ключ: проектирование, изготовление кассет, облицовка входной группы и монтаж с точной подгонкой стыков. Каждый проект просчитывается индивидуально.</p>
             <div class="card-footer">
               <span class="card-price">от 12 000 ₽ / м²</span>
               <button type="button" class="card-btn" onclick="openItemModal(this.closest('.card'))">Подробнее →</button>
@@ -421,7 +422,7 @@
 
         <article class="card" id="facade-cut">
           <div class="card-img-wrap" onclick="openItemModal(this.closest('.card'))">
-            <img src="images/poligon-2.jpg" alt="ЧПУ-раскрой и V-пазовка композитных панелей АКП по чертежам">
+            <img src="images/2.jpg" onerror="this.onerror=null;this.src='images/3.jpg';" alt="ЧПУ-раскрой и V-пазовка композитных панелей АКП на станке">
             <span class="zoom-badge">Открыть изделие</span>
           </div>
           <div class="card-body">
@@ -542,15 +543,15 @@
 
         <article class="card" id="decor-tantra">
           <div class="card-img-wrap" onclick="openItemModal(this.closest('.card'))">
-            <img src="images/tantra-1.jpg" alt="Анатомическое кресло-кушетка Тантра на заказ">
+            <img src="images/tantra-1.jpg" alt="Анатомическое кресло-кушетка Тантра с контрастной красной окантовкой">
             <span class="zoom-badge">Открыть изделие</span>
           </div>
           <div class="card-body">
             <span class="card-cat gold">Дизайнерская мебель • Под заказ</span>
-            <h3 class="card-title">Анатомическое кресло-кушетка «Тантра»</h3>
-            <p class="card-desc">Усиленный ЧПУ-каркас с выверенной эргономикой. Изготавливается индивидуально под заказчика с выбором материала обивки, цвета и декоративной отделки.</p>
+            <h3 class="card-title">Анатомическое кресло-кушетка «Тантра» (контрастный кант)</h3>
+            <p class="card-desc">Усиленный ЧПУ-каркас сложной геометрии с контрастной окантовкой и премиальной обивкой. Изготавливается строго под конкретного заказчика с индивидуальным расчётом стоимости под размеры и материалы.</p>
             <div class="card-footer">
-              <span class="card-price">от 28 000 ₽</span>
+              <span class="card-price indiv">Индивидуальный расчёт</span>
               <button type="button" class="card-btn" onclick="openItemModal(this.closest('.card'))">Подробнее →</button>
             </div>
           </div>
@@ -558,15 +559,15 @@
 
         <article class="card" id="decor-tantra-2">
           <div class="card-img-wrap" onclick="openItemModal(this.closest('.card'))">
-            <img src="images/tantra-2.jpg" alt="Кресло-кушетка Тантра в индивидуальной обивке">
+            <img src="images/tantra-2.jpg" alt="Кресло-кушетка Тантра в классической отделке">
             <span class="zoom-badge">Открыть изделие</span>
           </div>
           <div class="card-body">
-            <span class="card-cat gold">Дизайнерская мебель • Вариант исполнения</span>
-            <h3 class="card-title">Кушетка «Тантра» (индивидуальная отделка)</h3>
-            <p class="card-desc">Исполнение под конкретный интерьер спальни или лаунж-зоны. Возможность адаптации размеров и комбинирования фактур по вашему пожеланию.</p>
+            <span class="card-cat gold">Дизайнерская мебель • Под заказ</span>
+            <h3 class="card-title">Кушетка «Тантра» (индивидуальное исполнение)</h3>
+            <p class="card-desc">Адаптация размеров, жёсткости наполнителя и фактуры обивки под интерьер спальни или лаунж-зоны. Расчёт выполняется индивидуально по техническому заданию заказчика.</p>
             <div class="card-footer">
-              <span class="card-price">от 28 000 ₽</span>
+              <span class="card-price indiv">Индивидуальный расчёт</span>
               <button type="button" class="card-btn" onclick="openItemModal(this.closest('.card'))">Подробнее →</button>
             </div>
           </div>
@@ -707,6 +708,22 @@
             </div>
           </div>
         </article>
+
+        <article class="card" id="board-rotary">
+          <div class="card-img-wrap" onclick="openItemModal(this.closest('.card'))">
+            <img src="images/horeca-4.jpg" alt="Поворотные менажницы и многопредметные сеты из массива ясеня">
+            <span class="zoom-badge">Открыть изделие</span>
+          </div>
+          <div class="card-body">
+            <span class="card-cat gold">Сложная механика • Под заказ</span>
+            <h3 class="card-title">Поворотные менажницы и многопредметные сеты из ясеня</h3>
+            <p class="card-desc">Многосоставной сервировочный комплекс из массива ясеня с поворотным механизмом, отдельными чашами-менажницами и длинным основанием. Изготавливается индивидуально под конкретного заказчика, расчёт стоимости производится отдельно по техническому заданию.</p>
+            <div class="card-footer">
+              <span class="card-price indiv">Индивидуальный расчёт</span>
+              <button type="button" class="card-btn" onclick="openItemModal(this.closest('.card'))">Подробнее →</button>
+            </div>
+          </div>
+        </article>
       </div>
 
       <div style="margin-top: 28px; text-align: center;">
@@ -721,7 +738,7 @@
       <div class="notice-card">
         <h3>Порядок расчёта стоимости и индивидуального изготовления</h3>
         <p>1. <strong>Временная актуальность цен:</strong> все цены на сайте носят ориентировочный характер и не являются публичной офертой. В связи с изменением закупочной стоимости сырья и комплектующих актуальная цена уточняется при обращении на дату согласования заказа.</p>
-        <p>2. <strong>Индивидуальный проект:</strong> по фасадным работам каждый объект рассчитывается отдельно — отправьте нам проект или чертежи, и мы зафиксируем точную и неизменную стоимость изготовления.</p>
+        <p>2. <strong>Индивидуальный проект:</strong> по фасадным работам, дизайнерской мебели и сложным многосоставным изделиям каждый объект рассчитывается отдельно — отправьте нам проект, размеры или пожелания, и мы зафиксируем точную и неизменную стоимость изготовления.</p>
       </div>
 
       <div class="contacts-grid">
@@ -783,7 +800,7 @@
         <h3 class="modal-title" id="modal-title"></h3>
         <p class="modal-desc" id="modal-desc"></p>
         <div class="modal-note">
-          Изготавливается индивидуально под заказ (размеры, конфигурация и брендирование согласовываются с вами). Указанная цена является ориентировочной и уточняется при обращении.
+          Изготавливается индивидуально под заказ (размеры, конфигурация и брендирование согласовываются с вами). Указанная стоимость носит ориентировочный характер или рассчитывается индивидуально при обращении.
         </div>
       </div>
       <div>
