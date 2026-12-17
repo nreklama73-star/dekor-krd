@@ -4,374 +4,341 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DEKOR-KRD — Мастерская архитектурного и интерьерного декора в Краснодаре</title>
-  <meta name="description" content="DEKOR-KRD — мастерская архитектурного и интерьерного декора в Краснодаре: тригональные 3D-фасадные кассеты от 12 000 ₽/м², ЧПУ-фрезеровка АКП 45–50 ₽/пог. м, светильники, часы и посуда из ясеня.">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23f5d77f'/%3E%3Cstop offset='50%25' stop-color='%23d4af37'/%3E%3Cstop offset='100%25' stop-color='%23997315'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%2316181a' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia, serif' font-weight='bold' font-size='28' fill='url(%23g)'%3EDK%3C/text%3E%3C/svg%3E">
+  <meta name="description" content="DEKOR-KRD (Краснодар): ЧПУ-раскрой композита АКП, полигональные 3D-фасадные кассеты, авторские светильники и часы из акрилового камня, дизайнерская мебель, подарки из латуни и посуда из массива ясеня для HoReCa под заказ.">
+  <!-- Золотой фавикон DK -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23f5d77f'/%3E%3Cstop offset='50%25' stop-color='%23d4af37'/%3E%3Cstop offset='100%25' stop-color='%23997315'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%23141618' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia, serif' font-weight='bold' font-size='28' fill='url(%23g)'%3EDK%3C/text%3E%3C/svg%3E">
   <style>
     :root {
-      --bg-anthracite: #141618;
-      --surface: #1c1f22;
-      --teal: #1ecad3;
-      --teal-glow: rgba(30, 202, 211, 0.32);
+      --bg-dark: #141618;
+      --surface: #1b1e21;
+      --surface-card: #1f2327;
+      --turq: #1ecad3;
+      --turq-glow: rgba(30, 202, 211, 0.28);
       --gold: #d4af37;
-      --text: #f4f2ee;
-      --muted: #a6acb3;
-      --border: rgba(30, 202, 211, 0.24);
+      --gold-light: #f0d377;
+      --text: #f3f4f6;
+      --muted: #a3aab2;
+      --border: rgba(30, 202, 211, 0.22);
+      --border-subtle: rgba(255, 255, 255, 0.08);
     }
+
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
-      background-color: var(--bg-anthracite);
+      background-color: var(--bg-dark);
       color: var(--text);
       line-height: 1.6;
       overflow-x: hidden;
     }
     a { color: inherit; text-decoration: none; }
-    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; position: relative; z-index: 2; }
+    .container { max-width: 1220px; margin: 0 auto; padding: 0 20px; }
 
     /* Шапка */
     header {
       position: sticky; top: 0; z-index: 100;
-      background: rgba(18, 20, 22, 0.96);
+      background: rgba(20, 22, 24, 0.94);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
     }
     .nav {
       display: flex; align-items: center; justify-content: space-between;
-      min-height: 76px; padding: 10px 0; gap: 16px;
+      min-height: 76px; gap: 16px; padding: 10px 0;
     }
-    .logo { display: flex; align-items: center; gap: 12px; }
+    .logo {
+      display: flex; align-items: center; gap: 12px;
+    }
     .logo-badge {
       width: 42px; height: 42px; border-radius: 10px;
       border: 1.5px solid var(--gold);
       display: grid; place-items: center;
       font-family: Georgia, serif; color: var(--gold); font-size: 1.05rem; font-weight: 700;
-      background: linear-gradient(145deg, #24272b, #121416);
+      background: linear-gradient(145deg, #232629, #121416);
       flex-shrink: 0;
     }
-    .logo-text strong { display: block; font-size: 1.1rem; letter-spacing: 1.4px; color: var(--text); }
-    .logo-text span { display: block; font-size: 0.76rem; color: var(--teal); letter-spacing: 0.3px; }
-    .nav-links { display: flex; align-items: center; gap: 16px; font-size: 0.92rem; flex-wrap: wrap; }
-    .nav-links a { transition: color 0.2s; }
-    .nav-links a:hover { color: var(--teal); }
-    .nav-pill {
-      padding: 8px 14px; border-radius: 8px;
-      border: 1px solid var(--teal); color: var(--teal); font-weight: 600;
-      transition: all 0.25s ease;
+    .logo-text strong {
+      display: block; font-size: 1.1rem; letter-spacing: 1.4px; color: var(--text);
     }
-    .nav-pill:hover { background: var(--teal); color: #111315; }
+    .logo-text span {
+      display: block; font-size: 0.76rem; color: var(--turq); letter-spacing: 0.3px;
+    }
+    .nav-links { display: flex; align-items: center; gap: 18px; font-size: 0.9rem; flex-wrap: wrap; }
+    .nav-links a { transition: color 0.2s; color: var(--muted); }
+    .nav-links a:hover { color: var(--turq); }
+    .nav-horeca {
+      padding: 8px 14px; border-radius: 8px;
+      border: 1px solid var(--gold); color: var(--gold) !important; font-weight: 600;
+      transition: 0.25s;
+    }
+    .nav-horeca:hover { background: var(--gold); color: #141618 !important; }
 
-    /* Мелкоячеистый полигональный 3D-фон с бирюзовой подсветкой швов и затемнением центра */
+    /* Полигональный 3D-фон с бирюзовой подсветкой граней и чистой центральной зоной под текстом */
     .poly-zone {
       position: relative;
-      background: #131517;
-      overflow: hidden;
+      background-color: #131517;
+      background-image:
+        radial-gradient(ellipse 68% 58% at 50% 42%, rgba(19, 21, 23, 0.93) 0%, rgba(19, 21, 23, 0.72) 60%, rgba(19, 21, 23, 0.25) 100%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='226' viewBox='0 0 260 226'%3E%3Cdefs%3E%3ClinearGradient id='seam' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%231ecad3' stop-opacity='0.35'/%3E%3Cstop offset='50%25' stop-color='%23128990' stop-opacity='0.14'/%3E%3Cstop offset='100%25' stop-color='%231ecad3' stop-opacity='0.32'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg stroke='url(%23seam)' stroke-width='1.1'%3E%3Cpolygon points='0,0 130,0 65,113' fill='%23181b1e'/%3E%3Cpolygon points='130,0 260,0 195,113' fill='%2315181b'/%3E%3Cpolygon points='130,0 195,113 65,113' fill='%231b1f23'/%3E%3Cpolygon points='0,0 65,113 0,226' fill='%2316191c'/%3E%3Cpolygon points='260,0 260,226 195,113' fill='%23191c20'/%3E%3Cpolygon points='65,113 195,113 130,226' fill='%23171a1d'/%3E%3Cpolygon points='65,113 130,226 0,226' fill='%231c2024'/%3E%3Cpolygon points='195,113 260,226 130,226' fill='%2315171a'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: cover, 260px 226px;
       border-bottom: 1px solid var(--border);
     }
-    .poly-bg-svg {
-      position: absolute; inset: 0; width: 100%; height: 100%;
-      pointer-events: none; z-index: 1;
-      opacity: 0.65;
-    }
-    .poly-zone::after {
-      content: "";
-      position: absolute; inset: 0; z-index: 1; pointer-events: none;
-      background: radial-gradient(ellipse 68% 65% at 50% 35%, rgba(19, 21, 23, 0.93) 0%, rgba(19, 21, 23, 0.48) 75%, rgba(19, 21, 23, 0.22) 100%);
-    }
-    @keyframes seamPulse {
-      0%, 100% { stroke-opacity: 0.22; }
-      50% { stroke-opacity: 0.72; }
-    }
-    @keyframes seamPulseAlt {
-      0%, 100% { stroke-opacity: 0.65; }
-      50% { stroke-opacity: 0.18; }
-    }
-    .seam-1 { animation: seamPulse 6s ease-in-out infinite; }
-    .seam-2 { animation: seamPulseAlt 7.5s ease-in-out infinite; }
 
-    /* Подложка под текстовые блоки */
-    .text-shield {
-      background: rgba(20, 22, 25, 0.94);
-      backdrop-filter: blur(10px);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 18px;
-      padding: 34px 36px;
-      box-shadow: 0 18px 44px rgba(0, 0, 0, 0.55);
-    }
-    .section-head-box {
-      background: rgba(20, 22, 25, 0.94);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 14px;
-      padding: 22px 26px;
-      margin-bottom: 30px;
-      display: inline-block;
-      max-width: 100%;
-    }
-    .section-head-box h2 { font-size: clamp(1.5rem, 2.8vw, 2.1rem); margin-bottom: 8px; }
-    .section-head-box p { color: var(--muted); max-width: 780px; }
-
-    /* Фон текстуры тёмного термоясеня */
-    .thermowood-zone {
+    /* Текстура тёмного термоясеня для интерьерного декора, мебели и HoReCa */
+    .ash-zone {
       position: relative;
-      background-color: #191310;
+      background-color: #191512;
       background-image:
-        radial-gradient(ellipse at 15% 10%, rgba(30, 202, 211, 0.05), transparent 50%),
-        repeating-linear-gradient(
-          92deg,
-          rgba(38, 26, 20, 0.52) 0px,
-          rgba(24, 17, 13, 0.85) 14px,
-          rgba(46, 31, 23, 0.42) 28px,
-          rgba(20, 14, 11, 0.9) 46px
-        ),
-        repeating-linear-gradient(
-          180deg,
-          rgba(255, 255, 255, 0.014) 0px,
-          rgba(0, 0, 0, 0.18) 3px,
-          transparent 7px
-        );
-      border-bottom: 1px solid rgba(255,255,255,0.06);
+        linear-gradient(180deg, rgba(22, 18, 15, 0.92), rgba(26, 21, 18, 0.95)),
+        repeating-linear-gradient(90deg, rgba(44, 34, 27, 0.35) 0px, rgba(44, 34, 27, 0.35) 2px, transparent 2px, transparent 14px),
+        repeating-linear-gradient(0deg, rgba(16, 13, 11, 0.5) 0px, rgba(16, 13, 11, 0.5) 1px, transparent 1px, transparent 6px);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.18);
     }
 
     /* Первый экран */
-    .hero { padding: 56px 0 40px; }
+    .hero { padding: 64px 0 56px; }
+    .hero-glass {
+      background: rgba(20, 22, 25, 0.88);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 38px 40px;
+      max-width: 920px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+    }
     .hero-tag {
-      display: inline-flex; align-items: center; gap: 8px;
-      padding: 6px 14px; border-radius: 20px;
-      background: rgba(30, 202, 211, 0.12); color: var(--teal);
-      font-size: 0.84rem; margin-bottom: 18px; border: 1px solid var(--border);
+      display: inline-block; padding: 5px 14px; border-radius: 20px;
+      background: rgba(30, 202, 211, 0.12); color: var(--turq);
+      font-size: 0.84rem; margin-bottom: 16px; border: 1px solid var(--border);
+      font-weight: 500;
     }
     .hero h1 {
-      font-size: clamp(1.85rem, 3.6vw, 2.95rem); line-height: 1.18;
-      max-width: 860px; margin-bottom: 16px; font-weight: 700;
+      font-size: clamp(1.85rem, 3.6vw, 2.85rem); line-height: 1.2;
+      margin-bottom: 16px; font-weight: 700;
     }
-    .hero h1 span { color: var(--teal); }
+    .hero h1 span { color: var(--turq); }
     .hero p {
-      color: #d0d5db; font-size: 1.05rem; max-width: 780px; margin-bottom: 26px;
+      color: #cfd5dc; font-size: 1.05rem; max-width: 780px; margin-bottom: 26px;
     }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
     .btn-primary {
-      background: linear-gradient(135deg, #2be0e9, #159da5);
-      color: #0e1113; font-weight: 700; padding: 12px 22px; border-radius: 10px;
-      transition: transform 0.25s ease, box-shadow 0.25s ease; display: inline-block;
+      background: linear-gradient(135deg, #27dde6, #16a8b0);
+      color: #0d1113; font-weight: 700; padding: 13px 24px; border-radius: 10px;
+      transition: transform 0.2s, box-shadow 0.2s; display: inline-block;
     }
-    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 26px var(--teal-glow); }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 24px var(--turq-glow); }
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      color: #141312; font-weight: 700; padding: 13px 24px; border-radius: 10px;
+      transition: transform 0.2s, box-shadow 0.2s; display: inline-block;
+    }
+    .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(212, 175, 55, 0.28); }
     .btn-outline {
-      border: 1px solid rgba(255, 255, 255, 0.22); background: rgba(25, 28, 31, 0.92);
-      color: var(--text); font-weight: 600; padding: 12px 20px; border-radius: 10px;
-      transition: all 0.25s ease; display: inline-block;
+      border: 1px solid var(--border); background: rgba(27, 30, 33, 0.9);
+      color: var(--text); font-weight: 600; padding: 13px 22px; border-radius: 10px;
+      transition: 0.2s; display: inline-block;
     }
-    .btn-outline:hover { border-color: var(--teal); color: var(--teal); }
+    .btn-outline:hover { border-color: var(--turq); color: var(--turq); }
 
-    section { padding: 54px 0; }
+    /* Секции и чистые плашки заголовков */
+    section { padding: 62px 0; }
+    .section-head {
+      background: rgba(20, 22, 25, 0.88);
+      border: 1px solid var(--border-subtle);
+      border-left: 3px solid var(--turq);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 30px;
+    }
+    .section-head.gold-accent { border-left-color: var(--gold); }
+    .section-head h2 { font-size: clamp(1.45rem, 2.8vw, 2rem); margin-bottom: 6px; }
+    .section-head p { color: var(--muted); font-size: 0.97rem; max-width: 820px; }
 
-    /* Карточки */
+    /* Плашка индивидуального производства */
+    .custom-banner {
+      background: rgba(30, 202, 211, 0.08);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 28px;
+      display: flex; align-items: flex-start; gap: 14px;
+      font-size: 0.94rem; color: #dce2e8;
+    }
+    .custom-banner strong { color: var(--turq); }
+
+    /* Сетка карточек и живая анимация фотографий */
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
       gap: 24px;
     }
     .card {
-      background: rgba(22, 24, 27, 0.96);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      border-radius: 16px; overflow: hidden;
-      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.35s ease;
+      background: var(--surface-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px; overflow: hidden;
+      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
       display: flex; flex-direction: column;
-      position: relative;
-    }
-    .thermowood-zone .card {
-      background: rgba(26, 20, 17, 0.95);
-      border-color: rgba(212, 175, 55, 0.2);
     }
     .card:hover {
-      transform: translateY(-6px);
-      border-color: var(--teal);
-      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.6), 0 0 20px rgba(30, 202, 211, 0.18);
+      transform: translateY(-5px);
+      border-color: var(--turq);
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.5), 0 0 18px rgba(30, 202, 211, 0.14);
     }
-    .highlight-target {
-      border-color: var(--teal) !important;
-      box-shadow: 0 0 0 2px var(--teal), 0 0 34px var(--teal-glow) !important;
-    }
-
     .card-img-wrap {
       position: relative; aspect-ratio: 4 / 3; overflow: hidden;
-      background: #0e1012; cursor: zoom-in;
+      background: #101214; cursor: pointer;
     }
     .card-img-wrap::after {
-      content: "";
-      position: absolute; top: 0; left: -120%; width: 70%; height: 100%;
-      background: linear-gradient(115deg, transparent 20%, rgba(255, 255, 255, 0.24) 50%, transparent 80%);
-      transform: skewX(-20deg);
+      content: ""; position: absolute; top: 0; left: -85%;
+      width: 55%; height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.16), transparent);
+      transform: skewX(-22deg);
       transition: left 0.65s ease;
       pointer-events: none;
     }
-    .card-img-wrap:hover::after,
-    .card-img-wrap:active::after {
-      left: 160%;
-    }
+    .card:hover .card-img-wrap::after { left: 135%; }
     .card-img-wrap img {
       width: 100%; height: 100%; object-fit: cover;
-      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), filter 0.4s ease;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
     }
-    .card-img-wrap:hover img {
-      transform: scale(1.06);
-      filter: brightness(1.06);
-    }
+    .card:hover .card-img-wrap img { transform: scale(1.06); }
     .zoom-badge {
       position: absolute; right: 12px; bottom: 12px;
-      background: rgba(15, 18, 20, 0.88); color: var(--teal);
+      background: rgba(16, 18, 20, 0.85); color: var(--turq);
       font-size: 0.78rem; font-weight: 600; padding: 5px 11px; border-radius: 7px;
       border: 1px solid var(--border); pointer-events: none;
       transition: background 0.25s, color 0.25s;
     }
-    .card-img-wrap:hover .zoom-badge {
-      background: var(--teal); color: #0e1113;
-    }
+    .card:hover .zoom-badge { background: var(--turq); color: #0e1113; }
 
     .card-body { padding: 20px; flex: 1; display: flex; flex-direction: column; }
-    .card-cat { font-size: 0.76rem; color: var(--teal); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; font-weight: 600; }
-    .card-title { font-size: 1.12rem; font-weight: 600; margin-bottom: 8px; }
+    .card-cat { font-size: 0.76rem; color: var(--turq); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; font-weight: 600; }
+    .card-cat.gold { color: var(--gold); }
+    .card-title { font-size: 1.12rem; font-weight: 600; margin-bottom: 8px; line-height: 1.35; }
     .card-desc { color: var(--muted); font-size: 0.91rem; margin-bottom: 16px; flex: 1; }
     .card-footer {
-      display: flex; align-items: center; justify-content: space-between;
-      padding-top: 14px; border-top: 1px solid rgba(255,255,255,0.08); gap: 10px;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding-top: 14px; border-top: 1px solid rgba(255, 255, 255, 0.07);
     }
-    .card-price { font-size: 1.05rem; font-weight: 700; color: var(--gold); }
-    .card-order { color: var(--teal); font-weight: 600; font-size: 0.88rem; }
-    .card-order:hover { text-decoration: underline; }
+    .card-price { font-weight: 700; color: var(--gold-light); font-size: 1rem; }
+    .card-btn {
+      color: var(--turq); font-weight: 600; font-size: 0.88rem;
+      cursor: pointer; background: none; border: none; font-family: inherit;
+    }
+    .card-btn:hover { text-decoration: underline; }
 
-    /* Таблицы прайсов */
-    .price-panel {
-      background: rgba(19, 21, 24, 0.96);
+    /* Таблица прайс-листа ЧПУ */
+    .price-box {
+      margin-top: 36px;
+      background: rgba(20, 22, 25, 0.94);
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 28px;
-      margin-top: 34px;
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
-      transition: box-shadow 0.35s ease, border-color 0.35s ease;
+      overflow-x: auto;
     }
-    .price-panel-gold { border-color: rgba(212, 175, 55, 0.45); }
-    .price-panel-head {
-      display: flex; flex-wrap: wrap; justify-content: space-between;
-      align-items: center; gap: 14px; margin-bottom: 18px;
-      padding-bottom: 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    .price-box h3 { font-size: 1.35rem; margin-bottom: 6px; }
+    .price-box .sub { color: var(--muted); font-size: 0.92rem; margin-bottom: 18px; }
+    table { width: 100%; border-collapse: collapse; min-width: 620px; }
+    th, td { padding: 13px 14px; text-align: left; border-bottom: 1px solid rgba(255, 255, 255, 0.07); font-size: 0.93rem; }
+    th { color: var(--turq); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.8px; }
+    td strong { color: var(--gold-light); }
+    .price-note {
+      margin-top: 16px; font-size: 0.86rem; color: var(--muted);
+      background: rgba(255, 255, 255, 0.03); padding: 12px 16px; border-radius: 8px;
+      border-left: 3px solid var(--gold);
     }
-    .price-panel-head h3 { font-size: 1.35rem; margin-bottom: 4px; }
-    .price-panel-head p { color: var(--muted); font-size: 0.91rem; max-width: 720px; }
-    .discount-badges { display: flex; flex-wrap: wrap; gap: 8px; }
-    .disc-badge {
-      padding: 6px 12px; border-radius: 8px; font-size: 0.82rem; font-weight: 600;
-      background: rgba(30, 202, 211, 0.12); color: var(--teal); border: 1px solid var(--border);
-    }
-    table { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.93rem; }
-    th, td { padding: 13px 12px; border-bottom: 1px solid rgba(255, 255, 255, 0.07); }
-    th { color: var(--teal); font-weight: 600; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.5px; }
-    td.num { font-weight: 700; color: var(--gold); white-space: nowrap; }
-    td.sub { color: var(--muted); font-size: 0.86rem; }
 
-    /* Важное уведомление об актуальности цен и расчёте по проекту */
-    .price-disclaimer {
-      margin-top: 24px;
-      background: rgba(212, 175, 55, 0.08);
+    /* Информационный блок об условиях расчёта и контакты */
+    .notice-card {
+      background: rgba(27, 30, 33, 0.92);
       border: 1px solid rgba(212, 175, 55, 0.35);
-      border-left: 4px solid var(--gold);
-      border-radius: 12px;
-      padding: 18px 22px;
-      color: #e6e2da;
-      font-size: 0.92rem;
-      line-height: 1.55;
+      border-radius: 14px;
+      padding: 24px 28px;
+      margin-bottom: 32px;
     }
-    .price-disclaimer strong { color: var(--gold); display: block; margin-bottom: 4px; font-size: 0.96rem; }
-    .price-disclaimer-inline {
-      margin-top: 16px;
-      padding-top: 14px;
-      border-top: 1px dashed rgba(212, 175, 55, 0.3);
-      color: var(--muted);
-      font-size: 0.86rem;
-    }
-    .price-disclaimer-inline span { color: var(--gold); font-weight: 600; }
+    .notice-card h3 { color: var(--gold-light); font-size: 1.15rem; margin-bottom: 10px; }
+    .notice-card p { color: #d5dce3; font-size: 0.94rem; margin-bottom: 8px; }
+    .notice-card p:last-child { margin-bottom: 0; }
 
-    /* Контакты */
-    .contacts-box {
-      background: var(--surface); border: 1px solid var(--border);
-      border-radius: 16px; padding: 32px;
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px;
+    .contacts-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px;
     }
-    .contact-item h4 { color: var(--teal); margin-bottom: 10px; font-size: 1.05rem; }
-    .contact-item p { color: var(--text); font-size: 0.96rem; margin-bottom: 8px; }
+    .contact-card {
+      background: var(--surface-card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 24px;
+    }
+    .contact-card h4 { color: var(--turq); margin-bottom: 10px; font-size: 1.05rem; }
     .phone-row { margin-bottom: 10px; }
-    .phone-row a { font-weight: 600; font-size: 1.05rem; }
-    .phone-row a:hover { color: var(--teal); }
-    .phone-note { display: block; font-size: 0.82rem; color: var(--muted); }
-    .msg-buttons { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+    .phone-link { font-size: 1.12rem; font-weight: 700; color: var(--text); display: inline-block; }
+    .phone-link:hover { color: var(--turq); }
+    .phone-tag { font-size: 0.8rem; color: var(--muted); display: block; }
+    .msg-btns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
     .msg-btn {
-      padding: 8px 14px; border-radius: 8px; font-size: 0.86rem; font-weight: 600;
-      border: 1px solid var(--border); background: rgba(30, 202, 211, 0.1); color: var(--teal);
+      padding: 7px 13px; border-radius: 8px; font-size: 0.84rem; font-weight: 600;
+      border: 1px solid var(--border); background: rgba(30, 202, 211, 0.1); color: var(--turq);
       transition: 0.2s;
     }
-    .msg-btn:hover { background: var(--teal); color: #101214; }
+    .msg-btn:hover { background: var(--turq); color: #0e1113; }
 
     footer {
-      border-top: 1px solid rgba(255,255,255,0.08); padding: 26px 0;
+      border-top: 1px solid var(--border); padding: 28px 0;
       color: var(--muted); font-size: 0.88rem; text-align: center;
       background: #111315;
     }
 
-    /* Индивидуальное окно просмотра */
-    .lightbox {
-      position: fixed; inset: 0; background: rgba(8, 10, 12, 0.94);
-      backdrop-filter: blur(8px);
-      display: flex; align-items: center; justify-content: center;
+    /* Индивидуальное модальное окно просмотра конкретного изделия */
+    .modal-backdrop {
+      position: fixed; inset: 0; background: rgba(8, 10, 12, 0.9);
+      backdrop-filter: blur(6px);
+      display: none; align-items: center; justify-content: center;
       z-index: 1000; padding: 20px;
-      opacity: 0; visibility: hidden;
-      transition: opacity 0.3s ease, visibility 0.3s ease;
+      opacity: 0; transition: opacity 0.25s ease;
     }
-    .lightbox.open { opacity: 1; visibility: visible; }
-    .lightbox-dialog {
-      max-width: 880px; width: 100%; background: #181b1e;
-      border: 1px solid var(--teal); border-radius: 16px;
-      padding: 20px; position: relative;
-      transform: scale(0.84) translateY(18px);
-      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.85), 0 0 30px rgba(30, 202, 211, 0.22);
+    .modal-backdrop.open { display: flex; opacity: 1; }
+    .modal-window {
+      background: #1b1e22; border: 1px solid var(--turq);
+      border-radius: 16px; max-width: 880px; width: 100%;
+      max-height: 92vh; overflow-y: auto;
+      display: grid; grid-template-columns: 1.15fr 0.85fr;
+      position: relative;
+      transform: scale(0.94); transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.8);
     }
-    .lightbox.open .lightbox-dialog { transform: scale(1) translateY(0); }
-    .lightbox-stage {
-      display: flex; align-items: center; justify-content: center;
-      background: #0e1012; border-radius: 10px; overflow: hidden; min-height: 280px;
+    .modal-backdrop.open .modal-window { transform: scale(1); }
+    .modal-media {
+      background: #0e1012; display: flex; align-items: center; justify-content: center;
+      min-height: 320px;
     }
-    .lightbox-stage img {
-      max-width: 100%; max-height: 68vh; object-fit: contain;
+    .modal-media img { width: 100%; height: 100%; max-height: 76vh; object-fit: contain; }
+    .modal-info { padding: 28px; display: flex; flex-direction: column; justify-content: space-between; }
+    .modal-close {
+      position: absolute; top: 12px; right: 14px;
+      width: 36px; height: 36px; border-radius: 50%;
+      background: rgba(20, 22, 25, 0.85); border: 1px solid var(--border);
+      color: var(--turq); font-size: 1.4rem; cursor: pointer; display: grid; place-items: center;
     }
-    .lightbox-meta {
-      margin-top: 16px; display: flex; flex-wrap: wrap;
-      align-items: center; justify-content: space-between; gap: 14px;
+    .modal-close:hover { background: var(--turq); color: #0e1113; }
+    .modal-cat { font-size: 0.78rem; color: var(--turq); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
+    .modal-title { font-size: 1.35rem; font-weight: 700; margin-bottom: 12px; line-height: 1.3; }
+    .modal-desc { color: #cfd5dc; font-size: 0.94rem; margin-bottom: 16px; }
+    .modal-note {
+      font-size: 0.83rem; color: var(--muted);
+      background: rgba(255, 255, 255, 0.04); padding: 10px 12px; border-radius: 8px;
+      margin-bottom: 18px; border-left: 2px solid var(--gold);
     }
-    .lightbox-meta h3 { font-size: 1.22rem; margin-bottom: 4px; }
-    .lightbox-meta p { color: var(--muted); font-size: 0.94rem; max-width: 640px; }
-    .lightbox-note {
-      margin-top: 12px; padding-top: 10px;
-      border-top: 1px solid rgba(255,255,255,0.08);
-      font-size: 0.82rem; color: var(--muted);
-    }
-    .lightbox-actions { display: flex; align-items: center; gap: 16px; }
-    .lightbox-price { font-size: 1.18rem; font-weight: 700; color: var(--gold); white-space: nowrap; }
-    .lightbox-close {
-      position: absolute; top: -14px; right: -14px; width: 38px; height: 38px;
-      border-radius: 50%; background: var(--teal); color: #101214;
-      font-size: 1.5rem; font-weight: 700; border: none; cursor: pointer;
-      display: grid; place-items: center; box-shadow: 0 4px 14px rgba(0,0,0,0.5);
+    .modal-price { font-size: 1.25rem; font-weight: 700; color: var(--gold-light); margin-bottom: 14px; }
+
+    /* Подсветка целевого блока при переходе по умной ссылке */
+    .target-highlight {
+      box-shadow: 0 0 0 2px var(--turq), 0 0 32px var(--turq-glow) !important;
+      transition: box-shadow 0.4s ease;
     }
 
-    @media (max-width: 768px) {
-      .nav-links a:not(.nav-pill) { display: none; }
-      .text-shield { padding: 22px 18px; }
-      .lightbox-dialog { padding: 14px; }
-      table, thead, tbody, th, td, tr { display: block; }
-      thead { display: none; }
-      tr { padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.1); }
-      td { border: none; padding: 4px 0; }
+    @media (max-width: 820px) {
+      .modal-window { grid-template-columns: 1fr; }
+      .hero-glass { padding: 26px 22px; }
+      .nav-links a:not(.nav-horeca) { display: none; }
     }
-</style>
+  </style>
 </head>
 <body>
 
@@ -379,262 +346,281 @@
   <div class="container nav">
     <a href="index.html" class="logo">
       <span class="logo-badge">DK</span>
-      <div class="logo-text">
+      <span class="logo-text">
         <strong>DEKOR-KRD</strong>
         <span>Мастерская архитектурного и интерьерного декора</span>
-      </div>
+      </span>
     </a>
     <nav class="nav-links">
       <a href="#cnc-facade">Фасады и ЧПУ</a>
-      <a href="#cnc-price">Прайс ЧПУ</a>
-      <a href="#decor">Светильники и часы</a>
-      <a href="#horeca-section">Посуда из ясеня</a>
+      <a href="#decor">Декор и мебель</a>
+      <a href="#military-gifts">Военнослужащим</a>
+      <a href="#horeca-section">Посуда HoReCa</a>
       <a href="#contacts">Контакты</a>
-      <a href="horeca.html#price-list" class="nav-pill">Прайс HoReCa →</a>
+      <a href="horeca.html#price-list" class="nav-horeca">Прайс для ресторанов →</a>
     </nav>
   </div>
 </header>
 
 <main>
-  <!-- 1. ФАСАДНЫЕ РАБОТЫ, ПОЛИГОНАЛЬНЫЕ КАССЕТЫ И ЧПУ-РАСКРОЙ -->
+  <!-- БЛОК 1: ПЕРВЫЙ ЭКРАН И ФАСАДНЫЕ / ЧПУ-РАБОТЫ НА ПОЛИГОНАЛЬНОМ ФОНЕ -->
   <div class="poly-zone">
-    
-    <svg class="poly-bg-svg" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <pattern id="smallPolyPattern" width="280" height="280" patternUnits="userSpaceOnUse">
-          <polygon points="0,0 140,0 95,105 0,80" fill="#181b1e"/>
-          <polygon points="140,0 280,0 235,90 95,105" fill="#15171a"/>
-          <polygon points="0,80 95,105 65,205 0,185" fill="#141619"/>
-          <polygon points="95,105 235,90 195,195 65,205" fill="#191c20"/>
-          <polygon points="235,90 280,0 280,185 195,195" fill="#16181b"/>
-          <polygon points="0,185 65,205 120,280 0,280" fill="#171a1d"/>
-          <polygon points="65,205 195,195 230,280 120,280" fill="#141619"/>
-          <polygon points="195,195 280,185 280,280 230,280" fill="#181b1e"/>
-
-          <g fill="none" stroke="#1ecad3" stroke-width="1">
-            <polyline class="seam-1" points="140,0 95,105 0,80"/>
-            <polyline class="seam-2" points="235,90 95,105 65,205 195,195 235,90"/>
-            <polyline class="seam-1" points="280,0 235,90 280,185"/>
-            <polyline class="seam-2" points="0,185 65,205 120,280"/>
-            <polyline class="seam-1" points="195,195 230,280"/>
-          </g>
-        </pattern>
-      </defs>
-      <rect width="100%" height="100%" fill="url(#smallPolyPattern)"/>
-    </svg>
-
     <section class="hero">
       <div class="container">
-        <div class="text-shield">
-          <span class="hero-tag">Собственное ЧПУ-производство • г. Краснодар, ул. им. Котлярова Н.С., 6</span>
+        <div class="hero-glass">
+          <span class="hero-tag">Собственное ЧПУ-производство • Краснодар, ул. им. Котлярова Н.С., 6</span>
           <h1>Мастерская <span>архитектурного</span> и <span>интерьерного</span> декора</h1>
-          <p>Изготавливаем тригональные 3D-фасадные кассеты «под ключ», выполняем ЧПУ-фрезеровку и пазовку АКП (45–50 ₽/пог. м), акрила, ПВХ и массива, производим светильники из акрилового камня, дизайнерские часы и посуду из ясеня для ресторанов.</p>
+          <p>Проектируем и изготавливаем под заказ полигональные 3D-фасадные кассеты, выполняем ЧПУ-раскрой листовых материалов, создаём авторские светильники и часы из акрилового камня, дизайнерскую мебель, сувениры из латуни и посуду из массива ясеня для ресторанов.</p>
           <div class="hero-actions">
-            <a href="#cnc-facade" class="btn-primary">Фасады и ЧПУ-фрезеровка</a>
-            <a href="#decor" class="btn-outline">Светильники и часы</a>
-            <a href="#horeca-section" class="btn-outline">Посуда из ясеня (HoReCa)</a>
+            <a href="#cnc-facade" class="btn-primary">Фасады и ЧПУ-раскрой</a>
+            <a href="#decor" class="btn-outline">Интерьерный декор и мебель</a>
+            <a href="horeca.html#price-list" class="btn-gold">Каталог HoReCa (ясень)</a>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="cnc-facade" style="padding-top: 12px;">
+    <section id="cnc-facade">
       <div class="container">
-        <div class="section-head-box">
-          <h2>Архитектурный декор, фасады и ЧПУ-раскрой материалов</h2>
-          <p>Выполняем как поточный ЧПУ-раскрой и пазовку АКП по готовым файлам (45–50 ₽/пог. м), так и полный цикл фасадных работ от 3D-проектирования до монтажа (от 12 000 ₽/м² — точная стоимость рассчитывается индивидуально по вашему проекту).</p>
+        <div class="section-head">
+          <h2>Архитектурный декор, фасады и ЧПУ-раскрой композита</h2>
+          <p>Рабочее поле станка 2000×4000 мм. Работаем со строительными компаниями, фасадными бригадами, рекламными агентствами и частными заказчиками по Краснодарскому краю.</p>
         </div>
 
         <div class="grid">
-          <article class="card" data-id="facade-trigonal">
-            <div class="card-img-wrap">
-              <img src="images/poligon-1.jpg" alt="Тригональные и полигональные 3D-фасадные кассеты под ключ">
+          <article class="card" id="facade-trigonal">
+            <div class="card-img-wrap" onclick="openItemModal(this.closest('.card'))">
+              <img src="images/poligon-1.jpg" alt="Тригональные и полигональные 3D-фасадные кассеты из АКП">
               <span class="zoom-badge">Открыть изделие</span>
             </div>
             <div class="card-body">
               <span class="card-cat">Полный цикл • От проекта до монтажа</span>
               <h3 class="card-title">Тригональные и полигональные 3D-кассеты</h3>
-              <p class="card-desc">Комплексное изготовление сложных объёмных фасадных кассет из АКП: 3D-проектирование развёрток, ЧПУ-фрезеровка, сборка геометрии и монтаж. Точная цена определяется после расчёта вашего проекта.</p>
+              <p class="card-desc">Комплексное изготовление сложных объёмных фасадных кассет из АКП: 3D-проектирование развёрток, ЧПУ-фрезеровка, сборка геометрии и монтаж на объекте. Каждый проект рассчитывается индивидуально.</p>
               <div class="card-footer">
                 <span class="card-price">от 12 000 ₽ / м²</span>
-                <a href="#contacts" class="card-order">Отправить проект →</a>
+                <button type="button" class="card-btn" onclick="openItemModal(this.closest('.card'))">Подробнее →</button>
               </div>
             </div>
           </article>
 
-          <article class="card" data-id="facade-building">
-            <div class="card-img-wrap">
-              <img src="images/5.jpg" alt="Облицовка фасада коммерческого здания композитными кассетами под ключ">
+          <article class="card" id="facade-glow">
+            <div class="card-img-wrap" onclick="openItemModal(this.closest('.card'))">
+              <img src="images/poligon-3.jpg" onerror="this.onerror=null;this.src='images/poligon-4.jpg';" alt="Объёмные фасадные кассеты с архитектурной подсветкой">
               <span class="zoom-badge">Открыть изделие</span>
             </div>
             <div class="card-body">
-              <span class="card-cat">Полный цикл • Готовый объект</span>
-              <h3 class="card-title">Облицовка фасадов зданий кассетами АКП</h3>
-              <p class="card-desc">Выполненный объект под ключ: проектирование, изготовление кассет, облицовка входной группы и монтаж с точной подгонкой стыков. Каждый проект просчитывается индивидуально.</p>
+              <span class="card-cat">Архитектурная выразительность</span>
+              <h3 class="card-title">Полигональные фасады с интеграцией подсветки</h3>
+              <p class="card-desc">Изготовление параметрических фасадов и входных групп со световыми швами и сложными углами стыковки. Точная стоимость определяется после изучения чертежей и технического задания.</p>
               <div class="card-footer">
                 <span class="card-price">от 12 000 ₽ / м²</span>
-                <a href="#contacts" class="card-order">Отправить проект →</a>
+                <button type="button" class="card-btn" onclick="openItemModal(this.closest('.card'))">Подробнее →</button>
               </div>
             </div>
           </article>
 
-          <article class="card" data-id="facade-detail">
-            <div class="card-img-wrap">
-              <img src="images/poligon-2.jpg" alt="ЧПУ-раскрой и пазовка АКП по чертежам заказчика">
+          <article class="card" id="facade-cut">
+            <div class="card-img-wrap" onclick="openItemModal(this.closest('.card'))">
+              <img src="images/poligon-2.jpg" alt="ЧПУ-раскрой и V-пазовка композитных панелей АКП по чертежам">
               <span class="zoom-badge">Открыть изделие</span>
             </div>
             <div class="card-body">
               <span class="card-cat">Услуги станка ЧПУ • Для монтажников</span>
               <h3 class="card-title">ЧПУ-раскрой и V-пазовка АКП по чертежам</h3>
-              <p class="card-desc">Фрезеровка и пазовка композитных панелей по вашим файлам DXF/CDR по единой ставке за погонный метр реза — вне зависимости от сложности контура.</p>
+              <p class="card-desc">Фрезеровка и пазовка алюминиевых композитных панелей по вашим файлам DXF/CDR по единой ставке за погонный метр реза — вне зависимости от сложности контура.</p>
               <div class="card-footer">
                 <span class="card-price">45 – 50 ₽ / пог. м</span>
-                <a href="#cnc-price" class="card-order">Весь прайс ЧПУ →</a>
+                <button type="button" class="card-btn" onclick="openItemModal(this.closest('.card'))">Подробнее →</button>
               </div>
             </div>
           </article>
         </div>
 
-
-        <div class="price-panel" id="cnc-price">
-          <div class="price-panel-head">
-            <div>
-              <h3>Ориентировочный прайс-лист на услуги ЧПУ-фрезеровки и раскроя</h3>
-              <p>Единая ставка за погонный метр реза и пазовки по чертежам DXF/CDR вне зависимости от геометрии контура. Рабочее поле станка 2000×4000 мм. Минимальный заказ — 3 000 ₽.</p>
-            </div>
-            <div class="discount-badges">
-              <span class="disc-badge">Рабочее поле 2000×4000 мм</span>
-              <span class="disc-badge">АКП — 45–50 ₽ / пог. м</span>
-            </div>
-          </div>
-
+        <!-- Прайс-лист на ЧПУ-фрезеровку -->
+        <div class="price-box" id="cnc-price">
+          <h3>Ориентировочный прайс-лист на услуги ЧПУ-фрезеровки и раскроя</h3>
+          <p class="sub">Рабочее поле 2000×4000 мм • Единая ставка за погонный метр реза по чертежам DXF/CDR • Минимальный заказ — 3 000 ₽</p>
           <table>
             <thead>
               <tr>
                 <th>Материал и вид ЧПУ-обработки</th>
                 <th>Толщина листа</th>
-                <th>Ориентировочная стоимость</th>
+                <th>Ориентировочная цена</th>
                 <th>Примечание</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <td>Алюминиевые композитные панели (АКП) — раскрой + V-пазовка</td>
-                <td class="sub">3 – 4 мм</td>
-                <td class="num">45 – 50 ₽ / пог. м</td>
-                <td class="sub">Единая цена реза/паза любой геометрии по чертежам DXF/CDR</td>
+                <td>3 – 4 мм</td>
+                <td><strong>45 – 50 ₽ / пог. м</strong></td>
+                <td>Единая ставка реза/паза любой геометрии по файлам DXF/CDR</td>
               </tr>
               <tr>
                 <td>ПВХ вспененный / Полистирол / ПЭТ</td>
-                <td class="sub">3 – 10 мм</td>
-                <td class="num">от 40 ₽ / пог. м</td>
-                <td class="sub">Рекламные конструкции, трафареты, короба</td>
+                <td>3 – 10 мм</td>
+                <td><strong>от 40 ₽ / пог. м</strong></td>
+                <td>Рекламные конструкции, трафареты, элементы коробов</td>
               </tr>
               <tr>
                 <td>Акрил / Оргстекло / Монолитный поликарбонат</td>
-                <td class="sub">2 – 10 мм</td>
-                <td class="num">от 55 ₽ / пог. м</td>
-                <td class="sub">Чистый торец под подсветку и вывески</td>
+                <td>3 – 10 мм</td>
+                <td><strong>от 55 ₽ / пог. м</strong></td>
+                <td>Чистый торец под подсветку и гравировку</td>
               </tr>
               <tr>
-                <td>Фанера ФК / ФСФ, МДФ, ХДФ</td>
-                <td class="sub">4 – 24 мм</td>
-                <td class="num">от 50 ₽ / пог. м</td>
-                <td class="sub">Мебельные заготовки, упаковка, декоративные экраны</td>
+                <td>Фанера / МДФ / ЛДСП — криволинейный раскрой</td>
+                <td>6 – 24 мм</td>
+                <td><strong>от 60 ₽ / пог. м</strong></td>
+                <td>Мебельные детали, декоративные перегородки и ширмы</td>
               </tr>
               <tr>
-                <td>Искусственный акриловый камень (Corian, Staron, Grandex)</td>
-                <td class="sub">6 – 12 мм</td>
-                <td class="num">от 150 ₽ / пог. м</td>
-                <td class="sub">Раскрой, инкрустация, подготовка под термоформовку</td>
+                <td>Искусственный акриловый камень (Staron, Corian и др.)</td>
+                <td>6 – 12 мм</td>
+                <td><strong>от 120 ₽ / пог. м</strong></td>
+                <td>Сложный раскрой, инкрустация, подготовка под термоформовку</td>
               </tr>
               <tr>
-                <td>Изготовление сложных 3D-фасадных кассет «под ключ» (проектирование + раскрой + сборка + монтаж)</td>
-                <td class="sub">3 – 4 мм (АКП)</td>
-                <td class="num">от 12 000 ₽ / м²</td>
-                <td class="sub">Рассчитывается строго индивидуально по проекту заказчика</td>
+                <td>3D-фрезеровка массива дерева (ясень, дуб, бук)</td>
+                <td>20 – 50 мм</td>
+                <td><strong>по макету / часу</strong></td>
+                <td>Рельефные панно, менажницы, стейк-доски и багет</td>
               </tr>
             </tbody>
           </table>
-          <div class="price-disclaimer-inline">
-            <span>Уточнение стоимости:</span> расценки в таблице зависят от текущей стоимости расходников, толщины и марки материала на дату обращения. Для фасадных работ «под ключ» пришлите проект на расчёт — мы назовём точную и фиксированную сумму.
+          <div class="price-note">
+            <strong>Важно о расчёте стоимости:</strong> цены в таблице носят ориентировочный характер и зависят от текущей закупочной стоимости материалов и объёма партии. По фасадным работам «под ключ» (от 12 000 ₽ / м²) каждый проект просчитывается индивидуально — для получения точной и неизменной цифры отправьте проект на расчёт.
           </div>
         </div>
-
       </div>
     </section>
   </div>
 
-  <!-- 2. ИНТЕРЬЕРНЫЙ ДЕКОР (СВЕТИЛЬНИКИ И ЧАСЫ) -->
-  <div class="thermowood-zone">
+  <!-- БЛОК 2: ИНТЕРЬЕРНЫЙ ДЕКОР, МЕБЕЛЬ, ПОДАРКИ ВОЕННОСЛУЖАЩИМ И HORECA НА ФОНЕ ТЁМНОГО ТЕРМОЯСЕНЯ -->
+  <div class="ash-zone">
     <section id="decor">
       <div class="container">
-        <div class="section-head-box">
-          <h2>Интерьерный декор: светильники и часы из акрилового камня</h2>
-          <p>Каждое изделие открывается в отдельном окне с описанием — нажмите на фотографию, чтобы рассмотреть детали. Итоговая стоимость уточняется при обращении под нужные размеры и материал.</p>
+        <div class="section-head gold-accent">
+          <h2>Интерьерный декор, светильники, зеркала и дизайнерская мебель</h2>
+          <p>Авторские изделия из искусственного камня, массива дерева и металла. Нажмите на любую карточку, чтобы открыть её в отдельном окне и рассмотреть детали.</p>
+        </div>
+
+        <div class="custom-banner">
+          <div>
+            <strong>Индивидуальное производство без складской штамповки:</strong> мы не держим массовых серийных запасов — каждое изделие создаётся под заказ конкретно для вас и не повторяется ни у кого другого. По вашему желанию меняем размеры, форму, расположение ручки или крепления под интерьер и наносим персональную или корпоративную гравировку (брендирование).
+          </div>
         </div>
 
         <div class="grid">
-          <article class="card" data-id="decor-bra">
-            <div class="card-img-wrap">
-              <img src="images/светильник.jpg" alt="Авторское настенное бра из акрилового камня с термовакуумной формовкой">
+          <article class="card" id="decor-lamp">
+            <div class="card-img-wrap" onclick="openItemModal(this.closest('.card'))">
+              <img src="images/светильник.jpg" alt="Настенное бра из акрилового камня с термовакуумной формовкой">
               <span class="zoom-badge">Открыть изделие</span>
             </div>
             <div class="card-body">
-              <span class="card-cat">Эксклюзивное освещение</span>
+              <span class="card-cat gold">Авторский свет • Сложная технология</span>
               <h3 class="card-title">Настенное бра из акрилового камня</h3>
-              <p class="card-desc">Изготавливается методом термовакуумной формовки по матрице с вышлифовкой толщины камня до 5 мм для мягкого свечения и ЧПУ-перфорацией по контуру.</p>
+              <p class="card-desc">Изготавливается по индивидуальной матрице методом термовакуумной формовки с вышлифовкой камня до 5 мм для мягкого свечения и художественной ЧПУ-перфорацией.</p>
               <div class="card-footer">
                 <span class="card-price">от 25 000 ₽</span>
-                <a href="#contacts" class="card-order">Уточнить цену →</a>
+                <button type="button" class="card-btn" onclick="openItemModal(this.closest('.card'))">Подробнее →</button>
               </div>
             </div>
           </article>
 
-          <article class="card" data-id="decor-teapot">
-            <div class="card-img-wrap">
-              <img src="images/часы чайник.jpg" alt="Кухонные настольные часы Чайник из искусственного камня">
+          <article class="card" id="decor-mirror">
+            <div class="card-img-wrap" onclick="openItemModal(this.closest('.card'))">
+              <img src="images/зеркало.jpg" alt="Дизайнерское зеркало на заказ под конкретный интерьер">
               <span class="zoom-badge">Открыть изделие</span>
             </div>
             <div class="card-body">
-              <span class="card-cat">Часы для кухни и кофейни</span>
+              <span class="card-cat gold">Услуга изготовления под интерьер</span>
+              <h3 class="card-title">Дизайнерское зеркало на заказ</h3>
+              <p class="card-desc">Изготавливаем рамы и зеркала индивидуально под ваш дизайн-проект и геометрию помещения. Подбираем форму, габариты, отделку и подсветку строго под стиль интерьера.</p>
+              <div class="card-footer">
+                <span class="card-price">от 14 000 ₽</span>
+                <button type="button" class="card-btn" onclick="openItemModal(this.closest('.card'))">Подробнее →</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" id="decor-tantra">
+            <div class="card-img-wrap" onclick="openItemModal(this.closest('.card'))">
+              <img src="images/tantra-1.jpg" alt="Анатомическое кресло-кушетка Тантра на заказ">
+              <span class="zoom-badge">Открыть изделие</span>
+            </div>
+            <div class="card-body">
+              <span class="card-cat gold">Дизайнерская мебель • Под заказ</span>
+              <h3 class="card-title">Анатомическое кресло-кушетка «Тантра»</h3>
+              <p class="card-desc">Усиленный ЧПУ-каркас с выверенной эргономикой. Изготавливается индивидуально под заказчика с выбором материала обивки, цвета и декоративной отделки.</p>
+              <div class="card-footer">
+                <span class="card-price">от 28 000 ₽</span>
+                <button type="button" class="card-btn" onclick="openItemModal(this.closest('.card'))">Подробнее →</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" id="decor-tantra-2">
+            <div class="card-img-wrap" onclick="openItemModal(this.closest('.card'))">
+              <img src="images/tantra-2.jpg" alt="Кресло-кушетка Тантра в индивидуальной обивке">
+              <span class="zoom-badge">Открыть изделие</span>
+            </div>
+            <div class="card-body">
+              <span class="card-cat gold">Дизайнерская мебель • Вариант исполнения</span>
+              <h3 class="card-title">Кушетка «Тантра» (индивидуальная отделка)</h3>
+              <p class="card-desc">Исполнение под конкретный интерьер спальни или лаунж-зоны. Возможность адаптации размеров и комбинирования фактур по вашему пожеланию.</p>
+              <div class="card-footer">
+                <span class="card-price">от 28 000 ₽</span>
+                <button type="button" class="card-btn" onclick="openItemModal(this.closest('.card'))">Подробнее →</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" id="clock-teapot">
+            <div class="card-img-wrap" onclick="openItemModal(this.closest('.card'))">
+              <img src="images/часы чайник.jpg" alt="Настольные часы Чайник из искусственного камня">
+              <span class="zoom-badge">Открыть изделие</span>
+            </div>
+            <div class="card-body">
+              <span class="card-cat gold">Часы для кухни и кофейни</span>
               <h3 class="card-title">Настольные часы «Чайник»</h3>
-              <p class="card-desc">Контрастный корпус из чёрно-белого акрилового камня с тонкой гравировкой узоров и бесшумным часовым механизмом.</p>
+              <p class="card-desc">Фигурный корпус из контрастного чёрно-белого акрилового камня с тонкой гравировкой узоров и бесшумным ходом. Возможно нанесение вашей надписи или логотипа.</p>
               <div class="card-footer">
                 <span class="card-price">от 3 200 ₽</span>
-                <a href="#contacts" class="card-order">Уточнить цену →</a>
+                <button type="button" class="card-btn" onclick="openItemModal(this.closest('.card'))">Подробнее →</button>
               </div>
             </div>
           </article>
 
-          <article class="card" data-id="decor-column">
-            <div class="card-img-wrap">
-              <img src="images/часы греческая стена (1).jpg" onerror="this.onerror=null;this.src='images/часы греческая стена.jpg';" alt="Каминные часы Греческая стена с колонной из искусственного камня">
+          <article class="card" id="clock-column">
+            <div class="card-img-wrap" onclick="openItemModal(this.closest('.card'))">
+              <img src="images/kolonna.jpg(1).jpg" alt="Каминные часы Греческая стена с патинированием">
               <span class="zoom-badge">Открыть изделие</span>
             </div>
             <div class="card-body">
-              <span class="card-cat">Классический интерьер</span>
+              <span class="card-cat gold">Классический интерьер</span>
               <h3 class="card-title">Каминные часы «Греческая стена»</h3>
-              <p class="card-desc">Рельефная фрезеровка античной колонны с имитацией каменной кладки, классическим циферблатом и ручным патинированием капители.</p>
+              <p class="card-desc">Объёмная композиция с фрезеровкой каменной кладки, античной колонной, римским циферблатом и ручным золотым патинированием.</p>
               <div class="card-footer">
                 <span class="card-price">от 6 500 ₽</span>
-                <a href="#contacts" class="card-order">Уточнить цену →</a>
+                <button type="button" class="card-btn" onclick="openItemModal(this.closest('.card'))">Подробнее →</button>
               </div>
             </div>
           </article>
 
-          <article class="card" data-id="decor-guitar">
-            <div class="card-img-wrap">
-              <img src="images/гитара.jpg" onerror="this.onerror=null;this.src='images/часы гитара.jpg';" alt="Интерьерные часы Гитара из искусственного камня">
+          <article class="card" id="clock-guitar">
+            <div class="card-img-wrap" onclick="openItemModal(this.closest('.card'))">
+              <img src="images/gitara.jpg" alt="Интерьерные часы Гитара из искусственного камня на подставке">
               <span class="zoom-badge">Открыть изделие</span>
             </div>
             <div class="card-body">
-              <span class="card-cat">Тематический подарок</span>
+              <span class="card-cat gold">Именной подарок</span>
               <h3 class="card-title">Часы «Гитара» на подставке</h3>
-              <p class="card-desc">Выточены из цельного листа искусственного камня с текстурой гранита и фрезерованными струнами. Изготовим в нужном масштабе и цвете.</p>
+              <p class="card-desc">Выточены из цельного листа искусственного камня с текстурой гранита и фрезерованными струнами. Под заказ в любом цвете камня с именной гравировкой.</p>
               <div class="card-footer">
                 <span class="card-price">от 4 800 ₽</span>
-                <a href="#contacts" class="card-order">Уточнить цену →</a>
+                <button type="button" class="card-btn" onclick="openItemModal(this.closest('.card'))">Подробнее →</button>
               </div>
             </div>
           </article>
@@ -642,282 +628,236 @@
       </div>
     </section>
 
-    <!-- 3. ПОСУДА И ДОСКИ ИЗ МАССИВА ЯСЕНЯ ДЛЯ РЕСТОРАНОВ (HoReCa) -->
-    <section id="horeca-section" style="padding-top: 10px;">
+    <!-- БЛОК 3: ПОДАРКИ ДЛЯ ВОЕННОСЛУЖАЩИХ (ЛАТУНЬ И ЦВЕТНЫЕ МЕТАЛЛЫ) -->
+    <section id="military-gifts" style="padding-top: 16px;">
       <div class="container">
-        <div class="section-head-box">
-          <h2>Посуда и сервировочные доски из массива ясеня (HoReCa)</h2>
-          <p>Кавказский ясень камерной сушки (8–10%), пропитка пищевым маслом и пчелиным воском, брендирование логотипом вашего заведения.</p>
+        <div class="section-head gold-accent">
+          <h2>Подарки для военнослужащих и памятные изделия из латуни</h2>
+          <p>ЧПУ-фрезеровка и гравировка по латуни и цветным металлам. На складе есть готовые заготовки под быструю финишную доработку и именную персонализацию к дате или торжеству.</p>
         </div>
 
+        <div class="grid">
+          <article class="card" id="gift-pogon">
+            <div class="card-img-wrap" onclick="openItemModal(this.closest('.card'))">
+              <img src="images/под погоны.jpg" alt="Подарки для военнослужащих — сувенирные погоны и наградные изделия из латуни">
+              <span class="zoom-badge">Открыть изделие</span>
+            </div>
+            <div class="card-body">
+              <span class="card-cat gold">Латунь • Есть заготовки в наличии</span>
+              <h3 class="card-title">Подарки для военнослужащих (латунь, гравировка)</h3>
+              <p class="card-desc">Сувенирные погоны, памятные плакетки, гербы и наградные композиции из латуни. Имеются готовые заготовки на складе для оперативной доработки, полировки и нанесения звания, ФИО или символики части.</p>
+              <div class="card-footer">
+                <span class="card-price">от 6 500 ₽</span>
+                <button type="button" class="card-btn" onclick="openItemModal(this.closest('.card'))">Подробнее →</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- БЛОК 4: ПОСУДА ИЗ МАССИВА ЯСЕНЯ ДЛЯ HORECA -->
+    <section id="horeca-section" style="padding-top: 16px;">
+      <div class="container">
+        <div class="section-head gold-accent">
+          <h2>Посуда и сервировочные доски из массива ясеня для HoReCa</h2>
+          <p>Массив кавказского ясеня камерной сушки (8–10%), пропитка пищевым маслом и воском. Изготавливаем под размеры вашей подачи с нанесением логотипа ресторана.</p>
+        </div>
 
         <div class="grid">
-          <article class="card" data-id="board-set">
-            <div class="card-img-wrap">
+          <article class="card" id="board-set">
+            <div class="card-img-wrap" onclick="openItemModal(this.closest('.card'))">
               <img src="images/horeca-1.jpg" alt="Сервировочные подносы и наборы из массива ясеня">
               <span class="zoom-badge">Открыть изделие</span>
             </div>
             <div class="card-body">
-              <span class="card-cat">Позиция 1 • Комплексная подача</span>
+              <span class="card-cat gold">Комплексная подача</span>
               <h3 class="card-title">Сервировочные подносы и наборы из массива ясеня</h3>
-              <p class="card-desc">Овальный поднос с прорезными ручками, доска с посадочным местом под соусник и набор порционных досок на подставке из кавказского ясеня.</p>
+              <p class="card-desc">Овальный поднос с прорезными ручками, доска с посадочным местом под соусник и набор порционных досок на подставке. Брендирование логотипом заведения.</p>
               <div class="card-footer">
                 <span class="card-price">от 6 800 ₽ / комплект</span>
-                <a href="horeca.html#price-list" class="card-order">Прайс со скидками →</a>
+                <button type="button" class="card-btn" onclick="openItemModal(this.closest('.card'))">Подробнее →</button>
               </div>
             </div>
           </article>
 
-          <article class="card" data-id="board-steak">
-            <div class="card-img-wrap">
-              <img src="images/horeca-2.jpg" alt="Доска для стейков с соусником и кровостоком из массива ясеня">
+          <article class="card" id="board-steak">
+            <div class="card-img-wrap" onclick="openItemModal(this.closest('.card'))">
+              <img src="images/horeca-2.jpg" alt="Доска для стейков с соусником и кровостоком из ясеня">
               <span class="zoom-badge">Открыть изделие</span>
             </div>
             <div class="card-body">
-              <span class="card-cat">Позиция 2 • Стейк-хаусы и гриль</span>
+              <span class="card-cat gold">Стейк-хаусы и гриль</span>
               <h3 class="card-title">Доска для стейков с соусником и кровостоком</h3>
               <p class="card-desc">Прямоугольная доска из тонированного массива ясеня толщиной 30–35 мм с глубоким кровостоком по периметру и фрезерованной выемкой под соусник.</p>
               <div class="card-footer">
                 <span class="card-price">от 3 400 ₽ / шт.</span>
-                <a href="horeca.html#price-list" class="card-order">Прайс со скидками →</a>
+                <button type="button" class="card-btn" onclick="openItemModal(this.closest('.card'))">Подробнее →</button>
               </div>
             </div>
           </article>
 
-          <article class="card" data-id="board-platter">
-            <div class="card-img-wrap">
+          <article class="card" id="board-platter">
+            <div class="card-img-wrap" onclick="openItemModal(this.closest('.card'))">
               <img src="images/horeca-3.jpg" alt="Платтер-поднос для подачи шашлыка и гриля из массива ясеня">
               <span class="zoom-badge">Открыть изделие</span>
             </div>
             <div class="card-body">
-              <span class="card-cat">Позиция 3 • Банкетная подача</span>
+              <span class="card-cat gold">Банкетная подача</span>
               <h3 class="card-title">Платтер-поднос для подачи шашлыка и гриля</h3>
-              <p class="card-desc">Большое сервировочное блюдо из массива ясеня с отдельными секциями под мясо, гарнир, соусы и эргономичной ручкой для выноса в зал.</p>
+              <p class="card-desc">Большое сервировочное блюдо из массива ясеня с отдельными секциями под мясо, гарнир, соусы и эргономичной ручкой (под правую или левую руку).</p>
               <div class="card-footer">
                 <span class="card-price">от 3 800 ₽ / шт.</span>
-                <a href="horeca.html#price-list" class="card-order">Прайс со скидками →</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="card" data-id="board-round-sets">
-            <div class="card-img-wrap">
-              <img src="images/horeca-4.jpg" alt="Поворотные круглые соусницы и сеты из ясеня">
-              <span class="zoom-badge">Открыть изделие</span>
-            </div>
-            <div class="card-body">
-              <span class="card-cat">Позиция 4 • Сеты и менажницы</span>
-              <h3 class="card-title">Поворотные / круглые соусницы и сеты из ясеня</h3>
-              <p class="card-desc">Набор круглых менажниц с выемками под соусники и длинный сервировочный поднос из массива светлого ясеня с пищевой пропиткой маслом и воском.</p>
-              <div class="card-footer">
-                <span class="card-price">от 7 500 ₽ / комплект</span>
-                <a href="horeca.html#price-list" class="card-order">Прайс со скидками →</a>
+                <button type="button" class="card-btn" onclick="openItemModal(this.closest('.card'))">Подробнее →</button>
               </div>
             </div>
           </article>
         </div>
 
+        <div style="margin-top: 28px; text-align: center;">
+          <a href="horeca.html#price-list" class="btn-gold">Открыть полный прайс-лист HoReCa со скидками от 10 и 30 шт. →</a>
+        </div>
+      </div>
+    </section>
 
-
-        <div class="price-panel price-panel-gold" id="price-list">
-          <div class="price-panel-head">
-            <div>
-              <h3>Ориентировочный прайс-лист и скидки на посуду из ясеня (HoReCa)</h3>
-              <p>Массив кавказского ясеня камерной сушки (8–10%), пропитка пищевым маслом и воском. Привезём образцы в ваше заведение в Краснодаре на согласование с шеф-поваром.</p>
-            </div>
-            <div class="discount-badges">
-              <span class="disc-badge">От 10 шт. — скидка 10%</span>
-              <span class="disc-badge">От 30 шт. — скидка 15% + логотип</span>
-            </div>
-          </div>
-
-          <table>
-            <thead>
-              <tr>
-                <th>Наименование изделия (массив кавказского ясеня)</th>
-                <th>До 9 шт. (ориентир)</th>
-                <th>От 10 шт. (−10%)</th>
-                <th>От 30 шт. (−15%)</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Одиночная круглая / прямоугольная доска для пиццы, хачапури и закусок (25 мм)</td>
-                <td class="num">2 100 ₽</td>
-                <td class="num">1 890 ₽</td>
-                <td class="num">1 785 ₽</td>
-              </tr>
-              <tr>
-                <td>Доска для стейков с соусником и глубоким кровостоком (30–35 мм)</td>
-                <td class="num">3 400 ₽</td>
-                <td class="num">3 060 ₽</td>
-                <td class="num">2 890 ₽</td>
-              </tr>
-              <tr>
-                <td>Платтер-поднос для подачи шашлыка и гриля с секциями и ручкой (35–40 мм)</td>
-                <td class="num">3 800 ₽</td>
-                <td class="num">3 420 ₽</td>
-                <td class="num">3 230 ₽</td>
-              </tr>
-              <tr>
-                <td>Сервировочные подносы и наборы из массива ясеня (поднос + менажница + доски)</td>
-                <td class="num">6 800 ₽</td>
-                <td class="num">6 120 ₽</td>
-                <td class="num">5 780 ₽</td>
-              </tr>
-              <tr>
-                <td>Поворотные / круглые соусницы и сеты из ясеня (комплект менажниц + поднос)</td>
-                <td class="num">7 500 ₽</td>
-                <td class="num">6 750 ₽</td>
-                <td class="num">6 375 ₽</td>
-              </tr>
-            </tbody>
-          </table>
-          <div class="price-disclaimer-inline">
-            <span>Уточнение стоимости:</span> цены в таблице актуальны на момент публикации и могут корректироваться при изменении закупочной стоимости массива ясеня и масел. При обращении и согласовании партии фиксируем точную цену под ваш заказ.
-          </div>
+    <!-- БЛОК 5: УСЛОВИЯ РАСЧЁТА И КОНТАКТЫ -->
+    <section id="contacts">
+      <div class="container">
+        <div class="notice-card">
+          <h3>Порядок расчёта стоимости и индивидуального изготовления</h3>
+          <p>1. <strong>Временная актуальность цен:</strong> все цены на сайте носят ориентировочный характер и не являются публичной офертой. В связи с изменением закупочной стоимости сырья и комплектующих актуальная цена уточняется при обращении на дату согласования заказа.</p>
+          <p>2. <strong>Индивидуальный проект:</strong> по фасадным работам каждый объект рассчитывается отдельно — отправьте нам проект или чертежи, и мы зафиксируем точную и неизменную стоимость изготовления.</p>
         </div>
 
+        <div class="contacts-grid">
+          <div class="contact-card">
+            <h4>Адрес мастерской в Краснодаре</h4>
+            <p style="font-size:1rem; margin-bottom:8px;">г. Краснодар, Прикубанский округ, мкр. Московский, <strong>ул. им. Котлярова Н.С., 6</strong> (350016)</p>
+            <p style="color:var(--muted); font-size:0.88rem;">Самовывоз, доставка по Краснодару и отправка транспортными компаниями по всей России.</p>
+          </div>
+
+          <div class="contact-card">
+            <h4>Мессенджеры и расчёт проектов (МегаФон)</h4>
+            <div class="phone-row">
+              <a href="tel:+79271179201" class="phone-link">+7 (927) 117-92-01</a>
+              <span class="phone-tag">Звонки, WhatsApp, Telegram</span>
+              <div class="msg-btns">
+                <a href="https://wa.me/79271179201" target="_blank" rel="noopener" class="msg-btn">WhatsApp</a>
+                <a href="https://t.me/+79271179201" target="_blank" rel="noopener" class="msg-btn">Telegram</a>
+              </div>
+            </div>
+            <div class="phone-row" style="margin-top:14px;">
+              <a href="tel:+79372257478" class="phone-link">+7 (937) 225-74-78</a>
+              <span class="phone-tag">Звонки, WhatsApp, Telegram</span>
+              <div class="msg-btns">
+                <a href="https://wa.me/79372257478" target="_blank" rel="noopener" class="msg-btn">WhatsApp</a>
+                <a href="https://t.me/+79372257478" target="_blank" rel="noopener" class="msg-btn">Telegram</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <h4>Городской / местный телефон (Краснодар)</h4>
+            <div class="phone-row">
+              <a href="tel:+79054086759" class="phone-link">+7 (905) 408-67-59</a>
+              <span class="phone-tag">Только голосовые звонки (без WhatsApp)</span>
+            </div>
+            <p style="color:var(--muted); font-size:0.88rem; margin-top:12px;">Присылайте чертежи DXF/CDR, размеры помещения или логотип для гравировки — подготовим макет перед запуском на ЧПУ.</p>
+          </div>
+        </div>
       </div>
     </section>
   </div>
-
-  
-  <section id="contacts" style="background:#131517;">
-    <div class="container">
-      <div class="section-head-box">
-        <h2>Контакты мастерской DEKOR-KRD</h2>
-        <p>Присылайте проект, чертежи (DXF, CDR, PDF), размеры или запрос на партию для ресторана — выполним точный расчёт и зафиксируем стоимость.</p>
-      </div>
-      <div class="contacts-box">
-        <div class="contact-item">
-          <h4>Телефоны для связи</h4>
-          <div class="phone-row">
-            <a href="tel:+79054086759">+7 (905) 408-67-59</a>
-            <span class="phone-note">Местный номер (Краснодар, только звонки)</span>
-          </div>
-          <div class="phone-row">
-            <a href="tel:+79271179201">+7 (927) 117-92-01</a>
-            <span class="phone-note">МегаФон (звонки, WhatsApp, Telegram)</span>
-          </div>
-          <div class="phone-row">
-            <a href="tel:+79372257478">+7 (937) 225-74-78</a>
-            <span class="phone-note">МегаФон (звонки, WhatsApp, Telegram)</span>
-          </div>
-        </div>
-        <div class="contact-item">
-          <h4>Мессенджеры и расчёт по проекту</h4>
-          <p>Отправьте нам файл проекта, эскиз или размеры в WhatsApp или Telegram для точного расчёта:</p>
-          <div class="msg-buttons">
-            <a href="https://wa.me/79271179201" target="_blank" rel="noopener" class="msg-btn">WhatsApp (927)</a>
-            <a href="https://wa.me/79372257478" target="_blank" rel="noopener" class="msg-btn">WhatsApp (937)</a>
-            <a href="https://t.me/+79271179201" target="_blank" rel="noopener" class="msg-btn">Telegram</a>
-          </div>
-        </div>
-        <div class="contact-item">
-          <h4>Адрес производства</h4>
-          <p>г. Краснодар, Прикубанский округ, мкр. Московский, ул. им. Котлярова Н.С., 6 (индекс 350016)</p>
-          <p style="color:var(--muted);font-size:0.88rem;">Самовывоз из цеха, доставка по Краснодару и отправка транспортными компаниями по РФ.</p>
-        </div>
-      </div>
-
-      <div class="price-disclaimer">
-        <strong>Важная информация о стоимости и расчёте заказов</strong>
-        Все цены и расценки на сайте носят ориентировочный информационный характер (не являются публичной офертой) и зависят от текущих рыночных цен на сырьё и комплектующие на момент обращения.
-        По фасадным работам и сложным конструкциям каждый объект рассчитывается индивидуально: пришлите нам проект, чертежи или техническое задание — мы выполним точный расчёт и зафиксируем для вас неизменную стоимость изготовления.
-      </div>
-
-    </div>
-  </section>
-
 </main>
 
 <footer>
   <div class="container">
-    © 2026 DEKOR-KRD (dekor-23.ru) — Мастерская архитектурного и интерьерного декора. г. Краснодар, Прикубанский округ, мкр. Московский, ул. им. Котлярова Н.С., 6.<br>
-    <span style="font-size:0.8rem;opacity:0.8;">Цены на сайте носят ознакомительный характер, не являются публичной офертой и уточняются при обращении.</span>
+    © 2026 DEKOR-KRD (dekor-23.ru) — Мастерская архитектурного и интерьерного декора. г. Краснодар, ул. им. Котлярова Н.С., 6.
   </div>
 </footer>
 
-
-<div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
-  <div class="lightbox-dialog" onclick="event.stopPropagation()">
-    <button class="lightbox-close" onclick="forceCloseLightbox()" aria-label="Закрыть">&times;</button>
-    <div class="lightbox-stage">
-      <img id="lightbox-img" src="" alt="">
+<!-- Индивидуальное модальное окно одного изделия -->
+<div class="modal-backdrop" id="item-modal" onclick="closeItemModal(event)">
+  <div class="modal-window">
+    <button type="button" class="modal-close" onclick="closeItemModal(event)" aria-label="Закрыть">&times;</button>
+    <div class="modal-media">
+      <img id="modal-img" src="" alt="">
     </div>
-    <div class="lightbox-meta">
+    <div class="modal-info">
       <div>
-        <h3 id="lightbox-title"></h3>
-        <p id="lightbox-desc"></p>
+        <div class="modal-cat" id="modal-cat"></div>
+        <h3 class="modal-title" id="modal-title"></h3>
+        <p class="modal-desc" id="modal-desc"></p>
+        <div class="modal-note">
+          Изготавливается индивидуально под заказ (размеры, конфигурация и брендирование согласовываются с вами). Указанная цена является ориентировочной и уточняется при обращении.
+        </div>
       </div>
-      <div class="lightbox-actions">
-        <span class="lightbox-price" id="lightbox-price"></span>
-        <a href="#contacts" onclick="forceCloseLightbox()" class="btn-primary" style="padding:10px 18px;font-size:0.9rem;">Заказать расчёт</a>
+      <div>
+        <div class="modal-price" id="modal-price"></div>
+        <div style="display:flex; flex-wrap:wrap; gap:10px;">
+          <a href="https://wa.me/79271179201" target="_blank" rel="noopener" class="btn-primary" style="padding:11px 18px; font-size:0.92rem;">Написать в WhatsApp</a>
+          <a href="#contacts" onclick="forceCloseModal()" class="btn-outline" style="padding:11px 18px; font-size:0.92rem;">Все контакты</a>
+        </div>
       </div>
-    </div>
-    <div class="lightbox-note">
-      * Указана ориентировочная стоимость. Итоговая цена зависит от актуальных закупочных цен на материалы на дату заказа и параметров вашего проекта — точная и фиксированная сумма озвучивается после расчёта.
     </div>
   </div>
 </div>
 
 <script>
-  function openSingleCard(card) {
+  function openItemModal(card) {
+    if (!card) return;
     const img = card.querySelector('img');
-    const title = card.querySelector('.card-title')?.textContent || '';
-    const desc = card.querySelector('.card-desc')?.textContent || '';
-    const price = card.querySelector('.card-price')?.textContent || '';
+    const cat = card.querySelector('.card-cat');
+    const title = card.querySelector('.card-title');
+    const desc = card.querySelector('.card-desc');
+    const price = card.querySelector('.card-price');
 
-    document.getElementById('lightbox-img').src = img.currentSrc || img.src;
-    document.getElementById('lightbox-img').alt = title;
-    document.getElementById('lightbox-title').textContent = title;
-    document.getElementById('lightbox-desc').textContent = desc;
-    document.getElementById('lightbox-price').textContent = price;
-    document.getElementById('lightbox').classList.add('open');
+    document.getElementById('modal-img').src = img ? img.src : '';
+    document.getElementById('modal-img').alt = img ? img.alt : '';
+    document.getElementById('modal-cat').textContent = cat ? cat.textContent : '';
+    document.getElementById('modal-title').textContent = title ? title.textContent : '';
+    document.getElementById('modal-desc').textContent = desc ? desc.textContent : '';
+    document.getElementById('modal-price').textContent = price ? price.textContent : '';
+
+    const modal = document.getElementById('item-modal');
+    modal.style.display = 'flex';
+    requestAnimationFrame(() => modal.classList.add('open'));
   }
 
-  function closeLightbox(e) {
-    if (e.target.id === 'lightbox') forceCloseLightbox();
+  function forceCloseModal() {
+    const modal = document.getElementById('item-modal');
+    modal.classList.remove('open');
+    setTimeout(() => { modal.style.display = 'none'; }, 240);
   }
 
-  function forceCloseLightbox() {
-    document.getElementById('lightbox').classList.remove('open');
+  function closeItemModal(e) {
+    if (e.target.id === 'item-modal' || e.target.classList.contains('modal-close')) {
+      forceCloseModal();
+    }
   }
 
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') forceCloseLightbox();
+    if (e.key === 'Escape') forceCloseModal();
   });
 
+  // Обработка умных ссылок (?open=id и #hash)
   window.addEventListener('DOMContentLoaded', () => {
-    const cards = Array.from(document.querySelectorAll('.card[data-id]'));
-    cards.forEach((card) => {
-      const wrap = card.querySelector('.card-img-wrap');
-      if (wrap) {
-        wrap.addEventListener('click', () => openSingleCard(card));
-      }
-    });
-
     const params = new URLSearchParams(window.location.search);
     const openId = params.get('open');
     if (openId) {
-      const targetCard = cards.find(c => c.dataset.id === openId);
+      const targetCard = document.getElementById(openId);
       if (targetCard) {
-        targetCard.classList.add('highlight-target');
         targetCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        setTimeout(() => openSingleCard(targetCard), 350);
+        targetCard.classList.add('target-highlight');
+        setTimeout(() => openItemModal(targetCard), 350);
       }
-    }
-
-    if (window.location.hash) {
-      const el = document.querySelector(window.location.hash);
-      if (el) {
-        el.classList.add('highlight-target');
-        setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: 'start' }), 200);
+    } else if (window.location.hash) {
+      const targetEl = document.querySelector(window.location.hash);
+      if (targetEl) {
+        targetEl.classList.add('target-highlight');
       }
     }
   });
 </script>
-
 </body>
 </html>
