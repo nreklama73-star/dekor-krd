@@ -51,11 +51,11 @@
     }
     .logo-text strong { display: block; font-size: 1.1rem; letter-spacing: 1.4px; color: var(--text); }
     .logo-text span { display: block; font-size: 0.76rem; color: var(--teal); letter-spacing: 0.3px; }
-    .nav-links { display: flex; align-items: center; gap: 18px; font-size: 0.94rem; flex-wrap: wrap; }
+    .nav-links { display: flex; align-items: center; gap: 16px; font-size: 0.92rem; flex-wrap: wrap; }
     .nav-links a { transition: color 0.2s; }
     .nav-links a:hover { color: var(--teal); }
     .nav-pill {
-      padding: 8px 15px; border-radius: 8px;
+      padding: 8px 14px; border-radius: 8px;
       border: 1px solid var(--teal); color: var(--teal); font-weight: 600;
       transition: all 0.25s ease;
     }
@@ -76,7 +76,7 @@
     .poly-zone::after {
       content: "";
       position: absolute; inset: 0; z-index: 1; pointer-events: none;
-      background: radial-gradient(ellipse 68% 65% at 50% 35%, rgba(19, 21, 23, 0.92) 0%, rgba(19, 21, 23, 0.45) 75%, rgba(19, 21, 23, 0.2) 100%);
+      background: radial-gradient(ellipse 68% 65% at 50% 35%, rgba(19, 21, 23, 0.93) 0%, rgba(19, 21, 23, 0.48) 75%, rgba(19, 21, 23, 0.22) 100%);
     }
     @keyframes seamPulse {
       0%, 100% { stroke-opacity: 0.22; }
@@ -89,9 +89,9 @@
     .seam-1 { animation: seamPulse 6s ease-in-out infinite; }
     .seam-2 { animation: seamPulseAlt 7.5s ease-in-out infinite; }
 
-    /* Чистая матовая подложка под текстовые блоки */
+    /* Подложка под текстовые блоки */
     .text-shield {
-      background: rgba(20, 22, 25, 0.92);
+      background: rgba(20, 22, 25, 0.94);
       backdrop-filter: blur(10px);
       border: 1px solid rgba(255, 255, 255, 0.08);
       border-radius: 18px;
@@ -99,16 +99,16 @@
       box-shadow: 0 18px 44px rgba(0, 0, 0, 0.55);
     }
     .section-head-box {
-      background: rgba(20, 22, 25, 0.92);
+      background: rgba(20, 22, 25, 0.94);
       border: 1px solid rgba(255, 255, 255, 0.08);
       border-radius: 14px;
       padding: 22px 26px;
-      margin-bottom: 32px;
+      margin-bottom: 30px;
       display: inline-block;
       max-width: 100%;
     }
-    .section-head-box h2 { font-size: clamp(1.55rem, 2.9vw, 2.15rem); margin-bottom: 8px; }
-    .section-head-box p { color: var(--muted); max-width: 760px; }
+    .section-head-box h2 { font-size: clamp(1.5rem, 2.8vw, 2.1rem); margin-bottom: 8px; }
+    .section-head-box p { color: var(--muted); max-width: 780px; }
 
     /* Фон текстуры тёмного термоясеня */
     .thermowood-zone {
@@ -133,7 +133,7 @@
     }
 
     /* Первый экран */
-    .hero { padding: 60px 0 44px; }
+    .hero { padding: 56px 0 40px; }
     .hero-tag {
       display: inline-flex; align-items: center; gap: 8px;
       padding: 6px 14px; border-radius: 20px;
@@ -146,33 +146,28 @@
     }
     .hero h1 span { color: var(--teal); }
     .hero p {
-      color: #d0d5db; font-size: 1.06rem; max-width: 760px; margin-bottom: 28px;
+      color: #d0d5db; font-size: 1.05rem; max-width: 780px; margin-bottom: 26px;
     }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
     .btn-primary {
       background: linear-gradient(135deg, #2be0e9, #159da5);
-      color: #0e1113; font-weight: 700; padding: 13px 24px; border-radius: 10px;
+      color: #0e1113; font-weight: 700; padding: 12px 22px; border-radius: 10px;
       transition: transform 0.25s ease, box-shadow 0.25s ease; display: inline-block;
     }
     .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 26px var(--teal-glow); }
     .btn-outline {
-      border: 1px solid rgba(255, 255, 255, 0.22); background: rgba(25, 28, 31, 0.9);
-      color: var(--text); font-weight: 600; padding: 13px 22px; border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.22); background: rgba(25, 28, 31, 0.92);
+      color: var(--text); font-weight: 600; padding: 12px 20px; border-radius: 10px;
       transition: all 0.25s ease; display: inline-block;
     }
     .btn-outline:hover { border-color: var(--teal); color: var(--teal); }
 
-    section { padding: 58px 0; }
+    section { padding: 54px 0; }
 
-    /* Карточки и индивидуальная анимация каждой фотографии */
+    /* Карточки */
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-      gap: 24px;
-    }
-    .grid-single {
-      display: grid;
-      grid-template-columns: minmax(300px, 680px);
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
       gap: 24px;
     }
     .card {
@@ -192,9 +187,9 @@
       border-color: var(--teal);
       box-shadow: 0 14px 34px rgba(0, 0, 0, 0.6), 0 0 20px rgba(30, 202, 211, 0.18);
     }
-    .card.highlight-target {
+    .highlight-target {
       border-color: var(--teal) !important;
-      box-shadow: 0 0 0 2px var(--teal), 0 0 32px var(--teal-glow) !important;
+      box-shadow: 0 0 0 2px var(--teal), 0 0 34px var(--teal-glow) !important;
     }
 
     .card-img-wrap {
@@ -234,15 +229,66 @@
 
     .card-body { padding: 20px; flex: 1; display: flex; flex-direction: column; }
     .card-cat { font-size: 0.76rem; color: var(--teal); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; font-weight: 600; }
-    .card-title { font-size: 1.14rem; font-weight: 600; margin-bottom: 8px; }
-    .card-desc { color: var(--muted); font-size: 0.92rem; margin-bottom: 16px; flex: 1; }
+    .card-title { font-size: 1.12rem; font-weight: 600; margin-bottom: 8px; }
+    .card-desc { color: var(--muted); font-size: 0.91rem; margin-bottom: 16px; flex: 1; }
     .card-footer {
       display: flex; align-items: center; justify-content: space-between;
       padding-top: 14px; border-top: 1px solid rgba(255,255,255,0.08); gap: 10px;
     }
-    .card-price { font-size: 1.06rem; font-weight: 700; color: var(--gold); }
-    .card-order { color: var(--teal); font-weight: 600; font-size: 0.9rem; }
+    .card-price { font-size: 1.05rem; font-weight: 700; color: var(--gold); }
+    .card-order { color: var(--teal); font-weight: 600; font-size: 0.88rem; }
     .card-order:hover { text-decoration: underline; }
+
+    /* Таблицы прайсов */
+    .price-panel {
+      background: rgba(19, 21, 24, 0.96);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-top: 34px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
+      transition: box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+    .price-panel-gold { border-color: rgba(212, 175, 55, 0.45); }
+    .price-panel-head {
+      display: flex; flex-wrap: wrap; justify-content: space-between;
+      align-items: center; gap: 14px; margin-bottom: 18px;
+      padding-bottom: 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .price-panel-head h3 { font-size: 1.35rem; margin-bottom: 4px; }
+    .price-panel-head p { color: var(--muted); font-size: 0.91rem; max-width: 720px; }
+    .discount-badges { display: flex; flex-wrap: wrap; gap: 8px; }
+    .disc-badge {
+      padding: 6px 12px; border-radius: 8px; font-size: 0.82rem; font-weight: 600;
+      background: rgba(30, 202, 211, 0.12); color: var(--teal); border: 1px solid var(--border);
+    }
+    table { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.93rem; }
+    th, td { padding: 13px 12px; border-bottom: 1px solid rgba(255, 255, 255, 0.07); }
+    th { color: var(--teal); font-weight: 600; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.5px; }
+    td.num { font-weight: 700; color: var(--gold); white-space: nowrap; }
+    td.sub { color: var(--muted); font-size: 0.86rem; }
+
+    /* Важное уведомление об актуальности цен и расчёте по проекту */
+    .price-disclaimer {
+      margin-top: 24px;
+      background: rgba(212, 175, 55, 0.08);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      border-left: 4px solid var(--gold);
+      border-radius: 12px;
+      padding: 18px 22px;
+      color: #e6e2da;
+      font-size: 0.92rem;
+      line-height: 1.55;
+    }
+    .price-disclaimer strong { color: var(--gold); display: block; margin-bottom: 4px; font-size: 0.96rem; }
+    .price-disclaimer-inline {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px dashed rgba(212, 175, 55, 0.3);
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+    .price-disclaimer-inline span { color: var(--gold); font-weight: 600; }
 
     /* Контакты */
     .contacts-box {
@@ -270,7 +316,7 @@
       background: #111315;
     }
 
-    /* Индивидуальное окно просмотра (одно изделие — одно окно, без общей стопки/листания других товаров) */
+    /* Индивидуальное окно просмотра */
     .lightbox {
       position: fixed; inset: 0; background: rgba(8, 10, 12, 0.94);
       backdrop-filter: blur(8px);
@@ -302,6 +348,11 @@
     }
     .lightbox-meta h3 { font-size: 1.22rem; margin-bottom: 4px; }
     .lightbox-meta p { color: var(--muted); font-size: 0.94rem; max-width: 640px; }
+    .lightbox-note {
+      margin-top: 12px; padding-top: 10px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      font-size: 0.82rem; color: var(--muted);
+    }
     .lightbox-actions { display: flex; align-items: center; gap: 16px; }
     .lightbox-price { font-size: 1.18rem; font-weight: 700; color: var(--gold); white-space: nowrap; }
     .lightbox-close {
@@ -315,42 +366,12 @@
       .nav-links a:not(.nav-pill) { display: none; }
       .text-shield { padding: 22px 18px; }
       .lightbox-dialog { padding: 14px; }
-    }
-
-    .price-window {
-      background: rgba(20, 16, 14, 0.96);
-      border: 1px solid var(--gold);
-      border-radius: 16px;
-      padding: 28px;
-      margin-top: 44px;
-      box-shadow: 0 16px 40px rgba(0,0,0,0.6);
-      transition: box-shadow 0.35s ease, border-color 0.35s ease;
-    }
-    .price-window.highlight-target {
-      border-color: var(--teal);
-      box-shadow: 0 0 0 2px var(--teal), 0 0 34px var(--teal-glow);
-    }
-    .price-window-head {
-      display: flex; flex-wrap: wrap; justify-content: space-between;
-      align-items: center; gap: 14px; margin-bottom: 20px;
-      padding-bottom: 16px; border-bottom: 1px solid rgba(255,255,255,0.08);
-    }
-    .discount-badges { display: flex; flex-wrap: wrap; gap: 10px; }
-    .disc-badge {
-      padding: 6px 12px; border-radius: 8px; font-size: 0.84rem; font-weight: 600;
-      background: rgba(30, 202, 211, 0.12); color: var(--teal); border: 1px solid var(--border);
-    }
-    table { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.94rem; }
-    th, td { padding: 13px 12px; border-bottom: 1px solid rgba(255,255,255,0.07); }
-    th { color: var(--teal); font-weight: 600; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.5px; }
-    td.num { font-weight: 700; color: var(--gold); white-space: nowrap; }
-    @media (max-width: 680px) {
       table, thead, tbody, th, td, tr { display: block; }
       thead { display: none; }
       tr { padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.1); }
       td { border: none; padding: 4px 0; }
     }
-  </style>
+</style>
 </head>
 <body>
 
@@ -378,7 +399,7 @@
       <div class="text-shield">
         <span class="hero-tag">Для ресторанов, кафе, стейк-хаусов и шеф-поваров</span>
         <h1>Сервировочная посуда и доски из <span>массива ясеня</span></h1>
-        <p>Изготавливаем профессиональные стейк-доски, подносы и менажницы из кавказского ясеня камерной сушки (8–10%). Пропитка пищевым маслом и воском, брендирование логотипом вашего заведения.</p>
+        <p>Изготавливаем профессиональные стейк-доски, подносы и сервировочные комплекты из кавказского ясеня камерной сушки (8–10%). Пропитка пищевым маслом и воском, гравировка логотипа.</p>
         <div class="hero-actions">
           <a href="#price-list" class="btn-primary">Открыть прайс со скидками</a>
           <a href="#boards" class="btn-outline">Смотреть модели</a>
@@ -391,152 +412,137 @@
     <div class="container">
       <div class="section-head-box">
         <h2>Коллекция посуды из массива ясеня</h2>
-        <p>Нажмите на фотографию любого изделия, чтобы открыть его в отдельном окне с подробностями.</p>
+        <p>Каждое изделие открывается в отдельном окне — нажмите на фотографию, чтобы рассмотреть детали и стоимость.</p>
       </div>
 
-      <div class="grid">
-        <article class="card" data-id="board-set">
-          <div class="card-img-wrap">
-            <img src="images/horeca-1.jpg" alt="Сервировочный сет из ясеня с соусником и порционными досками">
-            <span class="zoom-badge">Открыть изделие</span>
-          </div>
-          <div class="card-body">
-            <span class="card-cat">Комплексная подача</span>
-            <h3 class="card-title">Поднос с соусником и порционные доски</h3>
-            <p class="card-desc">Овальный поднос с прорезными ручками, доска с выемкой под рамекин и набор порционных досок на подставке.</p>
-            <div class="card-footer">
-              <span class="card-price">от 1 450 ₽ / шт.</span>
-              <a href="#price-list" class="card-order">Оптовый прайс →</a>
+
+        <div class="grid">
+          <article class="card" data-id="board-set">
+            <div class="card-img-wrap">
+              <img src="images/horeca-1.jpg" alt="Сервировочные подносы и наборы из массива ясеня">
+              <span class="zoom-badge">Открыть изделие</span>
+            </div>
+            <div class="card-body">
+              <span class="card-cat">Позиция 1 • Комплексная подача</span>
+              <h3 class="card-title">Сервировочные подносы и наборы из массива ясеня</h3>
+              <p class="card-desc">Овальный поднос с прорезными ручками, доска с посадочным местом под соусник и набор порционных досок на подставке из кавказского ясеня.</p>
+              <div class="card-footer">
+                <span class="card-price">от 6 800 ₽ / комплект</span>
+                <a href="horeca.html#price-list" class="card-order">Прайс со скидками →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-id="board-steak">
+            <div class="card-img-wrap">
+              <img src="images/horeca-2.jpg" alt="Доска для стейков с соусником и кровостоком из массива ясеня">
+              <span class="zoom-badge">Открыть изделие</span>
+            </div>
+            <div class="card-body">
+              <span class="card-cat">Позиция 2 • Стейк-хаусы и гриль</span>
+              <h3 class="card-title">Доска для стейков с соусником и кровостоком</h3>
+              <p class="card-desc">Прямоугольная доска из тонированного массива ясеня толщиной 30–35 мм с глубоким кровостоком по периметру и фрезерованной выемкой под соусник.</p>
+              <div class="card-footer">
+                <span class="card-price">от 3 400 ₽ / шт.</span>
+                <a href="horeca.html#price-list" class="card-order">Прайс со скидками →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-id="board-platter">
+            <div class="card-img-wrap">
+              <img src="images/horeca-3.jpg" alt="Платтер-поднос для подачи шашлыка и гриля из массива ясеня">
+              <span class="zoom-badge">Открыть изделие</span>
+            </div>
+            <div class="card-body">
+              <span class="card-cat">Позиция 3 • Банкетная подача</span>
+              <h3 class="card-title">Платтер-поднос для подачи шашлыка и гриля</h3>
+              <p class="card-desc">Большое сервировочное блюдо из массива ясеня с отдельными секциями под мясо, гарнир, соусы и эргономичной ручкой для выноса в зал.</p>
+              <div class="card-footer">
+                <span class="card-price">от 3 800 ₽ / шт.</span>
+                <a href="horeca.html#price-list" class="card-order">Прайс со скидками →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-id="board-round-sets">
+            <div class="card-img-wrap">
+              <img src="images/horeca-4.jpg" alt="Поворотные круглые соусницы и сеты из ясеня">
+              <span class="zoom-badge">Открыть изделие</span>
+            </div>
+            <div class="card-body">
+              <span class="card-cat">Позиция 4 • Сеты и менажницы</span>
+              <h3 class="card-title">Поворотные / круглые соусницы и сеты из ясеня</h3>
+              <p class="card-desc">Набор круглых менажниц с выемками под соусники и длинный сервировочный поднос из массива светлого ясеня с пищевой пропиткой маслом и воском.</p>
+              <div class="card-footer">
+                <span class="card-price">от 7 500 ₽ / комплект</span>
+                <a href="horeca.html#price-list" class="card-order">Прайс со скидками →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+
+
+        <div class="price-panel price-panel-gold" id="price-list">
+          <div class="price-panel-head">
+            <div>
+              <h3>Ориентировочный прайс-лист и скидки на посуду из ясеня (HoReCa)</h3>
+              <p>Массив кавказского ясеня камерной сушки (8–10%), пропитка пищевым маслом и воском. Привезём образцы в ваше заведение в Краснодаре на согласование с шеф-поваром.</p>
+            </div>
+            <div class="discount-badges">
+              <span class="disc-badge">От 10 шт. — скидка 10%</span>
+              <span class="disc-badge">От 30 шт. — скидка 15% + логотип</span>
             </div>
           </div>
-        </article>
 
-        <article class="card" data-id="board-dark">
-          <div class="card-img-wrap">
-            <img src="images/horeca-2.jpg" alt="Коллекция досок из термообработанного ясеня">
-            <span class="zoom-badge">Открыть изделие</span>
-          </div>
-          <div class="card-body">
-            <span class="card-cat">Тёмная серия</span>
-            <h3 class="card-title">Коллекция из тонированного ясеня</h3>
-            <p class="card-desc">Круглые доски для пиццы и хачапури, прямоугольные доски с глубоким кровостоком и овальное блюдо-лодочка для горячих закусок.</p>
-            <div class="card-footer">
-              <span class="card-price">от 1 300 ₽ / шт.</span>
-              <a href="#price-list" class="card-order">Оптовый прайс →</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card" data-id="board-round">
-          <div class="card-img-wrap">
-            <img src="images/horeca-3.jpg" alt="Глубокий круглый поднос-тарелка из массива ясеня с ручками">
-            <span class="zoom-badge">Открыть изделие</span>
-          </div>
-          <div class="card-body">
-            <span class="card-cat">Подача на компанию</span>
-            <h3 class="card-title">Круглый поднос-тарелка с ручками</h3>
-            <p class="card-desc">Углублённая чаша из цельного массива ясеня с двумя эргономичными прорезными ручками для эффектной выносной подачи в зал.</p>
-            <div class="card-footer">
-              <span class="card-price">от 1 650 ₽ / шт.</span>
-              <a href="#price-list" class="card-order">Оптовый прайс →</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card" data-id="board-carved">
-          <div class="card-img-wrap">
-            <img src="images/horeca-4.jpg" alt="Сервировочная доска из ясеня с глубокой ЧПУ-резьбой орнамента">
-            <span class="zoom-badge">Открыть изделие</span>
-          </div>
-          <div class="card-body">
-            <span class="card-cat">Премиум-подача</span>
-            <h3 class="card-title">Доска с резным орнаментом по борту</h3>
-            <p class="card-desc">Рельефная фрезеровка узора по периметру и удобная ручка. Идеально для ресторанов кавказской, кубанской и авторской кухни.</p>
-            <div class="card-footer">
-              <span class="card-price">от 2 200 ₽ / шт.</span>
-              <a href="#price-list" class="card-order">Оптовый прайс →</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card" data-id="board-steak">
-          <div class="card-img-wrap">
-            <img src="images/horeca-collage.jpg" alt="Профессиональная стейк-доска Шеф из массива ясеня">
-            <span class="zoom-badge">Открыть изделие</span>
-          </div>
-          <div class="card-body">
-            <span class="card-cat">Хит продаж для стейк-хаусов</span>
-            <h3 class="card-title">Профессиональная стейк-доска «Шеф»</h3>
-            <p class="card-desc">Зона нарезки с глубоким кровостоком, две отдельные секции под гарнир и соусник, удобная ручка. Место под логотип ресторана.</p>
-            <div class="card-footer">
-              <span class="card-price">от 1 850 ₽ / шт.</span>
-              <a href="#price-list" class="card-order">Оптовый прайс →</a>
-            </div>
-          </div>
-        </article>
-      </div>
-
-      <div class="price-window" id="price-list">
-        <div class="price-window-head">
-          <div>
-            <h3 style="font-size:1.45rem;margin-bottom:4px;">Прайс-лист и оптовые скидки для HoReCa</h3>
-            <p style="color:var(--muted);font-size:0.92rem;">Изготовим пилотный образец и привезём в ваше заведение в Краснодаре на согласование с шеф-поваром.</p>
-          </div>
-          <div class="discount-badges">
-            <span class="disc-badge">От 10 шт. — скидка 10%</span>
-            <span class="disc-badge">От 30 шт. — скидка 15% + гравировка логотипа</span>
+          <table>
+            <thead>
+              <tr>
+                <th>Наименование изделия (массив кавказского ясеня)</th>
+                <th>До 9 шт. (ориентир)</th>
+                <th>От 10 шт. (−10%)</th>
+                <th>От 30 шт. (−15%)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Одиночная круглая / прямоугольная доска для пиццы, хачапури и закусок (25 мм)</td>
+                <td class="num">2 100 ₽</td>
+                <td class="num">1 890 ₽</td>
+                <td class="num">1 785 ₽</td>
+              </tr>
+              <tr>
+                <td>Доска для стейков с соусником и глубоким кровостоком (30–35 мм)</td>
+                <td class="num">3 400 ₽</td>
+                <td class="num">3 060 ₽</td>
+                <td class="num">2 890 ₽</td>
+              </tr>
+              <tr>
+                <td>Платтер-поднос для подачи шашлыка и гриля с секциями и ручкой (35–40 мм)</td>
+                <td class="num">3 800 ₽</td>
+                <td class="num">3 420 ₽</td>
+                <td class="num">3 230 ₽</td>
+              </tr>
+              <tr>
+                <td>Сервировочные подносы и наборы из массива ясеня (поднос + менажница + доски)</td>
+                <td class="num">6 800 ₽</td>
+                <td class="num">6 120 ₽</td>
+                <td class="num">5 780 ₽</td>
+              </tr>
+              <tr>
+                <td>Поворотные / круглые соусницы и сеты из ясеня (комплект менажниц + поднос)</td>
+                <td class="num">7 500 ₽</td>
+                <td class="num">6 750 ₽</td>
+                <td class="num">6 375 ₽</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="price-disclaimer-inline">
+            <span>Уточнение стоимости:</span> цены в таблице актуальны на момент публикации и могут корректироваться при изменении закупочной стоимости массива ясеня и масел. При обращении и согласовании партии фиксируем точную цену под ваш заказ.
           </div>
         </div>
 
-        <table>
-          <thead>
-            <tr>
-              <th>Наименование изделия (массив ясеня, толщина 20–35 мм)</th>
-              <th>Розница / до 9 шт.</th>
-              <th>От 10 шт. (−10%)</th>
-              <th>От 30 шт. (−15%)</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Порционная доска для подачи закусок / бургеров</td>
-              <td class="num">1 200 ₽</td>
-              <td class="num">1 080 ₽</td>
-              <td class="num">1 020 ₽</td>
-            </tr>
-            <tr>
-              <td>Коллекция из тонированного ясеня (блюда, доски с кровостоком)</td>
-              <td class="num">1 300 ₽</td>
-              <td class="num">1 170 ₽</td>
-              <td class="num">1 105 ₽</td>
-            </tr>
-            <tr>
-              <td>Сервировочный сет с выемкой под соусник / поднос</td>
-              <td class="num">1 450 ₽</td>
-              <td class="num">1 305 ₽</td>
-              <td class="num">1 230 ₽</td>
-            </tr>
-            <tr>
-              <td>Круглый глубокий поднос-тарелка с двумя ручками</td>
-              <td class="num">1 650 ₽</td>
-              <td class="num">1 485 ₽</td>
-              <td class="num">1 400 ₽</td>
-            </tr>
-            <tr>
-              <td>Профессиональная стейк-доска «Шеф» с секциями под гарнир и соус</td>
-              <td class="num">1 850 ₽</td>
-              <td class="num">1 665 ₽</td>
-              <td class="num">1 570 ₽</td>
-            </tr>
-            <tr>
-              <td>Авторская сервировочная доска с ЧПУ-резьбой орнамента</td>
-              <td class="num">2 200 ₽</td>
-              <td class="num">1 980 ₽</td>
-              <td class="num">1 870 ₽</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
     </div>
   </section>
 
@@ -545,7 +551,7 @@
     <div class="container">
       <div class="section-head-box">
         <h2>Контакты мастерской DEKOR-KRD</h2>
-        <p>Присылайте чертежи, размеры или запрос на партию для ресторана — рассчитаем стоимость изготовления.</p>
+        <p>Присылайте проект, чертежи (DXF, CDR, PDF), размеры или запрос на партию для ресторана — выполним точный расчёт и зафиксируем стоимость.</p>
       </div>
       <div class="contacts-box">
         <div class="contact-item">
@@ -564,8 +570,8 @@
           </div>
         </div>
         <div class="contact-item">
-          <h4>Мессенджеры и расчёт</h4>
-          <p>Напишите нам в WhatsApp или Telegram — отправим прайс или примём чертежи в работу:</p>
+          <h4>Мессенджеры и расчёт по проекту</h4>
+          <p>Отправьте нам файл проекта, эскиз или размеры в WhatsApp или Telegram для точного расчёта:</p>
           <div class="msg-buttons">
             <a href="https://wa.me/79271179201" target="_blank" rel="noopener" class="msg-btn">WhatsApp (927)</a>
             <a href="https://wa.me/79372257478" target="_blank" rel="noopener" class="msg-btn">WhatsApp (937)</a>
@@ -578,6 +584,13 @@
           <p style="color:var(--muted);font-size:0.88rem;">Самовывоз из цеха, доставка по Краснодару и отправка транспортными компаниями по РФ.</p>
         </div>
       </div>
+
+      <div class="price-disclaimer">
+        <strong>Важная информация о стоимости и расчёте заказов</strong>
+        Все цены и расценки на сайте носят ориентировочный информационный характер (не являются публичной офертой) и зависят от текущих рыночных цен на сырьё и комплектующие на момент обращения.
+        По фасадным работам и сложным конструкциям каждый объект рассчитывается индивидуально: пришлите нам проект, чертежи или техническое задание — мы выполним точный расчёт и зафиксируем для вас неизменную стоимость изготовления.
+      </div>
+
     </div>
   </section>
 
@@ -585,7 +598,8 @@
 
 <footer>
   <div class="container">
-    © 2026 DEKOR-KRD (dekor-23.ru) — Мастерская архитектурного и интерьерного декора. г. Краснодар, Прикубанский округ, мкр. Московский, ул. им. Котлярова Н.С., 6.
+    © 2026 DEKOR-KRD (dekor-23.ru) — Мастерская архитектурного и интерьерного декора. г. Краснодар, Прикубанский округ, мкр. Московский, ул. им. Котлярова Н.С., 6.<br>
+    <span style="font-size:0.8rem;opacity:0.8;">Цены на сайте носят ознакомительный характер, не являются публичной офертой и уточняются при обращении.</span>
   </div>
 </footer>
 
@@ -603,8 +617,11 @@
       </div>
       <div class="lightbox-actions">
         <span class="lightbox-price" id="lightbox-price"></span>
-        <a href="#contacts" onclick="forceCloseLightbox()" class="btn-primary" style="padding:10px 18px;font-size:0.9rem;">Заказать</a>
+        <a href="#contacts" onclick="forceCloseLightbox()" class="btn-primary" style="padding:10px 18px;font-size:0.9rem;">Заказать расчёт</a>
       </div>
+    </div>
+    <div class="lightbox-note">
+      * Указана ориентировочная стоимость. Итоговая цена зависит от актуальных закупочных цен на материалы на дату заказа и параметров вашего проекта — точная и фиксированная сумма озвучивается после расчёта.
     </div>
   </div>
 </div>
