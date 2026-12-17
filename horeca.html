@@ -51,7 +51,7 @@
     }
     .logo-text strong { display: block; font-size: 1.1rem; letter-spacing: 1.4px; color: var(--text); }
     .logo-text span { display: block; font-size: 0.76rem; color: var(--teal); letter-spacing: 0.3px; }
-    .nav-links { display: flex; align-items: center; gap: 20px; font-size: 0.94rem; flex-wrap: wrap; }
+    .nav-links { display: flex; align-items: center; gap: 18px; font-size: 0.94rem; flex-wrap: wrap; }
     .nav-links a { transition: color 0.2s; }
     .nav-links a:hover { color: var(--teal); }
     .nav-pill {
@@ -61,7 +61,7 @@
     }
     .nav-pill:hover { background: var(--teal); color: #111315; }
 
-    /* Мелкоячеистый полигональный 3D-фон с мягкой бирюзовой подсветкой по краям и затемнением центра */
+    /* Мелкоячеистый полигональный 3D-фон с бирюзовой подсветкой швов и затемнением центра */
     .poly-zone {
       position: relative;
       background: #131517;
@@ -89,7 +89,7 @@
     .seam-1 { animation: seamPulse 6s ease-in-out infinite; }
     .seam-2 { animation: seamPulseAlt 7.5s ease-in-out infinite; }
 
-    /* Чистая матовая подложка под текстовые блоки, чтобы линии не мешали чтению */
+    /* Чистая матовая подложка под текстовые блоки */
     .text-shield {
       background: rgba(20, 22, 25, 0.92);
       backdrop-filter: blur(10px);
@@ -99,8 +99,8 @@
       box-shadow: 0 18px 44px rgba(0, 0, 0, 0.55);
     }
     .section-head-box {
-      background: rgba(20, 22, 25, 0.9);
-      border: 1px solid rgba(255, 255, 255, 0.07);
+      background: rgba(20, 22, 25, 0.92);
+      border: 1px solid rgba(255, 255, 255, 0.08);
       border-radius: 14px;
       padding: 22px 26px;
       margin-bottom: 32px;
@@ -108,9 +108,9 @@
       max-width: 100%;
     }
     .section-head-box h2 { font-size: clamp(1.55rem, 2.9vw, 2.15rem); margin-bottom: 8px; }
-    .section-head-box p { color: var(--muted); max-width: 740px; }
+    .section-head-box p { color: var(--muted); max-width: 760px; }
 
-    /* Фон текстуры тёмного термоясеня (для интерьерного декора и посуды HoReCa) */
+    /* Фон текстуры тёмного термоясеня */
     .thermowood-zone {
       position: relative;
       background-color: #191310;
@@ -133,7 +133,7 @@
     }
 
     /* Первый экран */
-    .hero { padding: 64px 0 48px; }
+    .hero { padding: 60px 0 44px; }
     .hero-tag {
       display: inline-flex; align-items: center; gap: 8px;
       padding: 6px 14px; border-radius: 20px;
@@ -146,7 +146,7 @@
     }
     .hero h1 span { color: var(--teal); }
     .hero p {
-      color: #d0d5db; font-size: 1.06rem; max-width: 740px; margin-bottom: 28px;
+      color: #d0d5db; font-size: 1.06rem; max-width: 760px; margin-bottom: 28px;
     }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
     .btn-primary {
@@ -162,12 +162,17 @@
     }
     .btn-outline:hover { border-color: var(--teal); color: var(--teal); }
 
-    section { padding: 60px 0; }
+    section { padding: 58px 0; }
 
-    /* Сетка карточек и живая анимация фотографий */
+    /* Карточки и индивидуальная анимация каждой фотографии */
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 24px;
+    }
+    .grid-single {
+      display: grid;
+      grid-template-columns: minmax(300px, 680px);
       gap: 24px;
     }
     .card {
@@ -192,7 +197,6 @@
       box-shadow: 0 0 0 2px var(--teal), 0 0 32px var(--teal-glow) !important;
     }
 
-    /* Контейнер фото с эффектом светового блика и плавного зума при касании/наведении */
     .card-img-wrap {
       position: relative; aspect-ratio: 4 / 3; overflow: hidden;
       background: #0e1012; cursor: zoom-in;
@@ -214,11 +218,8 @@
       transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), filter 0.4s ease;
     }
     .card-img-wrap:hover img {
-      transform: scale(1.07);
+      transform: scale(1.06);
       filter: brightness(1.06);
-    }
-    .card-img-wrap:active img {
-      transform: scale(1.03);
     }
     .zoom-badge {
       position: absolute; right: 12px; bottom: 12px;
@@ -233,13 +234,13 @@
 
     .card-body { padding: 20px; flex: 1; display: flex; flex-direction: column; }
     .card-cat { font-size: 0.76rem; color: var(--teal); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; font-weight: 600; }
-    .card-title { font-size: 1.12rem; font-weight: 600; margin-bottom: 8px; }
-    .card-desc { color: var(--muted); font-size: 0.91rem; margin-bottom: 16px; flex: 1; }
+    .card-title { font-size: 1.14rem; font-weight: 600; margin-bottom: 8px; }
+    .card-desc { color: var(--muted); font-size: 0.92rem; margin-bottom: 16px; flex: 1; }
     .card-footer {
       display: flex; align-items: center; justify-content: space-between;
       padding-top: 14px; border-top: 1px solid rgba(255,255,255,0.08); gap: 10px;
     }
-    .card-price { font-size: 1.04rem; font-weight: 700; color: var(--gold); }
+    .card-price { font-size: 1.06rem; font-weight: 700; color: var(--gold); }
     .card-order { color: var(--teal); font-weight: 600; font-size: 0.9rem; }
     .card-order:hover { text-decoration: underline; }
 
@@ -269,50 +270,40 @@
       background: #111315;
     }
 
-    /* Интерактивная полноэкранная галерея */
+    /* Индивидуальное окно просмотра (одно изделие — одно окно, без общей стопки/листания других товаров) */
     .lightbox {
       position: fixed; inset: 0; background: rgba(8, 10, 12, 0.94);
       backdrop-filter: blur(8px);
       display: flex; align-items: center; justify-content: center;
       z-index: 1000; padding: 20px;
       opacity: 0; visibility: hidden;
-      transition: opacity 0.32s ease, visibility 0.32s ease;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
     }
     .lightbox.open { opacity: 1; visibility: visible; }
     .lightbox-dialog {
-      max-width: 960px; width: 100%; background: #181b1e;
+      max-width: 880px; width: 100%; background: #181b1e;
       border: 1px solid var(--teal); border-radius: 16px;
       padding: 20px; position: relative;
-      transform: scale(0.86) translateY(18px);
-      transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1);
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.85), 0 0 30px rgba(30, 202, 211, 0.2);
+      transform: scale(0.84) translateY(18px);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.85), 0 0 30px rgba(30, 202, 211, 0.22);
     }
     .lightbox.open .lightbox-dialog { transform: scale(1) translateY(0); }
     .lightbox-stage {
-      position: relative; display: flex; align-items: center; justify-content: center;
-      background: #0e1012; border-radius: 10px; overflow: hidden; min-height: 300px;
+      display: flex; align-items: center; justify-content: center;
+      background: #0e1012; border-radius: 10px; overflow: hidden; min-height: 280px;
     }
     .lightbox-stage img {
       max-width: 100%; max-height: 68vh; object-fit: contain;
-      transition: opacity 0.25s ease, transform 0.3s ease;
     }
-    .lb-nav {
-      position: absolute; top: 50%; transform: translateY(-50%);
-      width: 44px; height: 44px; border-radius: 50%;
-      background: rgba(20, 23, 26, 0.85); border: 1px solid var(--teal);
-      color: var(--teal); font-size: 1.3rem; cursor: pointer;
-      display: grid; place-items: center; transition: 0.2s;
-    }
-    .lb-nav:hover { background: var(--teal); color: #101214; }
-    .lb-prev { left: 12px; }
-    .lb-next { right: 12px; }
     .lightbox-meta {
       margin-top: 16px; display: flex; flex-wrap: wrap;
-      align-items: center; justify-content: space-between; gap: 12px;
+      align-items: center; justify-content: space-between; gap: 14px;
     }
-    .lightbox-meta h3 { font-size: 1.2rem; margin-bottom: 4px; }
-    .lightbox-meta p { color: var(--muted); font-size: 0.93rem; max-width: 680px; }
-    .lightbox-price { font-size: 1.15rem; font-weight: 700; color: var(--gold); }
+    .lightbox-meta h3 { font-size: 1.22rem; margin-bottom: 4px; }
+    .lightbox-meta p { color: var(--muted); font-size: 0.94rem; max-width: 640px; }
+    .lightbox-actions { display: flex; align-items: center; gap: 16px; }
+    .lightbox-price { font-size: 1.18rem; font-weight: 700; color: var(--gold); white-space: nowrap; }
     .lightbox-close {
       position: absolute; top: -14px; right: -14px; width: 38px; height: 38px;
       border-radius: 50%; background: var(--teal); color: #101214;
@@ -331,7 +322,7 @@
       border: 1px solid var(--gold);
       border-radius: 16px;
       padding: 28px;
-      margin-top: 48px;
+      margin-top: 44px;
       box-shadow: 0 16px 40px rgba(0,0,0,0.6);
       transition: box-shadow 0.35s ease, border-color 0.35s ease;
     }
@@ -400,14 +391,14 @@
     <div class="container">
       <div class="section-head-box">
         <h2>Коллекция посуды из массива ясеня</h2>
-        <p>Нажмите на фотографию любого изделия, чтобы открыть полноэкранный просмотр с перелистыванием.</p>
+        <p>Нажмите на фотографию любого изделия, чтобы открыть его в отдельном окне с подробностями.</p>
       </div>
 
       <div class="grid">
         <article class="card" data-id="board-set">
           <div class="card-img-wrap">
             <img src="images/horeca-1.jpg" alt="Сервировочный сет из ясеня с соусником и порционными досками">
-            <span class="zoom-badge">Рассмотреть</span>
+            <span class="zoom-badge">Открыть изделие</span>
           </div>
           <div class="card-body">
             <span class="card-cat">Комплексная подача</span>
@@ -423,7 +414,7 @@
         <article class="card" data-id="board-dark">
           <div class="card-img-wrap">
             <img src="images/horeca-2.jpg" alt="Коллекция досок из термообработанного ясеня">
-            <span class="zoom-badge">Рассмотреть</span>
+            <span class="zoom-badge">Открыть изделие</span>
           </div>
           <div class="card-body">
             <span class="card-cat">Тёмная серия</span>
@@ -439,7 +430,7 @@
         <article class="card" data-id="board-round">
           <div class="card-img-wrap">
             <img src="images/horeca-3.jpg" alt="Глубокий круглый поднос-тарелка из массива ясеня с ручками">
-            <span class="zoom-badge">Рассмотреть</span>
+            <span class="zoom-badge">Открыть изделие</span>
           </div>
           <div class="card-body">
             <span class="card-cat">Подача на компанию</span>
@@ -455,7 +446,7 @@
         <article class="card" data-id="board-carved">
           <div class="card-img-wrap">
             <img src="images/horeca-4.jpg" alt="Сервировочная доска из ясеня с глубокой ЧПУ-резьбой орнамента">
-            <span class="zoom-badge">Рассмотреть</span>
+            <span class="zoom-badge">Открыть изделие</span>
           </div>
           <div class="card-body">
             <span class="card-cat">Премиум-подача</span>
@@ -471,7 +462,7 @@
         <article class="card" data-id="board-steak">
           <div class="card-img-wrap">
             <img src="images/horeca-collage.jpg" alt="Профессиональная стейк-доска Шеф из массива ясеня">
-            <span class="zoom-badge">Рассмотреть</span>
+            <span class="zoom-badge">Открыть изделие</span>
           </div>
           <div class="card-body">
             <span class="card-cat">Хит продаж для стейк-хаусов</span>
@@ -554,7 +545,7 @@
     <div class="container">
       <div class="section-head-box">
         <h2>Контакты мастерской DEKOR-KRD</h2>
-        <p>Присылайте чертежи, размеры или фото объекта — рассчитаем стоимость раскроя и изготовления.</p>
+        <p>Присылайте чертежи, размеры или запрос на партию для ресторана — рассчитаем стоимость изготовления.</p>
       </div>
       <div class="contacts-box">
         <div class="contact-item">
@@ -574,7 +565,7 @@
         </div>
         <div class="contact-item">
           <h4>Мессенджеры и расчёт</h4>
-          <p>Отправьте файл раскроя (DXF/CDR), размеры ниши или запрос на прайс для ресторана:</p>
+          <p>Напишите нам в WhatsApp или Telegram — отправим прайс или примём чертежи в работу:</p>
           <div class="msg-buttons">
             <a href="https://wa.me/79271179201" target="_blank" rel="noopener" class="msg-btn">WhatsApp (927)</a>
             <a href="https://wa.me/79372257478" target="_blank" rel="noopener" class="msg-btn">WhatsApp (937)</a>
@@ -603,79 +594,34 @@
   <div class="lightbox-dialog" onclick="event.stopPropagation()">
     <button class="lightbox-close" onclick="forceCloseLightbox()" aria-label="Закрыть">&times;</button>
     <div class="lightbox-stage">
-      <button class="lb-nav lb-prev" onclick="stepLightbox(-1)" aria-label="Предыдущее фото">&#10094;</button>
       <img id="lightbox-img" src="" alt="">
-      <button class="lb-nav lb-next" onclick="stepLightbox(1)" aria-label="Следующее фото">&#10095;</button>
     </div>
     <div class="lightbox-meta">
       <div>
         <h3 id="lightbox-title"></h3>
         <p id="lightbox-desc"></p>
       </div>
-      <div class="lightbox-price" id="lightbox-price"></div>
+      <div class="lightbox-actions">
+        <span class="lightbox-price" id="lightbox-price"></span>
+        <a href="#contacts" onclick="forceCloseLightbox()" class="btn-primary" style="padding:10px 18px;font-size:0.9rem;">Заказать</a>
+      </div>
     </div>
   </div>
 </div>
 
 <script>
-  let galleryCards = [];
-  let currentIndex = 0;
-
-  function initGallery() {
-    galleryCards = Array.from(document.querySelectorAll('.card[data-id]'));
-    galleryCards.forEach((card, idx) => {
-      const wrap = card.querySelector('.card-img-wrap');
-      if (wrap) {
-        wrap.addEventListener('click', () => openLightboxByIndex(idx));
-      }
-    });
-
-    const params = new URLSearchParams(window.location.search);
-    const openId = params.get('open');
-    if (openId) {
-      const targetIdx = galleryCards.findIndex(c => c.dataset.id === openId);
-      if (targetIdx !== -1) {
-        const targetCard = galleryCards[targetIdx];
-        targetCard.classList.add('highlight-target');
-        targetCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        setTimeout(() => openLightboxByIndex(targetIdx), 350);
-      }
-    }
-
-    if (window.location.hash) {
-      const el = document.querySelector(window.location.hash);
-      if (el) {
-        el.classList.add('highlight-target');
-        setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: 'start' }), 200);
-      }
-    }
-  }
-
-  function openLightboxByIndex(idx) {
-    if (!galleryCards.length) return;
-    currentIndex = (idx + galleryCards.length) % galleryCards.length;
-    const card = galleryCards[currentIndex];
+  function openSingleCard(card) {
     const img = card.querySelector('img');
     const title = card.querySelector('.card-title')?.textContent || '';
     const desc = card.querySelector('.card-desc')?.textContent || '';
     const price = card.querySelector('.card-price')?.textContent || '';
 
-    const lbImg = document.getElementById('lightbox-img');
-    lbImg.style.opacity = '0.2';
-    setTimeout(() => {
-      lbImg.src = img.src;
-      lbImg.alt = title;
-      lbImg.style.opacity = '1';
-    }, 100);
-
+    document.getElementById('lightbox-img').src = img.currentSrc || img.src;
+    document.getElementById('lightbox-img').alt = title;
     document.getElementById('lightbox-title').textContent = title;
     document.getElementById('lightbox-desc').textContent = desc;
     document.getElementById('lightbox-price').textContent = price;
     document.getElementById('lightbox').classList.add('open');
-  }
-
-  function stepLightbox(dir) {
-    openLightboxByIndex(currentIndex + dir);
   }
 
   function closeLightbox(e) {
@@ -687,14 +633,37 @@
   }
 
   document.addEventListener('keydown', (e) => {
-    const lb = document.getElementById('lightbox');
-    if (!lb.classList.contains('open')) return;
     if (e.key === 'Escape') forceCloseLightbox();
-    if (e.key === 'ArrowRight') stepLightbox(1);
-    if (e.key === 'ArrowLeft') stepLightbox(-1);
   });
 
-  window.addEventListener('DOMContentLoaded', initGallery);
+  window.addEventListener('DOMContentLoaded', () => {
+    const cards = Array.from(document.querySelectorAll('.card[data-id]'));
+    cards.forEach((card) => {
+      const wrap = card.querySelector('.card-img-wrap');
+      if (wrap) {
+        wrap.addEventListener('click', () => openSingleCard(card));
+      }
+    });
+
+    const params = new URLSearchParams(window.location.search);
+    const openId = params.get('open');
+    if (openId) {
+      const targetCard = cards.find(c => c.dataset.id === openId);
+      if (targetCard) {
+        targetCard.classList.add('highlight-target');
+        targetCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        setTimeout(() => openSingleCard(targetCard), 350);
+      }
+    }
+
+    if (window.location.hash) {
+      const el = document.querySelector(window.location.hash);
+      if (el) {
+        el.classList.add('highlight-target');
+        setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: 'start' }), 200);
+      }
+    }
+  });
 </script>
 
 </body>
